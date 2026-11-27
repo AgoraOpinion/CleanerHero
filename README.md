@@ -3,7 +3,7 @@
 Serious game gratuit de [Taqt](https://www.taqt.com) pour faire découvrir la borne **TaqtOne**.
 Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres et la satisfaction des usagers au plus haut pendant une semaine.
 
-**Jouer :** https://agoraopinion.github.io/CleanerHero/
+**Jouer :** https://cleaner-hero.com/
 
 - Jouable dans le navigateur, sur mobile et ordinateur, sans inscription
 - Français, anglais, allemand, espagnol (`?lang=fr|en|de|es`)

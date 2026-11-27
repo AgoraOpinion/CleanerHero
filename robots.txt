@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agoraopinion.github.io/CleanerHero/sitemap.xml
+Sitemap: https://cleaner-hero.com/sitemap.xml
