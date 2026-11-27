@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>(function(){try{var h=document.documentElement;if(h.lang!=="en"||location.pathname.replace(/index\.html$/,"")!=="/")return;var P={fr:"/fr/",de:"/de/",es:"/es/"},l=new URLSearchParams(location.search).get("lang");if(l==="en"){history.replaceState(null,"","/"+location.hash);return;}if(!P[l]){var s=null;try{s=localStorage.getItem("ch_lang");}catch(e){}l=s||(navigator.language||"").slice(0,2).toLowerCase();}if(P[l])location.replace(P[l]+location.hash);}catch(e){}})();</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="c9a65a11-532c-4bed-bacb-ec263440e6f8" data-domains="cleaner-hero.com"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Cleaner Hero · Kostenloses Putzspiel online am Flughafen</title>
 <meta name="description" content="Spielen Sie Cleaner Hero, ein kostenloses Putzspiel online: Halten Sie als Reinigungskraft am Flughafen die Toiletten sauber und die Nutzer zufrieden. Ohne Download, auf Handy und PC.">
@@ -1031,7 +1032,9 @@ function doBadge(w){
 
 /* ---------- Déroulé ---------- */
 function show(id){['title','how','sum','final','pause','over'].forEach(s=>$(s).classList.toggle('on',s===id));}
-function startGame(){G.day=0;G.score=0;G.weekSat=[];startDay();}
+/* Statistiques Umami : événements de partie (ignorés si le script est bloqué ou absent) */
+function track(n,d){try{if(window.umami)umami.track(n,d);}catch(e){}}
+function startGame(){G.day=0;G.score=0;G.weekSat=[];track('game-start');startDay();}
 function resetWorld(){
   G.time=6;G.now=0;G.votes={h:0,n:0,u:0};G.roll=new Array(40).fill(1);G.warned=false;G.minSat=100;G.near=null;G.termClosed=false;G.termAuto=0;G.roundT=8;G.missions=[];G.queue=[];G.pax=[];G.floats=[];G.fx=[];G.term=null;G.spots=[];G.trackId=0;G.badT=0;G.waitT=0;G.cardT=0;G.musPh='calm';G.musPhT=0;
   G.stats={done:0,pts:0,pro:0,late:0};
@@ -1062,6 +1065,7 @@ function endDay(){
   const d=document.createElement('div');d.className='tot';const a=document.createElement('span'),b2=document.createElement('b');a.textContent=t('r_total');b2.textContent=G.score;d.append(a,b2);box.appendChild(d);
   $('sumtip').textContent=t('tips')[G.day];
   const dn=G.day<6?t('days')[G.day+1]:'';$('nextbtn').textContent=G.day<6?t('next',{day:(lang==='fr'||lang==='es')?dn.toLowerCase():dn}):t('seefinal');
+  track('day-complete',{day:G.day+1,stars:st,satisfaction:s});
   sfx(st>=2?'win':'done');show('sum');
 }
 function showFinal(){
@@ -1072,7 +1076,7 @@ function showFinal(){
   const wk=$('finweek');wk.textContent='';
   G.weekSat.forEach((s,i)=>{const d=document.createElement('div'),b=document.createElement('i');b.style.height=Math.max(4,s*.48)+'px';if(s<65)b.style.background='var(--bad)';else if(s<80)b.style.background='var(--warn)';d.append(b,document.createTextNode(t('dshort')[i]));wk.appendChild(d);});
   try{const b=+localStorage.getItem('ch_best')||0;if(G.score>b)localStorage.setItem('ch_best',String(G.score));}catch(e){}
-  G.finAvg=avg;sfx('win');show('final');
+  G.finAvg=avg;track('week-complete',{score:G.score,satisfaction:avg,rank:avg>=85?3:avg>=75?2:avg>=60?1:0});sfx('win');show('final');
 }
 
 /* ---------- Boucle ---------- */
@@ -1096,7 +1100,7 @@ function update(dt){
 }
 function gameOver(){
   G.state='over';$('tcard').classList.remove('on');$('mapov').classList.remove('on');$('hud').classList.remove('on');joy=null;
-  $('overd').textContent=t('over_d',{n:SATMIN});$('overday').textContent=t('days')[G.day]+' · '+clockStr(G.time);sfx('lose');show('over');
+  $('overd').textContent=t('over_d',{n:SATMIN});$('overday').textContent=t('days')[G.day]+' · '+clockStr(G.time);track('game-over',{day:G.day+1,hour:Math.floor(G.time)});sfx('lose');show('over');
 }
 function target(){
   const cand=G.missions.filter(m=>m.state==='fixed'||(m.state==='todo'&&m.kind!=='zone'));
@@ -1690,25 +1694,28 @@ $('mapclose').addEventListener('click',toggleMap);
 $('mapov').addEventListener('click',e=>{if(e.target===$('mapov'))toggleMap();});
 $('pausebtn').addEventListener('click',()=>pause(true));
 $('resumebtn').addEventListener('click',()=>pause(false));
-$('quitbtn').addEventListener('click',toMenu);
+$('quitbtn').addEventListener('click',()=>{if(G.state==='pause')track('quit',{day:G.day+1});toMenu();});
 $('mgrcard').addEventListener('click',()=>{$('mgrcard').classList.remove('on');});
 function toggleSnd(){
   /* tant que le son n'est pas encore déverrouillé, ce bouton l'active au lieu de le couper */
   if(!muted&&(!AC||AC.state!=='running'||performance.now()-unlockT<450)){audio();sndLabel();return;}
-  muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndLabel();sfx('ui');}
+  muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndLabel();sfx('ui');track('sound',{state:muted?'off':'on'});}
 $('sndbtn').addEventListener('click',toggleSnd);$('sndbtn2').addEventListener('click',toggleSnd);
 $('playbtn').addEventListener('click',()=>{sfx('ui');let seen=false;try{seen=localStorage.getItem('ch_seen')==='1';}catch(e){}
   if(seen)startGame();else{G.howPlay=true;applyLang();show('how');}});
 $('playbtn2').addEventListener('click',()=>$('playbtn').click());
-$('howbtn').addEventListener('click',()=>{G.howPlay=false;applyLang();show('how');});
+$('howbtn').addEventListener('click',()=>{track('how-to-play');G.howPlay=false;applyLang();show('how');});
 $('howgo').addEventListener('click',()=>{if(G.howPlay){try{localStorage.setItem('ch_seen','1');}catch(e){}startGame();}else show('title');});
 $('nextbtn').addEventListener('click',()=>{$('nextbtn').blur();if(G.day<6){G.day++;startDay();}else showFinal();});
 $('replaybtn').addEventListener('click',toMenu);
 $('overquit').addEventListener('click',toMenu);
-$('retrybtn').addEventListener('click',()=>{G.score=G.dayStart;startDay();});
+$('retrybtn').addEventListener('click',()=>{track('retry',{day:G.day+1});G.score=G.dayStart;startDay();});
+$('ctalink').addEventListener('click',()=>track('click-taqt',{from:'final'}));
+$('aboutlink').addEventListener('click',()=>track('click-taqt',{from:'about'}));
 $('sharebtn').addEventListener('click',async()=>{
   const txt=t('sharetxt',{n:G.score,s:G.finAvg})+' '+SITEURL+LPATH[lang];
-  try{if(navigator.share){await navigator.share({text:txt});return;}}catch(e){}
+  try{if(navigator.share){await navigator.share({text:txt});track('share',{method:'native'});return;}}catch(e){}
+  track('share',{method:'copy'});
   try{await navigator.clipboard.writeText(txt);$('sharebtn').textContent=t('copied');}
   catch(e){const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');$('sharebtn').textContent=t('copied');}catch(x){}ta.remove();}
   setTimeout(()=>{$('sharebtn').textContent=t('share');},2200);
