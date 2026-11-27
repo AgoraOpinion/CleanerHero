@@ -255,6 +255,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .legend i{width:13px;height:13px;border-radius:4px;display:inline-block}
 .tclose{background:#fff;border:0;color:var(--night);font-size:15px;font-weight:800;padding:0 24px;height:46px;border-radius:24px}
 
+/* message du manager affiché en bas à gauche : l'aide se centre dans l'espace restant au lieu de passer dessous */
+@media (min-width:761px){#mgrcard.on~#hint{left:402px;right:12px;width:fit-content;transform:none;margin-inline:auto;max-width:560px}}
 @media (max-width:760px){
   #top{gap:5px;left:8px;right:8px;top:8px}
   .chip{padding:5px 10px;border-radius:14px}.chip b{font-size:16px}.chip small{font-size:10px}
@@ -628,6 +630,8 @@ es:{
 const QUO={fr:['« ',' »'],en:['“','”'],de:['„','“'],es:['«','»']};
 const SITE={fr:'https://www.taqt.com/fr',en:'https://www.taqt.com',de:'https://www.taqt.com/de',es:'https://www.taqt.com/es'};
 const SITEURL='https://cleaner-hero.com',LPATH={en:'/',fr:'/fr/',de:'/de/',es:'/es/'};
+/* liens vers taqt.com balisés pour mesurer les visites venues du jeu dans les statistiques du site */
+const utm=(u,c)=>u+'?utm_source=cleaner-hero&utm_medium=game&utm_campaign=cleaner-hero&utm_content='+c+'_'+lang;
 let lang=I18N[document.documentElement.lang]?document.documentElement.lang:'en';
 function t(k,v){let s=I18N[lang][k];if(s===undefined)s=I18N.en[k];if(s===undefined)return k;if(v)for(const a in v)s=s.split('{'+a+'}').join(v[a]);return s;}
 
@@ -1607,11 +1611,11 @@ function sndLabel(){const live=AC&&AC.state==='running',ic=muted||!live?'<svg vi
 function applyLang(){
   document.documentElement.lang=lang;
   document.title=t('seo_title');{const m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',t('seo_desc'));}
-  $('aboutlink').href=SITE[lang];
+  $('aboutlink').href=utm(SITE[lang],'about');
   document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i);});
   document.querySelectorAll('[data-ia]').forEach(e=>{e.setAttribute('aria-label',t(e.dataset.ia));});
   $('trow').querySelectorAll('button[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang?'true':'false'));
-  $('ctalink').href=SITE[lang];
+  $('ctalink').href=utm(SITE[lang],'cta_final');
   let best=0;try{best=+localStorage.getItem('ch_best')||0;}catch(e){}
   $('best').textContent=best?t('best',{n:best}):'';$('best').style.display=best?'':'none';
   const hs=$('hsteps');hs.textContent='';
