@@ -3,46 +3,37 @@
   <url>
     <loc>https://cleaner-hero.com/</loc>
     <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cleaner-hero.com/"/>
   </url>
   <url>
-    <loc>https://cleaner-hero.com/?lang=fr</loc>
+    <loc>https://cleaner-hero.com/fr/</loc>
     <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cleaner-hero.com/"/>
   </url>
   <url>
-    <loc>https://cleaner-hero.com/?lang=en</loc>
+    <loc>https://cleaner-hero.com/de/</loc>
     <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cleaner-hero.com/"/>
   </url>
   <url>
-    <loc>https://cleaner-hero.com/?lang=de</loc>
+    <loc>https://cleaner-hero.com/es/</loc>
     <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cleaner-hero.com/"/>
-  </url>
-  <url>
-    <loc>https://cleaner-hero.com/?lang=es</loc>
-    <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cleaner-hero.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cleaner-hero.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cleaner-hero.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cleaner-hero.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cleaner-hero.com/"/>
   </url>
 </urlset>

@@ -6,13 +6,14 @@ Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres
 **Jouer :** https://cleaner-hero.com/
 
 - Jouable dans le navigateur, sur mobile et ordinateur, sans inscription
-- Français, anglais, allemand, espagnol (`?lang=fr|en|de|es`)
+- Anglais (`/`), français (`/fr/`), allemand (`/de/`), espagnol (`/es/`)
 
 ## Contenu du dépôt
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Le jeu complet (un seul fichier, aucune dépendance à compiler) |
+| `index.html` | Le jeu complet, version anglaise (source) |
+| `fr/`, `de/`, `es/` | Versions traduites, générées par `node tools/build-langs.mjs` |
 | `og-image.png` | Image d’aperçu pour LinkedIn et les réseaux sociaux |
 | `favicon.svg`, `apple-touch-icon.png` | Icônes |
 | `robots.txt`, `sitemap.xml` | Référencement |
@@ -20,3 +21,5 @@ Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres
 ## Publication
 
 GitHub Pages : *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
+
+Après toute modification d’`index.html` : `node tools/build-langs.mjs`.
