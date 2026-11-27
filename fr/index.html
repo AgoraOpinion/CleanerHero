@@ -197,6 +197,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .trow{display:flex;gap:6px;align-self:stretch;justify-content:flex-end;align-items:center;flex-wrap:wrap}
 .trow button{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);color:#fff;border-radius:20px;height:38px;min-width:46px;padding:0 12px;font-size:14px;font-weight:700;backdrop-filter:blur(6px)}
 .trow button[aria-pressed="true"]{background:#fff;color:var(--night);border-color:#fff}
+#sndbtn.wake{border-color:#fff;animation:sndwake 1.4s ease-in-out infinite}
+@keyframes sndwake{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}50%{box-shadow:0 0 0 7px rgba(255,255,255,0)}}
 .trow svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
 .tmid{display:flex;flex-direction:column;align-items:center;margin:auto 0}
 .logo{font-weight:900;font-style:italic;text-transform:uppercase;line-height:.84;letter-spacing:-.02em;transform:rotate(-5deg);font-size:clamp(58px,15vw,150px);margin:0;position:relative}
@@ -1104,9 +1106,9 @@ function target(){
 }
 
 /* ---------- Son ---------- */
-let AC=null,sfxOut=null,muted=false;try{muted=localStorage.getItem('ch_mute')==='1';}catch(e){}
+let AC=null,sfxOut=null,muted=false,unlockT=0;try{muted=localStorage.getItem('ch_mute')==='1';}catch(e){}
 function audio(){
-  if(!AC){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;AC=new A();sfxOut=AC.createGain();sfxOut.connect(AC.destination);musInit();}
+  if(!AC){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;AC=new A();AC.onstatechange=()=>{if(AC.state==='running'&&!unlockT)unlockT=performance.now();sndLabel();};sfxOut=AC.createGain();sfxOut.connect(AC.destination);musInit();}
   if(AC.state==='suspended'&&!document.hidden)AC.resume();
   return AC;
 }
@@ -1129,7 +1131,7 @@ function sfx(n){
 }
 /* déverrouillage audio au premier geste (les navigateurs bloquent le son avant) */
 const UNLOCK=['pointerdown','touchend','keydown','click'];
-function unlock(){if(audio()&&AC.state==='running')UNLOCK.forEach(n=>removeEventListener(n,unlock,true));}
+function unlock(){if(audio()&&AC.state==='running'){if(!unlockT)unlockT=performance.now();sndLabel();UNLOCK.forEach(n=>removeEventListener(n,unlock,true));}}
 UNLOCK.forEach(n=>addEventListener(n,unlock,true));
 
 /* ---------- Musique (générée en direct, aucun fichier) ----------
@@ -1601,7 +1603,7 @@ function renderUI(){
   }
   if(ht){h.textContent=ht;h.style.display='block';}else h.style.display='none';
 }
-function sndLabel(){const ic=muted?'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>':'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg>';$('sndbtn').innerHTML=ic;$('sndbtn2').textContent=t(muted?'snd_off':'snd_on');}
+function sndLabel(){const live=AC&&AC.state==='running',ic=muted||!live?'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>':'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg>';$('sndbtn').innerHTML=ic;$('sndbtn').classList.toggle('wake',!muted&&!live);$('sndbtn2').textContent=t(muted?'snd_off':'snd_on');}
 function applyLang(){
   document.documentElement.lang=lang;
   document.title=t('seo_title');{const m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',t('seo_desc'));}
@@ -1686,7 +1688,10 @@ $('pausebtn').addEventListener('click',()=>pause(true));
 $('resumebtn').addEventListener('click',()=>pause(false));
 $('quitbtn').addEventListener('click',toMenu);
 $('mgrcard').addEventListener('click',()=>{$('mgrcard').classList.remove('on');});
-function toggleSnd(){muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndLabel();sfx('ui');}
+function toggleSnd(){
+  /* tant que le son n'est pas encore déverrouillé, ce bouton l'active au lieu de le couper */
+  if(!muted&&(!AC||AC.state!=='running'||performance.now()-unlockT<450)){audio();sndLabel();return;}
+  muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndLabel();sfx('ui');}
 $('sndbtn').addEventListener('click',toggleSnd);$('sndbtn2').addEventListener('click',toggleSnd);
 $('playbtn').addEventListener('click',()=>{sfx('ui');let seen=false;try{seen=localStorage.getItem('ch_seen')==='1';}catch(e){}
   if(seen)startGame();else{G.howPlay=true;applyLang();show('how');}});
