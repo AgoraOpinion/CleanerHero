@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<script>(function(){try{var h=document.documentElement;if(h.lang!=="en"||location.pathname.replace(/index\.html$/,"")!=="/")return;var P={fr:"/fr/",de:"/de/",es:"/es/"},l=new URLSearchParams(location.search).get("lang");if(l==="en"){history.replaceState(null,"","/"+location.hash);return;}if(!P[l]){var s=null;try{s=localStorage.getItem("ch_lang");}catch(e){}l=s||(navigator.language||"").slice(0,2).toLowerCase();}if(P[l])location.replace(P[l]+location.hash);}catch(e){}})();</script>
+<script>(function(){try{var h=document.documentElement;if(h.lang!=="en"||location.pathname.replace(/index\.html$/,"")!=="/")return;var P={fr:"/fr/",de:"/de/",es:"/es/"},q=new URLSearchParams(location.search),l=q.get("lang");q.delete("lang");var k=q.toString()?"?"+q.toString():"";if(l==="en"){history.replaceState(null,"","/"+k+location.hash);return;}if(!P[l]){var s=null;try{s=localStorage.getItem("ch_lang");}catch(e){}l=s||(navigator.language||"").slice(0,2).toLowerCase();}if(P[l])location.replace(P[l]+k+location.hash);}catch(e){}})();</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c9a65a11-532c-4bed-bacb-ec263440e6f8" data-domains="cleaner-hero.com"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Cleaner Hero · Juego de limpieza gratis online en un aeropuerto</title>
