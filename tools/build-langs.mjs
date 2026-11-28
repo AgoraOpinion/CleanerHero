@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://cleaner-hero.com';
 const LANGS = { en: '/', fr: '/fr/', de: '/de/', es: '/es/' };
+const LEGAL = { en: '/legal/', fr: '/fr/mentions-legales/', de: '/de/impressum/', es: '/es/aviso-legal/' };
 const LOCALE = { en: 'en_GB', fr: 'fr_FR', de: 'de_DE', es: 'es_ES' };
 
 const src = readFileSync(join(ROOT, 'index.html'), 'utf8');
@@ -51,6 +52,7 @@ function build(lang) {
   h = sub(h, /(<p id="nojs">)[^<]*/, (m, a) => a + esc(T('nojs')), 1);
   h = sub(h, /(<a href=")[^"]*(" id="aboutlink")/, (m, a, b) => a + SITE[lang] + b, 1);
   h = sub(h, /(<a class="btn" id="ctalink") href="[^"]*"|(<a class="btn" id="ctalink")/, (m, a, b) => (a || b) + ` href="${SITE[lang]}"`, 1);
+  h = sub(h, /(<a href=")[^"]*(" id="legallink")/, (m, a, b) => a + LEGAL[lang] + b, 1);
   return h;
 }
 

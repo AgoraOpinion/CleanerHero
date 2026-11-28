@@ -14,6 +14,7 @@ Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres
 |---|---|
 | `index.html` | Le jeu complet, version anglaise (source) |
 | `fr/`, `de/`, `es/` | Versions traduites, générées par `node tools/build-langs.mjs` |
+| `legal/`, `fr/mentions-legales/`, `de/impressum/`, `es/aviso-legal/` | Mentions légales, générées par `node tools/build-legal.mjs` |
 | `og-image.png` | Image d’aperçu pour LinkedIn et les réseaux sociaux |
 | `favicon.svg`, `apple-touch-icon.png` | Icônes |
 | `robots.txt`, `sitemap.xml` | Référencement |
@@ -23,3 +24,5 @@ Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres
 GitHub Pages : *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
 
 Après toute modification d’`index.html` : `node tools/build-langs.mjs`.
+
+Mentions légales : modifier `tools/build-legal.mjs`, puis `node tools/build-legal.mjs`.

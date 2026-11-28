@@ -1,0 +1,179 @@
+// Génère les pages de mentions légales dans les 4 langues.
+// Usage : node tools/build-legal.mjs
+// Les éléments encore inconnus sont signalés par TODO(...) et s'affichent surlignés.
+import { writeFileSync, mkdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const BASE = 'https://cleaner-hero.com';
+
+// Chemins des pages légales et des pages du jeu, par langue.
+export const LEGAL = { en: '/legal/', fr: '/fr/mentions-legales/', de: '/de/impressum/', es: '/es/aviso-legal/' };
+const GAME = { en: '/', fr: '/fr/', de: '/de/', es: '/es/' };
+const NAME = { en: 'English', fr: 'Français', de: 'Deutsch', es: 'Español' };
+
+// Informations sur l'éditeur (communes à toutes les langues).
+const CO = {
+  name: 'Taqt SAS',
+  capital: '24 864 €',
+  address: 'Le Britannia, Allée C, 7<sup>e</sup> étage<br>20 boulevard Eugène Deruelle<br>69003 Lyon, France',
+  siret: '534 232 558 00054',
+  rcs: 'TODO(RCS Lyon 534 232 558 ?)',
+  vat: 'TODO(FR54534232558 ?)',
+  phone: '+33 1 80 91 98 67',
+  email: 'contact@taqt.com',
+  director: 'TODO(nom du directeur de la publication)',
+  president: 'TODO(nom du président de Taqt SAS)',
+};
+const PRIVACY = 'https://www.iubenda.com/privacy-policy/81825284';
+const HOST = 'GitHub, Inc. (GitHub Pages)<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107, USA<br><a href="https://github.com">github.com</a>';
+
+const T = {
+  fr: {
+    title: 'Mentions légales', back: 'Retour au jeu',
+    h_pub: 'Éditeur du site', h_dir: 'Directeur de la publication', h_host: 'Hébergement',
+    h_data: 'Données personnelles et cookies', h_ip: 'Propriété intellectuelle',
+    l_cap: 'SAS au capital de', l_rep: 'Représentée par son président', l_seat: 'Siège social',
+    l_siret: 'SIRET', l_rcs: 'RCS', l_vat: 'TVA intracommunautaire', l_phone: 'Téléphone', l_mail: 'E-mail',
+    data: [
+      'Cleaner Hero se joue sans inscription et ne dépose aucun cookie.',
+      'Vos préférences (langue, son, meilleur score) sont enregistrées uniquement dans votre navigateur et ne nous sont jamais transmises.',
+      'La fréquentation est mesurée avec <a href="https://umami.is">Umami</a>, un outil sans cookie qui ne produit que des statistiques anonymes et agrégées.',
+      'La police de caractères est chargée depuis Google Fonts, et le site est servi par GitHub Pages : comme tout hébergeur, ces services reçoivent votre adresse IP pour afficher la page.',
+      `Pour toute question ou pour exercer vos droits, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>. Voir aussi la <a href="${PRIVACY}">politique de confidentialité de Taqt</a>.`,
+    ],
+    ip: 'Le jeu Cleaner Hero, ses textes, graphismes et musiques, ainsi que les marques Taqt et TaqtOne, sont la propriété de Taqt. Toute reproduction sans autorisation est interdite.',
+  },
+  en: {
+    title: 'Legal notice', back: 'Back to the game',
+    h_pub: 'Publisher', h_dir: 'Publication director', h_host: 'Hosting',
+    h_data: 'Personal data and cookies', h_ip: 'Intellectual property',
+    l_cap: 'French simplified joint-stock company (SAS) with a share capital of', l_rep: 'Represented by its President', l_seat: 'Registered office',
+    l_siret: 'SIRET', l_rcs: 'Trade register (RCS)', l_vat: 'VAT number', l_phone: 'Phone', l_mail: 'Email',
+    data: [
+      'Cleaner Hero is played without signing up and sets no cookies.',
+      'Your preferences (language, sound, best score) are stored only in your browser and are never sent to us.',
+      'Traffic is measured with <a href="https://umami.is">Umami</a>, a cookie-free tool that only produces anonymous, aggregated statistics.',
+      'The font is loaded from Google Fonts and the site is served by GitHub Pages: like any web host, these services receive your IP address in order to display the page.',
+      `For any question or to exercise your rights, write to <a href="mailto:${CO.email}">${CO.email}</a>. See also <a href="${PRIVACY}">Taqt's privacy policy</a>.`,
+    ],
+    ip: 'The Cleaner Hero game, its texts, graphics and music, as well as the Taqt and TaqtOne trademarks, are the property of Taqt. Any reproduction without permission is prohibited.',
+  },
+  de: {
+    title: 'Impressum', back: 'Zurück zum Spiel',
+    h_pub: 'Angaben zum Anbieter', h_dir: 'Verantwortlich für den Inhalt', h_host: 'Hosting',
+    h_data: 'Datenschutz und Cookies', h_ip: 'Urheberrecht',
+    l_cap: 'Vereinfachte Aktiengesellschaft (SAS) nach französischem Recht, Stammkapital', l_rep: 'Vertreten durch den Präsidenten', l_seat: 'Sitz',
+    l_siret: 'SIRET', l_rcs: 'Handelsregister (RCS)', l_vat: 'USt-IdNr.', l_phone: 'Telefon', l_mail: 'E-Mail',
+    data: [
+      'Cleaner Hero wird ohne Anmeldung gespielt und setzt keine Cookies.',
+      'Ihre Einstellungen (Sprache, Ton, Bestpunktzahl) werden nur in Ihrem Browser gespeichert und nie an uns übermittelt.',
+      'Die Besucherzahlen werden mit <a href="https://umami.is">Umami</a> gemessen, einem Tool ohne Cookies, das nur anonyme, zusammengefasste Statistiken erstellt.',
+      'Die Schriftart wird von Google Fonts geladen, und die Website wird über GitHub Pages ausgeliefert: Wie jeder Hoster erhalten diese Dienste Ihre IP-Adresse, um die Seite anzuzeigen.',
+      `Bei Fragen oder zur Ausübung Ihrer Rechte schreiben Sie an <a href="mailto:${CO.email}">${CO.email}</a>. Siehe auch die <a href="${PRIVACY}">Datenschutzerklärung von Taqt</a>.`,
+    ],
+    ip: 'Das Spiel Cleaner Hero, seine Texte, Grafiken und Musik sowie die Marken Taqt und TaqtOne sind Eigentum von Taqt. Jede Vervielfältigung ohne Genehmigung ist untersagt.',
+  },
+  es: {
+    title: 'Aviso legal', back: 'Volver al juego',
+    h_pub: 'Editor del sitio', h_dir: 'Director de la publicación', h_host: 'Alojamiento',
+    h_data: 'Datos personales y cookies', h_ip: 'Propiedad intelectual',
+    l_cap: 'Sociedad por acciones simplificada (SAS) de derecho francés con un capital de', l_rep: 'Representada por su presidente', l_seat: 'Domicilio social',
+    l_siret: 'SIRET', l_rcs: 'Registro mercantil (RCS)', l_vat: 'NIF-IVA', l_phone: 'Teléfono', l_mail: 'Correo electrónico',
+    data: [
+      'Cleaner Hero se juega sin registro y no instala ninguna cookie.',
+      'Tus preferencias (idioma, sonido, mejor puntuación) se guardan solo en tu navegador y nunca se nos envían.',
+      'Las visitas se miden con <a href="https://umami.is">Umami</a>, una herramienta sin cookies que solo genera estadísticas anónimas y agregadas.',
+      'La tipografía se carga desde Google Fonts y el sitio se sirve mediante GitHub Pages: como cualquier alojamiento, estos servicios reciben tu dirección IP para mostrar la página.',
+      `Para cualquier pregunta o para ejercer tus derechos, escribe a <a href="mailto:${CO.email}">${CO.email}</a>. Consulta también la <a href="${PRIVACY}">política de privacidad de Taqt</a>.`,
+    ],
+    ip: 'El juego Cleaner Hero, sus textos, gráficos y música, así como las marcas Taqt y TaqtOne, son propiedad de Taqt. Queda prohibida cualquier reproducción sin autorización.',
+  },
+};
+
+const todo = s => s.replace(/TODO\(([^)]*)\)/g, '<mark>[$1]</mark>');
+const row = (k, v) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`;
+
+function page(l) {
+  const t = T[l];
+  const flags = Object.keys(LEGAL).map(o => o === l
+    ? `<span aria-current="page" lang="${o}">${NAME[o]}</span>`
+    : `<a href="${LEGAL[o]}" hreflang="${o}" lang="${o}">${NAME[o]}</a>`).join('');
+  const alt = Object.keys(LEGAL).map(o => `<link rel="alternate" hreflang="${o}" href="${BASE}${LEGAL[o]}">`).join('\n');
+  return todo(`<!DOCTYPE html>
+<html lang="${l}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${t.title} · Cleaner Hero</title>
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1b1446">
+<link rel="canonical" href="${BASE}${LEGAL[l]}">
+${alt}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800;900&display=swap" rel="stylesheet">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="c9a65a11-532c-4bed-bacb-ec263440e6f8" data-domains="cleaner-hero.com"></script>
+<style>
+:root{--bg:#141032;--ink:#fff;--soft:rgba(255,255,255,.8);--line:rgba(255,255,255,.16);--accent:#ff7ab8;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Outfit","Avenir Next","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:24px 16px 56px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px;font-size:14px}
+nav .langs{display:flex;gap:12px;flex-wrap:wrap}
+a{color:var(--ink);text-underline-offset:3px}
+nav a,nav span{color:var(--soft)}nav span{color:var(--ink);font-weight:700}
+.back{font-weight:700;color:var(--ink);text-decoration:none;border:1.5px solid rgba(255,255,255,.4);border-radius:14px;padding:4px 12px}
+h1{font-size:clamp(28px,6vw,38px);font-weight:900;line-height:1.1;margin:0 0 8px}
+h2{font-size:18px;font-weight:800;color:var(--accent);margin:30px 0 8px}
+p{margin:0 0 10px;color:var(--soft)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:7px 0;border-bottom:1px solid var(--line)}
+th{font-weight:700;width:38%;padding-right:16px}td{color:var(--soft)}
+@media (max-width:520px){th,td{display:block;width:auto;border:0;padding:0}th{padding-top:10px}td{padding-bottom:10px;border-bottom:1px solid var(--line)}}
+mark{background:#ffd84d;color:#141032;padding:0 4px;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<nav><a class="back" href="${GAME[l]}">← ${t.back}</a><div class="langs">${flags}</div></nav>
+<h1>${t.title}</h1>
+<p>Cleaner Hero · <a href="${BASE}${GAME[l]}">cleaner-hero.com</a></p>
+
+<h2>${t.h_pub}</h2>
+<table>
+${row(CO.name, `${t.l_cap} ${CO.capital}`)}
+${row(t.l_rep, CO.president)}
+${row(t.l_seat, CO.address)}
+${row(t.l_siret, CO.siret)}
+${row(t.l_rcs, CO.rcs)}
+${row(t.l_vat, CO.vat)}
+${row(t.l_phone, `<a href="tel:${CO.phone.replace(/\s/g, '')}">${CO.phone}</a>`)}
+${row(t.l_mail, `<a href="mailto:${CO.email}">${CO.email}</a>`)}
+</table>
+
+<h2>${t.h_dir}</h2>
+<p>${CO.director}</p>
+
+<h2>${t.h_host}</h2>
+<p>${HOST}</p>
+
+<h2>${t.h_data}</h2>
+${t.data.map(p => `<p>${p}</p>`).join('\n')}
+
+<h2>${t.h_ip}</h2>
+<p>${t.ip}</p>
+</main>
+</body>
+</html>
+`);
+}
+
+for (const l of Object.keys(LEGAL)) {
+  const out = join(ROOT, LEGAL[l], 'index.html');
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, page(l));
+  console.log('ok', LEGAL[l]);
+}
