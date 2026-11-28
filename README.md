@@ -15,6 +15,7 @@ Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres
 | `index.html` | Le jeu complet, version anglaise (source) |
 | `fr/`, `de/`, `es/` | Versions traduites, générées par `node tools/build-langs.mjs` |
 | `legal/`, `fr/mentions-legales/`, `de/impressum/`, `es/aviso-legal/` | Mentions légales, générées par `node tools/build-legal.mjs` |
+| `fonts/` | Police Outfit hébergée sur le site (licence OFL), sans appel à Google Fonts |
 | `og-image.png` | Image d’aperçu pour LinkedIn et les réseaux sociaux |
 | `favicon.svg`, `apple-touch-icon.png` | Icônes |
 | `robots.txt`, `sitemap.xml` | Référencement |

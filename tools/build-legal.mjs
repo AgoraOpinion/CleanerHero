@@ -19,12 +19,12 @@ const CO = {
   capital: '24 864 €',
   address: 'Le Britannia, Allée C, 7<sup>e</sup> étage<br>20 boulevard Eugène Deruelle<br>69003 Lyon, France',
   siret: '534 232 558 00054',
-  rcs: 'TODO(RCS Lyon 534 232 558 ?)',
-  vat: 'TODO(FR54534232558 ?)',
+  rcs: 'RCS Lyon 534 232 558',
+  vat: 'FR54534232558',
   phone: '+33 1 80 91 98 67',
   email: 'contact@taqt.com',
-  director: 'TODO(nom du directeur de la publication)',
-  president: 'TODO(nom du président de Taqt SAS)',
+  director: 'Bruno Garcia',
+  president: 'Bruno Garcia',
 };
 const PRIVACY = 'https://www.iubenda.com/privacy-policy/81825284';
 const HOST = 'GitHub, Inc. (GitHub Pages)<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107, USA<br><a href="https://github.com">github.com</a>';
@@ -40,7 +40,7 @@ const T = {
       'Cleaner Hero se joue sans inscription et ne dépose aucun cookie.',
       'Vos préférences (langue, son, meilleur score) sont enregistrées uniquement dans votre navigateur et ne nous sont jamais transmises.',
       'La fréquentation est mesurée avec <a href="https://umami.is">Umami</a>, un outil sans cookie qui ne produit que des statistiques anonymes et agrégées.',
-      'La police de caractères est chargée depuis Google Fonts, et le site est servi par GitHub Pages : comme tout hébergeur, ces services reçoivent votre adresse IP pour afficher la page.',
+      'Le site est servi par GitHub Pages : comme tout hébergeur, ce service reçoit votre adresse IP pour afficher la page.',
       `Pour toute question ou pour exercer vos droits, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>. Voir aussi la <a href="${PRIVACY}">politique de confidentialité de Taqt</a>.`,
     ],
     ip: 'Le jeu Cleaner Hero, ses textes, graphismes et musiques, ainsi que les marques Taqt et TaqtOne, sont la propriété de Taqt. Toute reproduction sans autorisation est interdite.',
@@ -55,7 +55,7 @@ const T = {
       'Cleaner Hero is played without signing up and sets no cookies.',
       'Your preferences (language, sound, best score) are stored only in your browser and are never sent to us.',
       'Traffic is measured with <a href="https://umami.is">Umami</a>, a cookie-free tool that only produces anonymous, aggregated statistics.',
-      'The font is loaded from Google Fonts and the site is served by GitHub Pages: like any web host, these services receive your IP address in order to display the page.',
+      'The site is served by GitHub Pages: like any web host, this service receives your IP address in order to display the page.',
       `For any question or to exercise your rights, write to <a href="mailto:${CO.email}">${CO.email}</a>. See also <a href="${PRIVACY}">Taqt's privacy policy</a>.`,
     ],
     ip: 'The Cleaner Hero game, its texts, graphics and music, as well as the Taqt and TaqtOne trademarks, are the property of Taqt. Any reproduction without permission is prohibited.',
@@ -70,7 +70,7 @@ const T = {
       'Cleaner Hero wird ohne Anmeldung gespielt und setzt keine Cookies.',
       'Ihre Einstellungen (Sprache, Ton, Bestpunktzahl) werden nur in Ihrem Browser gespeichert und nie an uns übermittelt.',
       'Die Besucherzahlen werden mit <a href="https://umami.is">Umami</a> gemessen, einem Tool ohne Cookies, das nur anonyme, zusammengefasste Statistiken erstellt.',
-      'Die Schriftart wird von Google Fonts geladen, und die Website wird über GitHub Pages ausgeliefert: Wie jeder Hoster erhalten diese Dienste Ihre IP-Adresse, um die Seite anzuzeigen.',
+      'Die Website wird über GitHub Pages ausgeliefert: Wie jeder Hoster erhält dieser Dienst Ihre IP-Adresse, um die Seite anzuzeigen.',
       `Bei Fragen oder zur Ausübung Ihrer Rechte schreiben Sie an <a href="mailto:${CO.email}">${CO.email}</a>. Siehe auch die <a href="${PRIVACY}">Datenschutzerklärung von Taqt</a>.`,
     ],
     ip: 'Das Spiel Cleaner Hero, seine Texte, Grafiken und Musik sowie die Marken Taqt und TaqtOne sind Eigentum von Taqt. Jede Vervielfältigung ohne Genehmigung ist untersagt.',
@@ -85,7 +85,7 @@ const T = {
       'Cleaner Hero se juega sin registro y no instala ninguna cookie.',
       'Tus preferencias (idioma, sonido, mejor puntuación) se guardan solo en tu navegador y nunca se nos envían.',
       'Las visitas se miden con <a href="https://umami.is">Umami</a>, una herramienta sin cookies que solo genera estadísticas anónimas y agregadas.',
-      'La tipografía se carga desde Google Fonts y el sitio se sirve mediante GitHub Pages: como cualquier alojamiento, estos servicios reciben tu dirección IP para mostrar la página.',
+      'El sitio se sirve mediante GitHub Pages: como cualquier alojamiento, este servicio recibe tu dirección IP para mostrar la página.',
       `Para cualquier pregunta o para ejercer tus derechos, escribe a <a href="mailto:${CO.email}">${CO.email}</a>. Consulta también la <a href="${PRIVACY}">política de privacidad de Taqt</a>.`,
     ],
     ip: 'El juego Cleaner Hero, sus textos, gráficos y música, así como las marcas Taqt y TaqtOne, son propiedad de Taqt. Queda prohibida cualquier reproducción sin autorización.',
@@ -113,8 +113,9 @@ function page(l) {
 ${alt}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Outfit";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/outfit-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Outfit";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/outfit-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c9a65a11-532c-4bed-bacb-ec263440e6f8" data-domains="cleaner-hero.com"></script>
 <style>
 :root{--bg:#141032;--ink:#fff;--soft:rgba(255,255,255,.8);--line:rgba(255,255,255,.16);--accent:#ff7ab8;color-scheme:dark}
