@@ -37,13 +37,13 @@ const T = {
     l_cap: 'SAS au capital de', l_rep: 'Représentée par son président', l_seat: 'Siège social',
     l_siret: 'SIRET', l_rcs: 'RCS', l_vat: 'TVA intracommunautaire', l_phone: 'Téléphone', l_mail: 'E-mail',
     data: [
-      'Cleaner Hero se joue sans inscription et ne dépose aucun cookie.',
+      'Airport Cleaner Hero se joue sans inscription et ne dépose aucun cookie.',
       'Vos préférences (langue, son, meilleur score) sont enregistrées uniquement dans votre navigateur et ne nous sont jamais transmises.',
       'La fréquentation est mesurée avec <a href="https://umami.is">Umami</a>, un outil sans cookie qui ne produit que des statistiques anonymes et agrégées.',
       'Le site est servi par GitHub Pages : comme tout hébergeur, ce service reçoit votre adresse IP pour afficher la page.',
       `Pour toute question ou pour exercer vos droits, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>. Voir aussi la <a href="${PRIVACY}">politique de confidentialité de Taqt</a>.`,
     ],
-    ip: 'Le jeu Cleaner Hero, ses textes, graphismes et musiques, ainsi que les marques Taqt et TaqtOne, sont la propriété de Taqt. Toute reproduction sans autorisation est interdite.',
+    ip: 'Le jeu Airport Cleaner Hero, ses textes, graphismes et musiques, ainsi que les marques Taqt et TaqtOne, sont la propriété de Taqt. Toute reproduction sans autorisation est interdite.',
   },
   en: {
     title: 'Legal notice', back: 'Back to the game',
@@ -52,13 +52,13 @@ const T = {
     l_cap: 'French simplified joint-stock company (SAS) with a share capital of', l_rep: 'Represented by its President', l_seat: 'Registered office',
     l_siret: 'SIRET', l_rcs: 'Trade register (RCS)', l_vat: 'VAT number', l_phone: 'Phone', l_mail: 'Email',
     data: [
-      'Cleaner Hero is played without signing up and sets no cookies.',
+      'Airport Cleaner Hero is played without signing up and sets no cookies.',
       'Your preferences (language, sound, best score) are stored only in your browser and are never sent to us.',
       'Traffic is measured with <a href="https://umami.is">Umami</a>, a cookie-free tool that only produces anonymous, aggregated statistics.',
       'The site is served by GitHub Pages: like any web host, this service receives your IP address in order to display the page.',
       `For any question or to exercise your rights, write to <a href="mailto:${CO.email}">${CO.email}</a>. See also <a href="${PRIVACY}">Taqt's privacy policy</a>.`,
     ],
-    ip: 'The Cleaner Hero game, its texts, graphics and music, as well as the Taqt and TaqtOne trademarks, are the property of Taqt. Any reproduction without permission is prohibited.',
+    ip: 'The Airport Cleaner Hero game, its texts, graphics and music, as well as the Taqt and TaqtOne trademarks, are the property of Taqt. Any reproduction without permission is prohibited.',
   },
   de: {
     title: 'Impressum', back: 'Zurück zum Spiel',
@@ -67,13 +67,13 @@ const T = {
     l_cap: 'Vereinfachte Aktiengesellschaft (SAS) nach französischem Recht, Stammkapital', l_rep: 'Vertreten durch den Präsidenten', l_seat: 'Sitz',
     l_siret: 'SIRET', l_rcs: 'Handelsregister (RCS)', l_vat: 'USt-IdNr.', l_phone: 'Telefon', l_mail: 'E-Mail',
     data: [
-      'Cleaner Hero wird ohne Anmeldung gespielt und setzt keine Cookies.',
+      'Airport Cleaner Hero wird ohne Anmeldung gespielt und setzt keine Cookies.',
       'Ihre Einstellungen (Sprache, Ton, Bestpunktzahl) werden nur in Ihrem Browser gespeichert und nie an uns übermittelt.',
       'Die Besucherzahlen werden mit <a href="https://umami.is">Umami</a> gemessen, einem Tool ohne Cookies, das nur anonyme, zusammengefasste Statistiken erstellt.',
       'Die Website wird über GitHub Pages ausgeliefert: Wie jeder Hoster erhält dieser Dienst Ihre IP-Adresse, um die Seite anzuzeigen.',
       `Bei Fragen oder zur Ausübung Ihrer Rechte schreiben Sie an <a href="mailto:${CO.email}">${CO.email}</a>. Siehe auch die <a href="${PRIVACY}">Datenschutzerklärung von Taqt</a>.`,
     ],
-    ip: 'Das Spiel Cleaner Hero, seine Texte, Grafiken und Musik sowie die Marken Taqt und TaqtOne sind Eigentum von Taqt. Jede Vervielfältigung ohne Genehmigung ist untersagt.',
+    ip: 'Das Spiel Airport Cleaner Hero, seine Texte, Grafiken und Musik sowie die Marken Taqt und TaqtOne sind Eigentum von Taqt. Jede Vervielfältigung ohne Genehmigung ist untersagt.',
   },
   es: {
     title: 'Aviso legal', back: 'Volver al juego',
@@ -82,13 +82,13 @@ const T = {
     l_cap: 'Sociedad por acciones simplificada (SAS) de derecho francés con un capital de', l_rep: 'Representada por su presidente', l_seat: 'Domicilio social',
     l_siret: 'SIRET', l_rcs: 'Registro mercantil (RCS)', l_vat: 'NIF-IVA', l_phone: 'Teléfono', l_mail: 'Correo electrónico',
     data: [
-      'Cleaner Hero se juega sin registro y no instala ninguna cookie.',
+      'Airport Cleaner Hero se juega sin registro y no instala ninguna cookie.',
       'Tus preferencias (idioma, sonido, mejor puntuación) se guardan solo en tu navegador y nunca se nos envían.',
       'Las visitas se miden con <a href="https://umami.is">Umami</a>, una herramienta sin cookies que solo genera estadísticas anónimas y agregadas.',
       'El sitio se sirve mediante GitHub Pages: como cualquier alojamiento, este servicio recibe tu dirección IP para mostrar la página.',
       `Para cualquier pregunta o para ejercer tus derechos, escribe a <a href="mailto:${CO.email}">${CO.email}</a>. Consulta también la <a href="${PRIVACY}">política de privacidad de Taqt</a>.`,
     ],
-    ip: 'El juego Cleaner Hero, sus textos, gráficos y música, así como las marcas Taqt y TaqtOne, son propiedad de Taqt. Queda prohibida cualquier reproducción sin autorización.',
+    ip: 'El juego Airport Cleaner Hero, sus textos, gráficos y música, así como las marcas Taqt y TaqtOne, son propiedad de Taqt. Queda prohibida cualquier reproducción sin autorización.',
   },
 };
 
@@ -106,7 +106,7 @@ function page(l) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${t.title} · Cleaner Hero</title>
+<title>${t.title} · Airport Cleaner Hero</title>
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#1b1446">
 <link rel="canonical" href="${BASE}${LEGAL[l]}">
@@ -141,7 +141,7 @@ mark{background:#ffd84d;color:#141032;padding:0 4px;border-radius:3px}
 <main>
 <nav><a class="back" href="${GAME[l]}">← ${t.back}</a><div class="langs">${flags}</div></nav>
 <h1>${t.title}</h1>
-<p>Cleaner Hero · <a href="${BASE}${GAME[l]}">cleaner-hero.com</a></p>
+<p>Airport Cleaner Hero · <a href="${BASE}${GAME[l]}">cleaner-hero.com</a></p>
 
 <h2>${t.h_pub}</h2>
 <table>
