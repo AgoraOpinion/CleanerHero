@@ -17,7 +17,7 @@ Vous êtes agent d’entretien dans un aéroport : gardez les sanitaires propres
 | `legal/`, `fr/mentions-legales/`, `de/impressum/`, `es/aviso-legal/` | Mentions légales, générées par `node tools/build-legal.mjs` |
 | `fonts/` | Police Outfit hébergée sur le site (licence OFL), sans appel à Google Fonts |
 | `og-image.png` | Image d’aperçu pour LinkedIn et les réseaux sociaux |
-| `favicon.svg`, `apple-touch-icon.png` | Icônes |
+| `favicon.svg`, `favicon.ico`, `favicon-96x96.png`, `icon-192.png`, `apple-touch-icon.png` | Icônes (le `.ico` et les PNG servent à Google, qui affiche mal un favicon SVG seul) |
 | `robots.txt`, `sitemap.xml` | Référencement |
 
 ## Publication
