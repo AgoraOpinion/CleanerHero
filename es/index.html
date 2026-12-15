@@ -455,7 +455,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
     <div class="card">
       <h2 data-i="howto">Cómo se juega</h2>
       <ol class="hsteps" id="hsteps"></ol>
-      <p class="hbonus" data-i="hbonus">Bonus: de paso, resuelve lo que empieza a faltar, antes de que te lo pidan. Te da puntos.</p>
+      <p class="hbonus" data-i="hbonus">Bonus: repón antes de que te lo pidan.</p>
       <div class="hctrl"><p class="ctrl" id="ctrltxt"></p>
       <p class="ctrl" id="ruletxt" style="background:color-mix(in srgb,var(--bad) 12%,transparent)"></p></div>
       <div class="btnrow"><button class="btn" id="howgo" type="button"></button></div>
@@ -547,36 +547,36 @@ const TOUCH=(window.matchMedia&&matchMedia('(pointer:coarse)').matches)||('ontou
    ===================================================================== */
 const I18N={
 fr:{
- hbonus:'Bonus : réglez en passant ce qui commence à manquer, avant qu’on vous le demande. Ça rapporte des points.',
+ hbonus:'Bonus : rechargez avant qu’on vous le demande.',
  lb_chal:'Défiez vos collègues et les autres pays au tableau des héros !',
- h_zone:'Consigne vague : faites le tour des sanitaires marqués d’un « ? » et regardez leurs bornes.',
+ h_zone:'Mission floue : regardez les bornes des sanitaires « ? ».',
  r_work:'Interventions',r_bonus2:'Bonus satisfaction ({s} %)',r_day:'Total de la journée',lb_loading:'Chargement du tableau…',
  lb_title:"Tableau des héros",lb_pct:"Après {day}, vous faites mieux que {n} % des joueurs.",lb_pctw:"Sur la semaine, vous faites mieux que {n} % des joueurs.",lb_few:"Vous êtes parmi les tout premiers joueurs : votre score compte !",lb_join:"Inscrire mon score",lb_joind:"Apparaissez au tableau des héros : votre score se mettra à jour chaque jour.",lb_name:"Prénom",lb_company:"Entreprise (facultatif)",lb_country:"Pays",lb_notice:"Votre prénom, votre entreprise et votre pays seront visibles par tous.",lb_remove:"Les faire retirer",lb_save:"Enregistrer",lb_later:"Plus tard",lb_saving:"Enregistrement…",lb_saved:"Votre score est au tableau des héros.",lb_rank:"Vous êtes {n} au tableau des héros !",lb_refused:"Ce prénom n’a pas été accepté : vous apparaissez comme « Héros anonyme ».",lb_anon:"Héros anonyme",lb_see:"Voir le tableau",lb_all:"Général",lb_co:"Entreprises",lb_ct:"Pays",lb_err:"Tableau des héros indisponible pour le moment.",lb_badname:"Prénom : 2 à 20 lettres, sans chiffres.",lb_badco:"Entreprise : 40 caractères au maximum, sans lien.",lb_quitq:"Inscrire votre score au tableau des héros avant de partir ?",lb_savequit:"Enregistrer et quitter",lb_nosave:"Quitter sans enregistrer",lb_team:"{n} joueur(s)",
  seo_title:"Airport Cleaner Hero · Jeu de nettoyage gratuit en ligne, en aéroport",seo_desc:"Jouez à Airport Cleaner Hero, un jeu de nettoyage gratuit en ligne : agent d’entretien en aéroport, gardez les sanitaires propres et les usagers satisfaits. Sans téléchargement, sur mobile et PC.",og_title:"Airport Cleaner Hero · Tiendrez-vous une semaine comme agent d’entretien en aéroport ?",og_desc:"Le serious game gratuit de TaqtOne : trouvez le bon sanitaire, réglez le problème, badgez la borne. Jouable en quelques minutes, sur mobile ou ordinateur.",og_alt:"Écran-titre du jeu Airport Cleaner Hero dans un aéroport",nojs:"Airport Cleaner Hero est un jeu gratuit jouable dans le navigateur. Activez JavaScript pour jouer.",a_pause:"Pause",a_snd:"Son",more:"Le jeu en bref",about_h2:"Airport Cleaner Hero, le jeu de nettoyage gratuit en ligne",about_p1:"Airport Cleaner Hero est un jeu de nettoyage gratuit qui se joue en ligne, directement dans le navigateur, sur mobile comme sur ordinateur, sans téléchargement ni inscription. À mi-chemin entre la simulation de ménage et le jeu de gestion, il vous met dans la peau d’un agent d’entretien dans un aéroport : les vols s’enchaînent, les passagers passent par les sanitaires, et votre mission est de les garder propres pendant toute une semaine.",about_h3a:"Comment jouer à ce jeu de nettoyage",about_p2:"Votre manager vous transmet les signalements du terrain : papier toilette épuisé, savon vide, poubelle pleine, sol sale, sèche-mains en panne ou fuite d’eau. Trouvez le bon sanitaire, réglez le problème, puis badgez la borne TaqtOne pour valider votre passage. Plus vous êtes rapide, plus vous marquez de points. Mais si la satisfaction des usagers tombe trop bas, la partie est perdue.",about_h3b:"Pourquoi ce jeu ?",about_p3:"Dans la peau d’un agent d’entretien, découvrez l’exigence d’un métier essentiel, mais trop souvent invisible :",about_l1:"des demandes qui tombent sans prévenir",about_l2:"des sanitaires dispersés aux quatre coins du terminal",about_l3:"des pics de fréquentation à chaque vol",about_l4:"la pression constante de la satisfaction des usagers",about_p4:"Derrière chaque sanitaire propre, il y a le savoir-faire, la réactivité et l’engagement des agents et des entreprises de propreté.",about_p5:"Le jeu montre aussi comment la technologie les aide à mieux s’organiser. Avec TaqtOne, la borne connectée créée par Taqt, les avis et les demandes des usagers remontent en temps réel, et chaque passage est enregistré d’un simple badge.",about_p6:"Résultat : les agents interviennent là où on a vraiment besoin d’eux, et le travail des équipes et des entreprises de propreté est enfin visible et reconnu.",faq_a4:"À tous les amateurs de jeux de nettoyage et de ménage, et à tous ceux qui veulent mieux comprendre les métiers de la propreté : gestionnaires de sites, entreprises de propreté, équipes de formation ou simples curieux.",faq_q4:"À qui s’adresse ce jeu ?",faq_a3:"Chaque journée de jeu dure environ une minute et demie : une semaine complète de sept jours se joue donc en une dizaine de minutes. Idéal pour une pause.",faq_q3:"Combien de temps dure une partie ?",faq_a2:"Oui. Airport Cleaner Hero fonctionne dans n’importe quel navigateur récent, sur smartphone, tablette ou ordinateur, au doigt, à la souris ou au clavier.",faq_q2:"Peut-on y jouer sur mobile ?",faq_a1:"Oui. Ce jeu de nettoyage est entièrement gratuit et se joue en ligne : pas de téléchargement, pas d’inscription, rien à installer.",faq_q1:"Airport Cleaner Hero est-il gratuit ?",about_h3c:"Questions fréquentes",about_langs:"Disponible en français, anglais, allemand et espagnol.",about_link:"Découvrir TaqtOne sur taqt.com",legal:"Mentions légales",
- ty_round:'Ronde de contrôle',m_round:'Passe contrôler les sanitaires {wc} et badge la borne : le dernier passage affiché commence à dater.',brk_go:'Salle de pause · instructions',
- w_paper:'Recharge du papier',w_soap:'Recharge du savon',w_bin:'Vidage de la poubelle',w_stain:'Nettoyage du sol',w_dryer:'Réparation',w_leak:'Réparation de la fuite',over_t:'Service interrompu',over_d:'La satisfaction des usagers est tombée sous {n} %. Votre manager reprend la main.',retry:'Recommencer la journée',warn:'Satisfaction critique ! Sous {n} %, la partie est perdue.',rule:'Attention : si la satisfaction tombe sous {n} %, la partie est perdue.',
+ ty_round:'Ronde de contrôle',m_round:'Fais un contrôle aux sanitaires {wc}, puis badge.',brk_go:'Salle de pause · instructions',
+ w_paper:'Recharge du papier',w_soap:'Recharge du savon',w_bin:'Vidage de la poubelle',w_stain:'Nettoyage du sol',w_dryer:'Réparation',w_leak:'Réparation de la fuite',over_t:'Service interrompu',over_d:'La satisfaction des usagers est tombée sous {n} %. Votre manager reprend la main.',retry:'Recommencer la journée',warn:'Satisfaction critique ! Sous {n} %, la partie est perdue.',rule:'Sous {n} % de satisfaction, la partie est perdue.',
  name:'Français',tagline:'Le bon sanitaire, au bon moment.',play:'JOUER',howto:'Comment jouer',byline:'Un serious game',best:'Record : {n}',
- h1t:'Recevez vos missions',h1d:'Votre manager vous les donne en salle de pause, ou vient à votre rencontre.',
- h2t:'Foncez au bon sanitaire',h2d:'Suivez la flèche. Les couloirs de service hachurés sont des raccourcis réservés au personnel.',
- h3t:'Réglez le problème',h3d:'Arrêtez-vous à côté du cercle rose : votre agent intervient tout seul. Trop de monde ? Il faut attendre.',
- h4t:'Badgez la borne TaqtOne',h4d:'Placez-vous devant la borne à l’entrée et badgez pour valider. Plus vous êtes rapide, plus ça rapporte.',
- c_touch:'Pour avancer : posez le pouce n’importe où sur l’écran et faites-le glisser dans la direction voulue.',
- c_kb:'Pour avancer : flèches du clavier ou ZQSD, ou maintenez le clic de la souris : l’agent va vers le curseur. Badger : Espace. Plan : M.',
+ h1t:'Recevez vos missions',h1d:'Le manager vous les donne.',
+ h2t:'Foncez au bon sanitaire',h2d:'Suivez la flèche. Les couloirs hachurés sont des raccourcis.',
+ h3t:'Réglez le problème',h3d:'Arrêtez-vous près du cercle rose.',
+ h4t:'Badgez la borne TaqtOne',h4d:'À l’entrée. Plus vite, plus de points.',
+ c_touch:'Glissez le pouce pour avancer.',
+ c_kb:'Flèches ou ZQSD (ou clic maintenu) pour avancer. Espace : badger. M : plan.',
  go:'C’est parti',
  days:['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche'],dshort:['Lun.','Mar.','Mer.','Jeu.','Ven.','Sam.','Dim.'],
  sat:'Satisfaction',score:'Points',map:'Plan',mgr:'Votre manager',
- empty:'Aucune mission. Passez en salle de pause prendre vos instructions.',
+ empty:'Aucune mission : passez en salle de pause.',
  crowd:'Trop de monde ({n}) : patientez…',
- fixedmsg:'Réglé ! Allez badger la borne TaqtOne à l’entrée.',prevmsg:'Bien vu ! Badgez la borne pour valider.',partmsg:'Encore {n} tache(s) à nettoyer.',
+ fixedmsg:'Réglé ! Badgez la borne à l’entrée.',prevmsg:'Bien vu ! Badgez pour valider.',partmsg:'Encore {n} tache(s) à nettoyer.',
  badgeok:'Passage validé : +{p} points',badgenone:'Rien à valider pour l’instant',routine:'Ronde enregistrée : +{p} points',
  mgrnone:'Rien de nouveau. Fais ta ronde et surveille les bornes.',seek:'Votre manager vous cherche',
  late:'en retard',tobadge:'à badger',validated:'validé',initiative:'initiative',
  ty_paper:'Papier toilette',ty_soap:'Savon',ty_bin:'Poubelle pleine',ty_dirty:'Sol sale',ty_dryer:'Sèche-mains en panne',ty_leak:'Fuite d’eau',
  g_supply:'Consommables ?',g_clean:'Nettoyage ?',g_unhappy:'Insatisfaction ?',
  m_paper:'Plus de papier toilette aux sanitaires {wc}.',m_soap:'Plus de savon aux sanitaires {wc}.',m_bin:'La poubelle déborde aux sanitaires {wc}.',m_dirty:'Le sol est sale aux sanitaires {wc}.',m_dryer:'Sèche-mains en panne aux sanitaires {wc}.',m_leak:'Fuite d’eau aux sanitaires {wc}. C’est urgent !',
- m_first:'Bonjour ! Le papier n’a pas été rechargé hier soir aux sanitaires {wc}. Commence par là.',
- v_supply:'Demande « Consommables » sur la borne {wc}. Vois ce qui manque.',v_clean:'Demande « Nettoyage » sur la borne {wc}.',v_unhappy:'Les smileys rouges s’accumulent aux sanitaires {wc}. Trouve ce qui cloche.',
- z_supply:'Il manque des consommables quelque part en {zone}. Les bornes te diront où.',z_clean:'On me demande un nettoyage en {zone}, sans plus de détail. Regarde les bornes.',z_unhappy:'Des usagers mécontents en {zone}… Fais le tour des bornes.',
+ m_first:'Bonjour ! Plus de papier aux sanitaires {wc}. Commence par là.',
+ v_supply:'Demande « Consommables » sur la borne {wc}.',v_clean:'Demande « Nettoyage » sur la borne {wc}.',v_unhappy:'Usagers mécontents aux sanitaires {wc}. Va voir.',
+ z_supply:'Il manque des consommables en {zone}. Regarde les bornes.',z_clean:'Nettoyage demandé en {zone}. Regarde les bornes.',z_unhappy:'Usagers mécontents en {zone}. Regarde les bornes.',
  zone_A:'Jetée A',zone_B:'Jetée B',zone_C:'zone centrale',zone_H:'hall public',pier_A:'Jetée A',pier_B:'Jetée B',pier_C:'Jetée C',
  p_break:'Salle de pause',p_svc:'PERSONNEL',p_checkin:'Enregistrement',p_bag:'Bagages',p_sec:'Contrôle',p_exit:'Sortie',gate:'Porte',gates:'Portes',p_board:'Missions',
  s1:'Café',s2:'Presse',s3:'Duty Free',s4:'Snack',
@@ -593,39 +593,39 @@ fr:{
  cta:'Découvrir TaqtOne',share:'Partager mon score',replay:'Rejouer',copied:'Texte copié !',
  sharetxt:'J’ai fait {n} points et {s} % de satisfaction à Airport Cleaner Hero, le serious game des bornes TaqtOne.',
  paused:'Pause',resume:'Reprendre',quit:'Quitter',snd_on:'Son activé',snd_off:'Son coupé',
- h_mgr:'Approchez-vous de votre manager pour recevoir vos missions.',h_go:'Suivez la flèche jusqu’au sanitaire indiqué.',h_find:'Arrêtez-vous à côté du cercle rose pour intervenir.',h_badge:'Sortez et placez-vous devant la borne TaqtOne pour badger.',h_tag:'Badgez en bas de la borne pour valider votre passage.',h_idle:'Plus de mission : passez en salle de pause prendre vos instructions.'
+ h_move:'Glissez le pouce pour avancer.',h_movek:'Flèches, ZQSD ou clic maintenu pour avancer.',h_mgr:'Allez voir votre manager.',h_go:'Suivez la flèche rose.',h_find:'Arrêtez-vous près du cercle rose.',h_badge:'Badgez la borne à l’entrée.',h_tag:'Badgez en bas de la borne.'
 },
 en:{
- hbonus:'Bonus: while you are there, fix whatever is running low before anyone asks. It earns you points.',
+ hbonus:'Bonus: restock before anyone asks.',
  lb_chal:'Take on your colleagues and other countries on the heroes board!',
- h_zone:'Vague request: check the restrooms marked with a “?” and look at their devices.',
+ h_zone:'Vague task: check the devices of the “?” restrooms.',
  r_work:'Jobs done',r_bonus2:'Satisfaction bonus ({s}%)',r_day:'Day total',lb_loading:'Loading the board…',
  lb_title:"Heroes board",lb_pct:"After {day}, you are ahead of {n}% of players.",lb_pctw:"Over the whole week, you are ahead of {n}% of players.",lb_few:"You are among the very first players: your score counts!",lb_join:"Add my score",lb_joind:"Join the heroes board: your score will update every day.",lb_name:"First name",lb_company:"Company (optional)",lb_country:"Country",lb_notice:"Your first name, company and country will be visible to everyone.",lb_remove:"Ask for removal",lb_save:"Save",lb_later:"Later",lb_saving:"Saving…",lb_saved:"Your score is on the heroes board.",lb_rank:"You are {n} on the heroes board!",lb_refused:"This first name was not accepted: you appear as “Anonymous hero”.",lb_anon:"Anonymous hero",lb_see:"See the board",lb_all:"Overall",lb_co:"Companies",lb_ct:"Countries",lb_err:"The heroes board is unavailable right now.",lb_badname:"First name: 2 to 20 letters, no digits.",lb_badco:"Company: 40 characters max, no links.",lb_quitq:"Add your score to the heroes board before you leave?",lb_savequit:"Save and quit",lb_nosave:"Quit without saving",lb_team:"{n} player(s)",
  seo_title:"Airport Cleaner Hero · Free Online Cleaning Game & Simulator",seo_desc:"Play Airport Cleaner Hero, a free online cleaning game: as an airport cleaner, keep the restrooms spotless and travellers happy all week. No download, on mobile or desktop.",og_title:"Airport Cleaner Hero · Can you last a week as an airport cleaner?",og_desc:"The free TaqtOne serious game: find the right restroom, fix the problem, tag the device. Playable in minutes, on mobile or desktop.",og_alt:"Airport Cleaner Hero title screen in an airport",nojs:"Airport Cleaner Hero is a free game you play in your browser. Enable JavaScript to play.",a_pause:"Pause",a_snd:"Sound",more:"About the game",about_h2:"Airport Cleaner Hero, the free online cleaning game",about_p1:"Airport Cleaner Hero is a free cleaning game you play online, right in your browser, on mobile or desktop, with no download and no sign-up. Half cleaning simulator, half management game, it puts you in the shoes of an airport cleaner: flights keep coming, passengers use the restrooms, and your mission is to keep them clean for a whole week.",about_h3a:"How to play this cleaning game",about_p2:"Your manager passes on reports from the field: no toilet paper, empty soap, overflowing bin, dirty floor, broken hand dryer or a water leak. Find the right restroom, fix the problem, then tag the TaqtOne device to validate your visit. The faster you are, the more points you score. But if user satisfaction drops too low, the game is over.",about_h3b:"Why this game?",about_p3:"Step into the shoes of a cleaner and discover how demanding an essential yet too often invisible job really is:",about_l1:"requests that come out of nowhere",about_l2:"restrooms spread across the terminal",about_l3:"rushes with every flight",about_l4:"constant pressure to keep users satisfied",about_p4:"Behind every clean restroom lie the skills, responsiveness and commitment of cleaners and cleaning companies.",about_p5:"The game also shows how technology helps them work smarter. With TaqtOne, the connected device created by Taqt, user feedback and requests come in in real time, and every visit is recorded with a simple tag.",about_p6:"The result: cleaners go where they are really needed, and the work of cleaning teams and companies finally gets the visibility and recognition it deserves.",faq_a4:"For anyone who enjoys cleaning games and simulators, and for everyone who wants to understand the cleaning profession better: facility managers, cleaning companies, training teams or simply curious players.",faq_q4:"Who is this game for?",faq_a3:"Each in-game day lasts about a minute and a half, so a full seven-day week takes around ten minutes. Perfect for a quick break.",faq_q3:"How long does a game last?",faq_a2:"Yes. Airport Cleaner Hero runs in any recent browser, on smartphone, tablet or computer, with touch, mouse or keyboard controls.",faq_q2:"Can I play on my phone?",faq_a1:"Yes. This cleaning game is completely free to play online: no download, no sign-up, nothing to install.",faq_q1:"Is Airport Cleaner Hero free?",about_h3c:"Frequently asked questions",about_langs:"Available in English, French, German and Spanish.",about_link:"Discover TaqtOne on taqt.com",legal:"Legal notice",
- ty_round:'Check round',m_round:'Go and check restroom {wc} and tag the device: the last visit shown is getting old.',brk_go:'Break room · instructions',
- w_paper:'Restocking paper',w_soap:'Refilling soap',w_bin:'Emptying the bin',w_stain:'Cleaning the floor',w_dryer:'Repairing',w_leak:'Fixing the leak',over_t:'Shift cut short',over_d:'User satisfaction fell below {n}%. Your manager is taking over.',retry:'Retry the day',warn:'Satisfaction is critical! Below {n}%, the game is lost.',rule:'Careful: if satisfaction falls below {n}%, the game is lost.',
+ ty_round:'Check round',m_round:'Check restroom {wc}, then tag the device.',brk_go:'Break room · instructions',
+ w_paper:'Restocking paper',w_soap:'Refilling soap',w_bin:'Emptying the bin',w_stain:'Cleaning the floor',w_dryer:'Repairing',w_leak:'Fixing the leak',over_t:'Shift cut short',over_d:'User satisfaction fell below {n}%. Your manager is taking over.',retry:'Retry the day',warn:'Satisfaction is critical! Below {n}%, the game is lost.',rule:'Below {n}% satisfaction, the game is lost.',
  name:'English',tagline:'The right restroom, at the right time.',play:'PLAY',howto:'How to play',byline:'A serious game by',best:'Best: {n}',
- h1t:'Get your tasks',h1d:'Your manager hands them out in the break room, or comes to find you.',
- h2t:'Rush to the right restroom',h2d:'Follow the arrow. Hatched service corridors are staff-only shortcuts.',
- h3t:'Fix the problem',h3d:'Stop next to the pink circle: your cleaner gets to work. Too crowded? You have to wait.',
- h4t:'Tag the TaqtOne device',h4d:'Stand in front of the device at the entrance and tag to validate. The faster you are, the more you score.',
- c_touch:'To move: put your thumb anywhere on the screen and drag it in the direction you want.',
- c_kb:'To move: arrow keys or WASD, or hold the mouse button: your cleaner walks towards the pointer. Tag: Space. Map: M.',
+ h1t:'Get your tasks',h1d:'Your manager hands them out.',
+ h2t:'Rush to the right restroom',h2d:'Follow the arrow. Hatched corridors are shortcuts.',
+ h3t:'Fix the problem',h3d:'Stop next to the pink circle.',
+ h4t:'Tag the TaqtOne device',h4d:'At the entrance. The faster, the more points.',
+ c_touch:'Drag your thumb to move.',
+ c_kb:'Arrow keys or WASD (or hold the mouse) to move. Space: tag. M: map.',
  go:'Let’s go',
  days:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],dshort:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
  sat:'Satisfaction',score:'Points',map:'Map',mgr:'Your manager',
- empty:'No task. Drop by the break room to get your instructions.',
+ empty:'No task: head to the break room.',
  crowd:'Too crowded ({n}): please wait…',
- fixedmsg:'Fixed! Go tag the TaqtOne device at the entrance.',prevmsg:'Well spotted! Tag the device to validate.',partmsg:'{n} more stain(s) to clean.',
+ fixedmsg:'Fixed! Tag the device at the entrance.',prevmsg:'Well spotted! Tag to validate.',partmsg:'{n} more stain(s) to clean.',
  badgeok:'Visit validated: +{p} points',badgenone:'Nothing to validate yet',routine:'Round recorded: +{p} points',
  mgrnone:'Nothing new. Do your round and keep an eye on the devices.',seek:'Your manager is looking for you',
  late:'late',tobadge:'tag it',validated:'validated',initiative:'initiative',
  ty_paper:'Toilet paper',ty_soap:'Soap',ty_bin:'Bin full',ty_dirty:'Dirty floor',ty_dryer:'Hand dryer broken',ty_leak:'Water leak',
  g_supply:'Supplies?',g_clean:'Cleaning?',g_unhappy:'Unhappy users?',
  m_paper:'No toilet paper left in restroom {wc}.',m_soap:'No soap left in restroom {wc}.',m_bin:'The bin is overflowing in restroom {wc}.',m_dirty:'The floor is dirty in restroom {wc}.',m_dryer:'Hand dryer broken in restroom {wc}.',m_leak:'Water leak in restroom {wc}. It’s urgent!',
- m_first:'Morning! Toilet paper wasn’t restocked last night in restroom {wc}. Start there.',
- v_supply:'“Supply” request on device {wc}. See what’s missing.',v_clean:'“Cleaning” request on device {wc}.',v_unhappy:'Red smileys are piling up at restroom {wc}. Find out what’s wrong.',
- z_supply:'Supplies are missing somewhere in {zone}. The devices will tell you where.',z_clean:'I have a cleaning request in {zone}, no details. Check the devices.',z_unhappy:'Unhappy users in {zone}… Go round the devices.',
+ m_first:'Morning! No paper left in restroom {wc}. Start there.',
+ v_supply:'“Supply” request on device {wc}.',v_clean:'“Cleaning” request on device {wc}.',v_unhappy:'Unhappy users at restroom {wc}. Go and see.',
+ z_supply:'Supplies are missing in {zone}. Check the devices.',z_clean:'Cleaning requested in {zone}. Check the devices.',z_unhappy:'Unhappy users in {zone}. Check the devices.',
  zone_A:'Pier A',zone_B:'Pier B',zone_C:'the central area',zone_H:'the public hall',pier_A:'Pier A',pier_B:'Pier B',pier_C:'Pier C',
  p_break:'Break room',p_svc:'STAFF ONLY',p_checkin:'Check-in',p_bag:'Baggage',p_sec:'Security',p_exit:'Exit',gate:'Gate',gates:'Gates',p_board:'Tasks',
  s1:'Café',s2:'News',s3:'Duty Free',s4:'Snack',
@@ -642,39 +642,39 @@ en:{
  cta:'Discover TaqtOne',share:'Share my score',replay:'Play again',copied:'Text copied!',
  sharetxt:'I scored {n} points and {s}% satisfaction on Airport Cleaner Hero, the TaqtOne serious game.',
  paused:'Paused',resume:'Resume',quit:'Quit',snd_on:'Sound on',snd_off:'Sound off',
- h_mgr:'Walk up to your manager to get your tasks.',h_go:'Follow the arrow to the restroom.',h_find:'Stop next to the pink circle to fix it.',h_badge:'Go out and stand in front of the TaqtOne device to tag.',h_tag:'Tag the bottom of the device to validate your visit.',h_idle:'No task left: go to the break room for your instructions.'
+ h_move:'Drag your thumb to move.',h_movek:'Arrow keys, WASD or hold the mouse to move.',h_mgr:'Go and see your manager.',h_go:'Follow the pink arrow.',h_find:'Stop next to the pink circle.',h_badge:'Tag the device at the entrance.',h_tag:'Tag the bottom of the device.'
 },
 de:{
- hbonus:'Bonus: Beheben Sie dabei gleich, was bald fehlt, bevor jemand danach fragt. Das bringt Punkte.',
+ hbonus:'Bonus: Füllen Sie nach, bevor jemand fragt.',
  lb_chal:'Fordern Sie Ihre Kollegen und andere Länder auf der Heldentafel heraus!',
- h_zone:'Vager Auftrag: Prüfen Sie die mit „?“ markierten Toiletten und schauen Sie auf deren Geräte.',
+ h_zone:'Vager Auftrag: Schauen Sie auf die Geräte der „?“-Toiletten.',
  r_work:'Einsätze',r_bonus2:'Zufriedenheitsbonus ({s} %)',r_day:'Tagessumme',lb_loading:'Tafel wird geladen…',
  lb_title:"Heldentafel",lb_pct:"Nach dem {day} sind Sie besser als {n} % der Spieler.",lb_pctw:"Über die ganze Woche sind Sie besser als {n} % der Spieler.",lb_few:"Sie gehören zu den allerersten Spielern: Ihr Ergebnis zählt!",lb_join:"Ergebnis eintragen",lb_joind:"Erscheinen Sie auf der Heldentafel: Ihr Ergebnis wird jeden Tag aktualisiert.",lb_name:"Vorname",lb_company:"Unternehmen (optional)",lb_country:"Land",lb_notice:"Ihr Vorname, Ihr Unternehmen und Ihr Land sind für alle sichtbar.",lb_remove:"Löschung beantragen",lb_save:"Speichern",lb_later:"Später",lb_saving:"Wird gespeichert…",lb_saved:"Ihr Ergebnis steht auf der Heldentafel.",lb_rank:"Sie stehen auf Platz {n} der Heldentafel!",lb_refused:"Dieser Vorname wurde nicht akzeptiert: Sie erscheinen als „Anonymer Held“.",lb_anon:"Anonymer Held",lb_see:"Tafel ansehen",lb_all:"Gesamt",lb_co:"Unternehmen",lb_ct:"Länder",lb_err:"Die Heldentafel ist gerade nicht verfügbar.",lb_badname:"Vorname: 2 bis 20 Buchstaben, keine Ziffern.",lb_badco:"Unternehmen: höchstens 40 Zeichen, keine Links.",lb_quitq:"Ergebnis vor dem Verlassen auf der Heldentafel eintragen?",lb_savequit:"Speichern und beenden",lb_nosave:"Ohne Speichern beenden",lb_team:"{n} Spieler",
  seo_title:"Airport Cleaner Hero · Kostenloses Putzspiel online am Flughafen",seo_desc:"Spielen Sie Airport Cleaner Hero, ein kostenloses Putzspiel online: Halten Sie als Reinigungskraft am Flughafen die Toiletten sauber und die Nutzer zufrieden. Ohne Download, auf Handy und PC.",og_title:"Airport Cleaner Hero · Schaffen Sie eine Woche als Reinigungskraft am Flughafen?",og_desc:"Das kostenlose Serious Game von TaqtOne: die richtige Toilette finden, das Problem beheben, am Gerät badgen. In wenigen Minuten spielbar, auf Smartphone oder Computer.",og_alt:"Titelbildschirm von Airport Cleaner Hero an einem Flughafen",nojs:"Airport Cleaner Hero ist ein kostenloses Browserspiel. Aktivieren Sie JavaScript, um zu spielen.",a_pause:"Pause",a_snd:"Ton",more:"Das Spiel im Überblick",about_h2:"Airport Cleaner Hero, das kostenlose Putzspiel online",about_p1:"Airport Cleaner Hero ist ein kostenloses Reinigungsspiel, das Sie online direkt im Browser spielen, auf dem Smartphone wie am Computer, ohne Download und ohne Anmeldung. Halb Cleaning Simulator, halb Managementspiel, versetzt es Sie in die Rolle einer Reinigungskraft an einem Flughafen: Die Flüge folgen aufeinander, die Passagiere nutzen die Toiletten, und Ihre Aufgabe ist es, sie eine ganze Woche lang sauber zu halten.",about_h3a:"So funktioniert das Putzspiel",about_p2:"Ihr Vorgesetzter gibt die Meldungen vom Einsatzort weiter: kein Toilettenpapier, leerer Seifenspender, voller Mülleimer, schmutziger Boden, defekter Händetrockner oder ein Wasserleck. Finden Sie die richtige Toilette, beheben Sie das Problem und badgen Sie am TaqtOne-Gerät, um Ihren Einsatz zu bestätigen. Je schneller Sie sind, desto mehr Punkte. Fällt die Zufriedenheit der Nutzer jedoch zu tief, ist das Spiel verloren.",about_h3b:"Warum dieses Spiel?",about_p3:"Schlüpfen Sie in die Rolle einer Reinigungskraft und erleben Sie, wie anspruchsvoll ein unverzichtbarer, aber oft unsichtbarer Beruf ist:",about_l1:"Anfragen, die ohne Vorwarnung eintreffen",about_l2:"über das ganze Terminal verteilte Toiletten",about_l3:"Andrang bei jedem Flug",about_l4:"der ständige Druck, die Nutzer zufriedenzustellen",about_p4:"Hinter jeder sauberen Toilette stehen das Know-how, die Reaktionsschnelligkeit und das Engagement der Reinigungskräfte und Reinigungsunternehmen.",about_p5:"Das Spiel zeigt außerdem, wie Technologie ihnen hilft, die Arbeit besser zu organisieren. Mit TaqtOne, dem vernetzten Gerät von Taqt, kommen Feedback und Anfragen der Nutzer in Echtzeit an, und jeder Einsatz wird per Badge erfasst.",about_p6:"Das Ergebnis: Die Reinigungskräfte sind dort im Einsatz, wo sie wirklich gebraucht werden, und die Arbeit von Reinigungsteams und -unternehmen wird endlich sichtbar und anerkannt.",faq_a4:"Für alle, die Putzspiele und Simulatoren mögen, und für alle, die den Beruf der Reinigungskraft besser verstehen möchten: Facility Manager, Reinigungsunternehmen, Schulungsteams oder einfach Neugierige.",faq_q4:"Für wen ist das Spiel gedacht?",faq_a3:"Jeder Spieltag dauert etwa anderthalb Minuten, eine ganze Woche mit sieben Tagen also rund zehn Minuten. Ideal für eine kurze Pause.",faq_q3:"Wie lange dauert ein Spiel?",faq_a2:"Ja. Airport Cleaner Hero läuft in jedem aktuellen Browser, auf Smartphone, Tablet oder Computer, per Touch, Maus oder Tastatur.",faq_q2:"Kann ich auf dem Smartphone spielen?",faq_a1:"Ja. Dieses Putzspiel ist komplett kostenlos und läuft online: kein Download, keine Anmeldung, nichts zu installieren.",faq_q1:"Ist Airport Cleaner Hero kostenlos?",about_h3c:"Häufige Fragen",about_langs:"Verfügbar auf Deutsch, Englisch, Französisch und Spanisch.",about_link:"TaqtOne auf taqt.com entdecken",legal:"Impressum",
- ty_round:'Kontrollgang',m_round:'Sieh in Toilette {wc} nach dem Rechten und badge am Gerät: Der letzte angezeigte Einsatz liegt lange zurück.',brk_go:'Pausenraum · Anweisungen',
- w_paper:'Papier nachfüllen',w_soap:'Seife nachfüllen',w_bin:'Mülleimer leeren',w_stain:'Boden reinigen',w_dryer:'Reparatur',w_leak:'Leck abdichten',over_t:'Schicht abgebrochen',over_d:'Die Zufriedenheit der Nutzer ist unter {n} % gefallen. Ihr Vorgesetzter übernimmt.',retry:'Tag wiederholen',warn:'Zufriedenheit kritisch! Unter {n} % ist das Spiel verloren.',rule:'Achtung: Fällt die Zufriedenheit unter {n} %, ist das Spiel verloren.',
+ ty_round:'Kontrollgang',m_round:'Kontrollier Toilette {wc} und badge am Gerät.',brk_go:'Pausenraum · Anweisungen',
+ w_paper:'Papier nachfüllen',w_soap:'Seife nachfüllen',w_bin:'Mülleimer leeren',w_stain:'Boden reinigen',w_dryer:'Reparatur',w_leak:'Leck abdichten',over_t:'Schicht abgebrochen',over_d:'Die Zufriedenheit der Nutzer ist unter {n} % gefallen. Ihr Vorgesetzter übernimmt.',retry:'Tag wiederholen',warn:'Zufriedenheit kritisch! Unter {n} % ist das Spiel verloren.',rule:'Unter {n} % Zufriedenheit ist das Spiel verloren.',
  name:'Deutsch',tagline:'Die richtige Toilette, zur richtigen Zeit.',play:'SPIELEN',howto:'So wird gespielt',byline:'Ein Serious Game von',best:'Rekord: {n}',
- h1t:'Aufträge abholen',h1d:'Ihr Vorgesetzter gibt sie Ihnen im Pausenraum oder kommt Ihnen entgegen.',
- h2t:'Zur richtigen Toilette',h2d:'Folgen Sie dem Pfeil. Schraffierte Servicegänge sind Abkürzungen nur für Personal.',
- h3t:'Problem beheben',h3d:'Bleiben Sie neben dem rosa Kreis stehen: Ihre Reinigungskraft legt los. Zu voll? Dann heißt es warten.',
- h4t:'Am TaqtOne-Gerät badgen',h4d:'Stellen Sie sich vor das Gerät am Eingang und badgen Sie. Je schneller, desto mehr Punkte.',
- c_touch:'Bewegen: Daumen irgendwo auf den Bildschirm legen und in die gewünschte Richtung ziehen.',
- c_kb:'Bewegen: Pfeiltasten oder WASD, oder Maustaste gedrückt halten: Ihre Reinigungskraft läuft zum Mauszeiger. Badgen: Leertaste. Plan: M.',
+ h1t:'Aufträge abholen',h1d:'Ihr Vorgesetzter gibt sie Ihnen.',
+ h2t:'Zur richtigen Toilette',h2d:'Folgen Sie dem Pfeil. Schraffierte Gänge sind Abkürzungen.',
+ h3t:'Problem beheben',h3d:'Bleiben Sie am rosa Kreis stehen.',
+ h4t:'Am TaqtOne-Gerät badgen',h4d:'Am Eingang. Je schneller, desto mehr Punkte.',
+ c_touch:'Zum Laufen den Daumen ziehen.',
+ c_kb:'Pfeiltasten oder WASD (oder Maustaste halten) zum Laufen. Leertaste: badgen. M: Plan.',
  go:'Los geht’s',
  days:['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'],dshort:['Mo','Di','Mi','Do','Fr','Sa','So'],
  sat:'Zufriedenheit',score:'Punkte',map:'Plan',mgr:'Ihr Vorgesetzter',
- empty:'Kein Auftrag. Holen Sie sich im Pausenraum Ihre Anweisungen.',
+ empty:'Kein Auftrag: ab in den Pausenraum.',
  crowd:'Zu voll ({n}): bitte warten…',
- fixedmsg:'Erledigt! Jetzt am TaqtOne-Gerät am Eingang badgen.',prevmsg:'Gut gesehen! Zum Bestätigen am Gerät badgen.',partmsg:'Noch {n} Fleck(en) zu reinigen.',
+ fixedmsg:'Erledigt! Jetzt am Gerät am Eingang badgen.',prevmsg:'Gut gesehen! Zum Bestätigen badgen.',partmsg:'Noch {n} Fleck(en) zu reinigen.',
  badgeok:'Einsatz bestätigt: +{p} Punkte',badgenone:'Noch nichts zu bestätigen',routine:'Rundgang erfasst: +{p} Punkte',
  mgrnone:'Nichts Neues. Mach deine Runde und behalte die Geräte im Blick.',seek:'Ihr Vorgesetzter sucht Sie',
  late:'verspätet',tobadge:'badgen',validated:'bestätigt',initiative:'Eigeninitiative',
  ty_paper:'Toilettenpapier',ty_soap:'Seife',ty_bin:'Mülleimer voll',ty_dirty:'Boden schmutzig',ty_dryer:'Händetrockner defekt',ty_leak:'Wasserleck',
  g_supply:'Material?',g_clean:'Reinigung?',g_unhappy:'Unzufriedenheit?',
  m_paper:'Kein Toilettenpapier mehr in Toilette {wc}.',m_soap:'Keine Seife mehr in Toilette {wc}.',m_bin:'Der Mülleimer in Toilette {wc} quillt über.',m_dirty:'Der Boden in Toilette {wc} ist schmutzig.',m_dryer:'Händetrockner defekt in Toilette {wc}.',m_leak:'Wasserleck in Toilette {wc}. Dringend!',
- m_first:'Guten Morgen! In Toilette {wc} wurde gestern Abend kein Papier nachgefüllt. Fang dort an.',
- v_supply:'Anfrage „Verbrauchsmaterial“ am Gerät {wc}. Schau, was fehlt.',v_clean:'Anfrage „Reinigung“ am Gerät {wc}.',v_unhappy:'Bei Toilette {wc} häufen sich rote Smileys. Finde heraus, was los ist.',
- z_supply:'Irgendwo {zone} fehlt Material. Die Geräte zeigen dir, wo.',z_clean:'Ich habe eine Reinigungsanfrage {zone}, ohne Details. Sieh an den Geräten nach.',z_unhappy:'Unzufriedene Nutzer {zone}… Geh die Geräte ab.',
+ m_first:'Guten Morgen! Kein Papier mehr in Toilette {wc}. Fang dort an.',
+ v_supply:'Anfrage „Verbrauchsmaterial“ am Gerät {wc}.',v_clean:'Anfrage „Reinigung“ am Gerät {wc}.',v_unhappy:'Unzufriedene Nutzer bei Toilette {wc}. Sieh nach.',
+ z_supply:'Irgendwo {zone} fehlt Material. Schau auf die Geräte.',z_clean:'Reinigung {zone} angefragt. Schau auf die Geräte.',z_unhappy:'Unzufriedene Nutzer {zone}. Schau auf die Geräte.',
  zone_A:'in Pier A',zone_B:'in Pier B',zone_C:'im Zentralbereich',zone_H:'in der öffentlichen Halle',pier_A:'Pier A',pier_B:'Pier B',pier_C:'Pier C',
  p_break:'Pausenraum',p_svc:'NUR PERSONAL',p_checkin:'Check-in',p_bag:'Gepäck',p_sec:'Kontrolle',p_exit:'Ausgang',gate:'Gate',gates:'Gates',p_board:'Aufträge',
  s1:'Café',s2:'Presse',s3:'Duty Free',s4:'Snack',
@@ -691,39 +691,39 @@ de:{
  cta:'TaqtOne entdecken',share:'Ergebnis teilen',replay:'Noch einmal',copied:'Text kopiert!',
  sharetxt:'Ich habe {n} Punkte und {s} % Zufriedenheit bei Airport Cleaner Hero erreicht, dem Serious Game von TaqtOne.',
  paused:'Pause',resume:'Weiter',quit:'Beenden',snd_on:'Ton an',snd_off:'Ton aus',
- h_mgr:'Gehen Sie zu Ihrem Vorgesetzten, um Ihre Aufträge zu erhalten.',h_go:'Folgen Sie dem Pfeil zur Toilette.',h_find:'Bleiben Sie neben dem rosa Kreis stehen.',h_badge:'Gehen Sie hinaus und stellen Sie sich vor das TaqtOne-Gerät.',h_tag:'Badgen Sie unten am Gerät, um Ihren Einsatz zu bestätigen.',h_idle:'Kein Auftrag mehr: Holen Sie sich im Pausenraum Ihre Anweisungen.'
+ h_move:'Zum Laufen den Daumen ziehen.',h_movek:'Pfeiltasten, WASD oder Maustaste halten zum Laufen.',h_mgr:'Gehen Sie zu Ihrem Vorgesetzten.',h_go:'Folgen Sie dem rosa Pfeil.',h_find:'Bleiben Sie am rosa Kreis stehen.',h_badge:'Badgen Sie am Gerät am Eingang.',h_tag:'Badgen Sie unten am Gerät.'
 },
 es:{
- hbonus:'Bonus: de paso, resuelve lo que empieza a faltar, antes de que te lo pidan. Te da puntos.',
+ hbonus:'Bonus: repón antes de que te lo pidan.',
  lb_chal:'¡Reta a tus compañeros y a otros países en la clasificación de héroes!',
- h_zone:'Aviso impreciso: revisa los aseos marcados con «?» y mira sus dispositivos.',
+ h_zone:'Aviso impreciso: mira los dispositivos de los aseos «?».',
  r_work:'Intervenciones',r_bonus2:'Bonus de satisfacción ({s} %)',r_day:'Total del día',lb_loading:'Cargando la clasificación…',
  lb_title:"Clasificación de héroes",lb_pct:"Después del {day}, superas al {n} % de los jugadores.",lb_pctw:"En toda la semana, superas al {n} % de los jugadores.",lb_few:"Estás entre los primeros jugadores: ¡tu puntuación cuenta!",lb_join:"Registrar mi puntuación",lb_joind:"Aparece en la clasificación de héroes: tu puntuación se actualizará cada día.",lb_name:"Nombre",lb_company:"Empresa (opcional)",lb_country:"País",lb_notice:"Tu nombre, tu empresa y tu país serán visibles para todos.",lb_remove:"Pedir que se eliminen",lb_save:"Guardar",lb_later:"Más tarde",lb_saving:"Guardando…",lb_saved:"Tu puntuación está en la clasificación de héroes.",lb_rank:"¡Estás en el puesto {n} de la clasificación de héroes!",lb_refused:"Este nombre no se ha aceptado: apareces como «Héroe anónimo».",lb_anon:"Héroe anónimo",lb_see:"Ver la clasificación",lb_all:"General",lb_co:"Empresas",lb_ct:"Países",lb_err:"La clasificación no está disponible en este momento.",lb_badname:"Nombre: de 2 a 20 letras, sin números.",lb_badco:"Empresa: 40 caracteres como máximo, sin enlaces.",lb_quitq:"¿Registrar tu puntuación en la clasificación antes de salir?",lb_savequit:"Guardar y salir",lb_nosave:"Salir sin guardar",lb_team:"{n} jugador(es)",
  seo_title:"Airport Cleaner Hero · Juego de limpieza gratis online en un aeropuerto",seo_desc:"Juega a Airport Cleaner Hero, un juego de limpieza gratis online: como agente de limpieza en un aeropuerto, mantén los aseos limpios y a los usuarios satisfechos. Sin descargas, en móvil y PC.",og_title:"Airport Cleaner Hero · ¿Aguantarás una semana como agente de limpieza en el aeropuerto?",og_desc:"El serious game gratuito de TaqtOne: encuentra el aseo correcto, resuelve el problema y ficha en el dispositivo. Se juega en pocos minutos, en móvil u ordenador.",og_alt:"Pantalla de inicio de Airport Cleaner Hero en un aeropuerto",nojs:"Airport Cleaner Hero es un juego gratuito que se juega en el navegador. Activa JavaScript para jugar.",a_pause:"Pausa",a_snd:"Sonido",more:"El juego en breve",about_h2:"Airport Cleaner Hero, el juego de limpieza gratis online",about_p1:"Airport Cleaner Hero es un juego de limpieza gratuito que se juega online, directamente en el navegador, en el móvil o en el ordenador, sin descargas ni registro. A medio camino entre simulador de limpieza y juego de gestión, te pone en la piel de un agente de limpieza en un aeropuerto: los vuelos se suceden, los pasajeros usan los aseos y tu misión es mantenerlos limpios durante toda una semana.",about_h3a:"Cómo jugar a este juego de limpieza",about_p2:"Tu responsable te transmite los avisos del terreno: se acabó el papel, el jabón está vacío, la papelera rebosa, el suelo está sucio, el secamanos está averiado o hay una fuga de agua. Encuentra el aseo correcto, resuelve el problema y ficha en el dispositivo TaqtOne para validar tu paso. Cuanto más rápido, más puntos. Pero si la satisfacción de los usuarios cae demasiado, pierdes la partida.",about_h3b:"¿Por qué este juego?",about_p3:"Ponte en la piel de un agente de limpieza y descubre lo exigente que es un oficio esencial, pero a menudo invisible:",about_l1:"solicitudes que llegan sin previo aviso",about_l2:"aseos repartidos por toda la terminal",about_l3:"picos de afluencia con cada vuelo",about_l4:"la presión constante de mantener satisfechos a los usuarios",about_p4:"Detrás de cada aseo limpio están el saber hacer, la reactividad y el compromiso de los agentes y de las empresas de limpieza.",about_p5:"El juego muestra también cómo la tecnología les ayuda a organizarse mejor. Con TaqtOne, el dispositivo conectado creado por Taqt, las opiniones y solicitudes de los usuarios llegan en tiempo real, y cada paso queda registrado con un simple fichaje.",about_p6:"El resultado: los agentes intervienen allí donde realmente se les necesita, y el trabajo de los equipos y de las empresas de limpieza por fin se ve y se reconoce.",faq_a4:"Para todos los que disfrutan de los juegos de limpiar y de los simuladores, y para quienes quieren entender mejor el oficio de la limpieza: responsables de instalaciones, empresas de limpieza, equipos de formación o simples curiosos.",faq_q4:"¿Para quién es este juego?",faq_a3:"Cada jornada de juego dura alrededor de minuto y medio, así que una semana completa de siete días se juega en unos diez minutos. Ideal para una pausa.",faq_q3:"¿Cuánto dura una partida?",faq_a2:"Sí. Airport Cleaner Hero funciona en cualquier navegador reciente, en smartphone, tableta u ordenador, con pantalla táctil, ratón o teclado.",faq_q2:"¿Se puede jugar en el móvil?",faq_a1:"Sí. Este juego de limpieza es totalmente gratuito y se juega online: sin descargas, sin registro, sin nada que instalar.",faq_q1:"¿Airport Cleaner Hero es gratis?",about_h3c:"Preguntas frecuentes",about_langs:"Disponible en español, inglés, francés y alemán.",about_link:"Descubrir TaqtOne en taqt.com",legal:"Aviso legal",
- ty_round:'Ronda de control',m_round:'Pasa a revisar el aseo {wc} y ficha en el dispositivo: el último paso mostrado ya es antiguo.',brk_go:'Sala de descanso · instrucciones',
- w_paper:'Reponiendo papel',w_soap:'Reponiendo jabón',w_bin:'Vaciando la papelera',w_stain:'Limpiando el suelo',w_dryer:'Reparando',w_leak:'Reparando la fuga',over_t:'Turno interrumpido',over_d:'La satisfacción de los usuarios ha caído por debajo del {n} %. Tu responsable toma el relevo.',retry:'Repetir el día',warn:'¡Satisfacción crítica! Por debajo del {n} %, pierdes la partida.',rule:'Atención: si la satisfacción cae por debajo del {n} %, pierdes la partida.',
+ ty_round:'Ronda de control',m_round:'Revisa el aseo {wc} y ficha en el dispositivo.',brk_go:'Sala de descanso · instrucciones',
+ w_paper:'Reponiendo papel',w_soap:'Reponiendo jabón',w_bin:'Vaciando la papelera',w_stain:'Limpiando el suelo',w_dryer:'Reparando',w_leak:'Reparando la fuga',over_t:'Turno interrumpido',over_d:'La satisfacción de los usuarios ha caído por debajo del {n} %. Tu responsable toma el relevo.',retry:'Repetir el día',warn:'¡Satisfacción crítica! Por debajo del {n} %, pierdes la partida.',rule:'Por debajo del {n} % de satisfacción, pierdes.',
  name:'Español',tagline:'El aseo correcto, en el momento justo.',play:'JUGAR',howto:'Cómo se juega',byline:'Un serious game de',best:'Récord: {n}',
- h1t:'Recoge tus misiones',h1d:'Tu responsable te las da en la sala de descanso o sale a tu encuentro.',
- h2t:'Corre al aseo correcto',h2d:'Sigue la flecha. Los pasillos de servicio rayados son atajos solo para el personal.',
- h3t:'Resuelve el problema',h3d:'Detente junto al círculo rosa: tu agente se pone a trabajar. ¿Demasiada gente? Toca esperar.',
- h4t:'Ficha en el TaqtOne',h4d:'Colócate delante del dispositivo de la entrada y ficha para validar. Cuanto más rápido, más puntos.',
- c_touch:'Para moverte: apoya el pulgar en cualquier punto de la pantalla y deslízalo hacia donde quieras ir.',
- c_kb:'Para moverte: flechas o WASD, o mantén pulsado el ratón: tu agente va hacia el cursor. Fichar: Espacio. Plano: M.',
+ h1t:'Recoge tus misiones',h1d:'Tu responsable te las da.',
+ h2t:'Corre al aseo correcto',h2d:'Sigue la flecha. Los pasillos rayados son atajos.',
+ h3t:'Resuelve el problema',h3d:'Detente junto al círculo rosa.',
+ h4t:'Ficha en el TaqtOne',h4d:'En la entrada. Cuanto más rápido, más puntos.',
+ c_touch:'Desliza el pulgar para moverte.',
+ c_kb:'Flechas o WASD (o mantén el clic) para moverte. Espacio: fichar. M: plano.',
  go:'Vamos',
  days:['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'],dshort:['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],
  sat:'Satisfacción',score:'Puntos',map:'Plano',mgr:'Tu responsable',
- empty:'Ninguna misión. Pasa por la sala de descanso a por tus instrucciones.',
+ empty:'Ninguna misión: ve a la sala de descanso.',
  crowd:'Demasiada gente ({n}): espera…',
- fixedmsg:'¡Resuelto! Ve a fichar en el TaqtOne de la entrada.',prevmsg:'¡Bien visto! Ficha en el dispositivo para validar.',partmsg:'Quedan {n} mancha(s) por limpiar.',
+ fixedmsg:'¡Resuelto! Ficha en el TaqtOne de la entrada.',prevmsg:'¡Bien visto! Ficha para validar.',partmsg:'Quedan {n} mancha(s) por limpiar.',
  badgeok:'Paso validado: +{p} puntos',badgenone:'Nada que validar por ahora',routine:'Ronda registrada: +{p} puntos',
  mgrnone:'Nada nuevo. Haz tu ronda y vigila los dispositivos.',seek:'Tu responsable te está buscando',
  late:'con retraso',tobadge:'fichar',validated:'validado',initiative:'iniciativa',
  ty_paper:'Papel higiénico',ty_soap:'Jabón',ty_bin:'Papelera llena',ty_dirty:'Suelo sucio',ty_dryer:'Secamanos averiado',ty_leak:'Fuga de agua',
  g_supply:'¿Consumibles?',g_clean:'¿Limpieza?',g_unhappy:'¿Insatisfacción?',
  m_paper:'No queda papel higiénico en el aseo {wc}.',m_soap:'No queda jabón en el aseo {wc}.',m_bin:'La papelera rebosa en el aseo {wc}.',m_dirty:'El suelo está sucio en el aseo {wc}.',m_dryer:'Secamanos averiado en el aseo {wc}.',m_leak:'Fuga de agua en el aseo {wc}. ¡Es urgente!',
- m_first:'¡Buenos días! Anoche no se repuso el papel en el aseo {wc}. Empieza por ahí.',
- v_supply:'Solicitud «Consumibles» en el dispositivo {wc}. Mira qué falta.',v_clean:'Solicitud «Limpieza» en el dispositivo {wc}.',v_unhappy:'Se acumulan caritas rojas en el aseo {wc}. Averigua qué pasa.',
- z_supply:'Faltan consumibles en algún punto de {zone}. Los dispositivos te dirán dónde.',z_clean:'Me piden una limpieza en {zone}, sin más detalle. Mira los dispositivos.',z_unhappy:'Usuarios descontentos en {zone}… Revisa los dispositivos.',
+ m_first:'¡Buenos días! No queda papel en el aseo {wc}. Empieza por ahí.',
+ v_supply:'Solicitud «Consumibles» en el dispositivo {wc}.',v_clean:'Solicitud «Limpieza» en el dispositivo {wc}.',v_unhappy:'Usuarios descontentos en el aseo {wc}. Ve a ver.',
+ z_supply:'Faltan consumibles en {zone}. Mira los dispositivos.',z_clean:'Piden una limpieza en {zone}. Mira los dispositivos.',z_unhappy:'Usuarios descontentos en {zone}. Mira los dispositivos.',
  zone_A:'el muelle A',zone_B:'el muelle B',zone_C:'la zona central',zone_H:'el vestíbulo público',pier_A:'muelle A',pier_B:'muelle B',pier_C:'muelle C',
  p_break:'Sala de descanso',p_svc:'SOLO PERSONAL',p_checkin:'Facturación',p_bag:'Equipajes',p_sec:'Control',p_exit:'Salida',gate:'Puerta',gates:'Puertas',p_board:'Misiones',
  s1:'Café',s2:'Prensa',s3:'Duty Free',s4:'Snack',
@@ -740,7 +740,7 @@ es:{
  cta:'Descubrir TaqtOne',share:'Compartir mi puntuación',replay:'Volver a jugar',copied:'¡Texto copiado!',
  sharetxt:'He conseguido {n} puntos y un {s} % de satisfacción en Airport Cleaner Hero, el serious game de TaqtOne.',
  paused:'Pausa',resume:'Continuar',quit:'Salir',snd_on:'Sonido activado',snd_off:'Sonido apagado',
- h_mgr:'Acércate a tu responsable para recibir tus misiones.',h_go:'Sigue la flecha hasta el aseo indicado.',h_find:'Detente junto al círculo rosa para intervenir.',h_badge:'Sal y colócate delante del TaqtOne para fichar.',h_tag:'Ficha en la parte inferior del dispositivo para validar tu paso.',h_idle:'Sin misiones: pasa por la sala de descanso a por tus instrucciones.'
+ h_move:'Desliza el pulgar para moverte.',h_movek:'Flechas, WASD o clic mantenido para moverte.',h_mgr:'Ve a ver a tu responsable.',h_go:'Sigue la flecha rosa.',h_find:'Detente junto al círculo rosa.',h_badge:'Ficha en el dispositivo de la entrada.',h_tag:'Ficha en la parte inferior del dispositivo.'
 }};
 const QUO={fr:['« ',' »'],en:['“','”'],de:['„','“'],es:['«','»']};
 const SITE={fr:'https://www.taqt.com/fr',en:'https://www.taqt.com',de:'https://www.taqt.com/de',es:'https://www.taqt.com/es'};
@@ -943,7 +943,7 @@ function deliver(){
   const list=$('mgrlist');list.textContent='';
   G.queue.sort((a,b)=>b.imp-a.imp);
   for(const m of G.queue){m.state='todo';m.t0=G.now;G.missions.push(m);const li=document.createElement('li');li.textContent=QUO[lang][0]+missionMsg(m)+QUO[lang][1];list.appendChild(li);}
-  G.queue=[];$('mgrcard').classList.add('on');G.cardT=G.now+7;G.dirtyUI=true;sfx('mission');
+  G.queue=[];$('mgrcard').classList.add('on');G.cardT=G.now+7;G.dirtyUI=true;sfx('mission');learn('mgr');
   return true;
 }
 function toast(s,ms){const e=$('toast');e.textContent=s;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),ms||2400);}
@@ -1077,7 +1077,7 @@ function workDone(b){
   else if(sp.k==='stain'){const i=w.stains.indexOf(sp.s);if(i>=0)w.stains.splice(i,1);if(!w.is.dirty)prev=10;else if(w.stains.length)toast(t('partmsg',{n:w.stains.length}),1400);}
   else if(sp.k==='dryer')w.dryerOK=true;
   else if(sp.k==='leak')w.leak=-1;
-  sfx('work');G.fx.push({x:sp.x,y:sp.y,k:'spark',t:0});
+  sfx('work');G.fx.push({x:sp.x,y:sp.y,k:'spark',t:0});learn('fix');
   const before=w.pend.length;checkIssues(w);
   if(prev&&w.pend.length===before){w.prev+=prev;G.floats.push({x:pl.x,y:pl.y-.7,s:'+'+prev,t:0,c:'#ffd23f'});if(w.prev===prev)toast(t('prevmsg'),2200);}
 }
@@ -1091,13 +1091,14 @@ function updPlayer(dt){
   }
   const l=Math.hypot(ix,iy);pl.moving=l>0;G.wait=null;
   if(l>0){
-    pl.busy=null;pl.idle=0;
+    pl.busy=null;pl.idle=0;G.moveT=(G.moveT||0)+dt;if(G.moveT>1.2)learn('move');
     ix/=l;iy/=l;pl.fx+=(ix-pl.fx)*Math.min(1,dt*14);pl.fy+=(iy-pl.fy)*Math.min(1,dt*14);const s=6.9*mag*dt;
     const nx=pl.x+ix*s;if(free(nx,pl.y))pl.x=nx;
     const ny=pl.y+iy*s;if(free(pl.x,ny))pl.y=ny;
     pl.step+=dt*13*mag;
   }else pl.idle+=dt;
   const w=wcAt(pl.x,pl.y);G.spots=w?spotsOf(w):[];G.here=w;
+  if(w)for(const m of G.missions)if(m.state==='todo'&&m.wc===w){learn('go');if(m.kind==='zone')learn('zone');}
   if(!pl.moving&&!pl.busy&&pl.idle>.2&&w){
     let best=null,bd=1.35;for(const sp of G.spots){const d=Math.hypot(sp.x-pl.x,sp.y-pl.y);if(d<bd){bd=d;best=sp;}}
     if(best){if(w.occ>crowdLim()){G.wait=w;if(G.now>(G.waitT||0)){G.waitT=G.now+2.5;sfx('wait');}}else pl.busy={sp:best,w,t:0,dur:best.dur};}
@@ -1141,7 +1142,7 @@ function doBadge(w){
     sum+=p;G.stats.done++;}
   const hh=clockStr(G.time);
   if(had){
-    w.pend=[];w.prev=0;w.votes={h:0,n:0,u:0};
+    w.pend=[];w.prev=0;w.votes={h:0,n:0,u:0};learn('tag');
   }else if(G.now-w.lastPass>40){sum=10;}
   else{$('taginfo').textContent=t('badgenone');sfx('wait');G.termAuto=G.now+1.6;return;}
   w.lastPass=G.now;w.last.unshift([t('dshort')[G.day],hh]);
@@ -1269,6 +1270,9 @@ function target(){
   return null;
 }
 
+/* ---------- Gestes acquis : chaque consigne disparaît pour de bon une fois le geste fait (mémorisé d'une partie à l'autre) ---------- */
+const LEARN=new Set();try{const v=JSON.parse(localStorage.getItem('ch_seen')||'[]');if(Array.isArray(v))v.forEach(k=>LEARN.add(k));}catch(e){}
+function learn(k){if(G.attract||LEARN.has(k))return;LEARN.add(k);try{localStorage.setItem('ch_seen',JSON.stringify([...LEARN]));}catch(e){}G.dirtyUI=true;}
 /* ---------- Son ---------- */
 let AC=null,sfxOut=null,muted=false,unlockT=0;try{muted=localStorage.getItem('ch_mute')==='1';}catch(e){}
 function audio(){
@@ -1781,15 +1785,17 @@ function renderUI(){
       li.addEventListener('click',()=>{G.trackId=m.id;G.dirtyUI=true;sfx('ui');});
       ul.appendChild(li);
     }}
-  const h=$('hint');let ht=null;
-  if(G.day===0){
+  // une seule consigne à la fois, et seulement tant que le geste n'a pas été fait une première fois
+  const h=$('hint'),nw=k=>!LEARN.has(k);let ht=null;
+  if(G.state==='play'){
     const todo=G.missions.filter(m=>m.state==='todo'),fx=G.missions.some(m=>m.state==='fixed');
-    if(G.term&&!G.tagged&&wcNeed(G.term))ht=t('h_tag');
-    else if(fx)ht=t('h_badge');
-    else if(todo.length){ht=(G.here&&todo.some(m=>m.wc===G.here&&m.type!=='round'))?t('h_find'):t('h_go');}
-    else if(G.queue.length&&G.now<5)ht=t('h_mgr');else if(!G.missions.length&&G.now>8)ht=t('h_idle');
+    if(nw('move'))ht=t(TOUCH?'h_move':'h_movek');
+    else if(G.term&&!G.tagged&&wcNeed(G.term)){if(nw('tag'))ht=t('h_tag');}
+    else if(fx){if(nw('tag'))ht=t('h_badge');}
+    else if(todo.length){const at=G.here&&todo.some(m=>m.wc===G.here&&m.type!=='round');if(nw(at?'fix':'go'))ht=t(at?'h_find':'h_go');}
+    else if(G.queue.length&&nw('mgr'))ht=t('h_mgr');
+    if(!ht&&nw('zone')&&todo.some(m=>m.kind==='zone')&&!target())ht=t('h_zone');
   }
-  if(!ht&&G.state==='play'&&G.missions.some(m=>m.state==='todo'&&m.kind==='zone')&&!target())ht=t('h_zone');
   if(ht){h.textContent=ht;h.style.display='block';}else h.style.display='none';
 }
 function sndLabel(){const live=AC&&AC.state==='running',ic=muted||!live?'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>':'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg>';$('sndbtn').innerHTML=ic;$('sndbtn').classList.toggle('wake',!muted&&!live);$('sndbtn2').textContent=t(muted?'snd_off':'snd_on');}
@@ -1806,7 +1812,7 @@ function applyLang(){
   const hs=$('hsteps');hs.textContent='';
   [['chat','h1'],['arrow','h2'],['spray','h3'],['tag','h4']].forEach(s=>{const li=document.createElement('li');li.innerHTML='<span class="mi">'+svg(s[0])+'</span><span><b></b><span></span></span>';li.querySelector('b').textContent=t(s[1]+'t');li.querySelector('span span').textContent=t(s[1]+'d');hs.appendChild(li);});
   $('ctrltxt').textContent=$('ctrltxt2').textContent=t(TOUCH?'c_touch':'c_kb');$('ruletxt').textContent=t('rule',{n:SATMIN});
-  $('howgo').textContent=t(G.howPlay?'go':'close');
+  $('howgo').textContent=t('close');
   sndLabel();
   if(G.state!=='menu'){$('dayname').textContent=t('days')[G.day];G.dirtyUI=true;}
   mapDirty=true;
@@ -1882,11 +1888,10 @@ function toggleSnd(){
   if(!muted&&(!AC||AC.state!=='running'||performance.now()-unlockT<450)){audio();sndLabel();return;}
   muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndSession();sndLabel();sfx('ui');track('sound',{state:muted?'off':'on'});}
 $('sndbtn').addEventListener('click',toggleSnd);$('sndbtn2').addEventListener('click',toggleSnd);
-$('playbtn').addEventListener('click',()=>{sfx('ui');let seen=false;try{seen=localStorage.getItem('ch_seen')==='1';}catch(e){}
-  if(seen)startGame();else{G.howPlay=true;applyLang();show('how');}});
+$('playbtn').addEventListener('click',()=>{sfx('ui');startGame();});
 $('playbtn2').addEventListener('click',()=>$('playbtn').click());
-$('howbtn').addEventListener('click',()=>{track('how-to-play');G.howPlay=false;applyLang();show('how');});
-$('howgo').addEventListener('click',()=>{if(G.howPlay){try{localStorage.setItem('ch_seen','1');}catch(e){}startGame();}else show('title');});
+$('howbtn').addEventListener('click',()=>{track('how-to-play');show('how');});
+$('howgo').addEventListener('click',()=>show('title'));
 $('nextbtn').addEventListener('click',()=>{$('nextbtn').blur();if(G.day<6){G.day++;startDay();}else showFinal();});
 $('replaybtn').addEventListener('click',toMenu);
 $('overquit').addEventListener('click',toMenu);
