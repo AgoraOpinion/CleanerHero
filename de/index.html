@@ -1273,8 +1273,23 @@ function target(){
 let AC=null,sfxOut=null,muted=false,unlockT=0;try{muted=localStorage.getItem('ch_mute')==='1';}catch(e){}
 function audio(){
   if(!AC){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;AC=new A();AC.onstatechange=()=>{if(AC.state==='running'&&!unlockT)unlockT=performance.now();sndLabel();};sfxOut=AC.createGain();sfxOut.connect(AC.destination);musInit();}
-  if(AC.state==='suspended'&&!document.hidden)AC.resume();
+  sndSession();
+  // suspendu, ou interrompu sur iPhone (appel, autre app) : on relance
+  if(AC.state!=='running'&&AC.state!=='closed'&&!document.hidden)AC.resume();
   return AC;
+}
+/* iPhone : Safari traite le son du jeu comme un son d'ambiance, coupé par le mode silencieux.
+   Tant que le son du jeu est activé, on le passe en lecture (comme une vidéo) ; coupé, on rend la main
+   aux autres apps. Avant iOS 17 (pas de navigator.audioSession), un son muet en boucle obtient le même effet. */
+let silentEl=null;
+function sndSession(){
+  try{
+    if(navigator.audioSession){navigator.audioSession.type=muted?'ambient':'playback';return;}
+    if(!/iP(hone|ad|od)/.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform)))return;
+    if(muted){if(silentEl)silentEl.pause();return;}
+    if(!silentEl){silentEl=new Audio('data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA');silentEl.loop=true;silentEl.setAttribute('playsinline','');}
+    if(silentEl.paused&&!document.hidden){const pr=silentEl.play();if(pr)pr.catch(()=>{});}
+  }catch(e){}
 }
 function beep(f,d,type,vol,when,f2){const o=AC.createOscillator(),g=AC.createGain(),t0=AC.currentTime+(when||0);o.type=type;o.frequency.setValueAtTime(f,t0);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t0+d);g.gain.setValueAtTime(vol,t0);g.gain.exponentialRampToValueAtTime(.0001,t0+d);o.connect(g);g.connect(sfxOut);o.start(t0);o.stop(t0+d+.02);}
 function sfx(n){
@@ -1297,6 +1312,8 @@ function sfx(n){
 const UNLOCK=['pointerdown','touchend','keydown','click'];
 function unlock(){if(audio()&&AC.state==='running'){if(!unlockT)unlockT=performance.now();sndLabel();UNLOCK.forEach(n=>removeEventListener(n,unlock,true));}}
 UNLOCK.forEach(n=>addEventListener(n,unlock,true));
+// après un appel ou un passage dans une autre app, le son repart au toucher suivant
+addEventListener('touchend',()=>{if(AC&&!muted&&(AC.state!=='running'||silentEl&&silentEl.paused))audio();},true);
 
 /* ---------- Musique (générée en direct, aucun fichier) ----------
    Notes : "C5" joue, "-" prolonge, "." silence. div = jetons par temps (2 = croches, 4 = doubles croches). */
@@ -1840,7 +1857,7 @@ addEventListener('keydown',e=>{
 });
 addEventListener('keyup',e=>{keys[e.code]=false;});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=false;joy=null;});
-document.addEventListener('visibilitychange',()=>{if(document.hidden)pause(true);if(AC){if(document.hidden)AC.suspend();else AC.resume();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause(true);if(AC){if(document.hidden){AC.suspend();if(silentEl)silentEl.pause();}else{AC.resume();sndSession();}}});
 const ppos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top];};
 cv.addEventListener('pointerdown',e=>{if(G.state!=='play')return;e.preventDefault();if(G.term)closeTerm();const p=ppos(e);joy={id:e.pointerId,ox:p[0],oy:p[1],x:p[0],y:p[1],mouse:e.pointerType==='mouse'};try{cv.setPointerCapture(e.pointerId);}catch(x){}});
 cv.addEventListener('pointermove',e=>{if(joy&&e.pointerId===joy.id){const p=ppos(e);joy.x=p[0];joy.y=p[1];if(!joy.mouse){const dx=joy.x-joy.ox,dy=joy.y-joy.oy,d=Math.hypot(dx,dy);if(d>52){joy.ox+=dx/d*(d-52);joy.oy+=dy/d*(d-52);}}}});
@@ -1859,7 +1876,7 @@ $('mgrcard').addEventListener('click',()=>{$('mgrcard').classList.remove('on');}
 function toggleSnd(){
   /* tant que le son n'est pas encore déverrouillé, ce bouton l'active au lieu de le couper */
   if(!muted&&(!AC||AC.state!=='running'||performance.now()-unlockT<450)){audio();sndLabel();return;}
-  muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndLabel();sfx('ui');track('sound',{state:muted?'off':'on'});}
+  muted=!muted;try{localStorage.setItem('ch_mute',muted?'1':'0');}catch(e){}sndSession();sndLabel();sfx('ui');track('sound',{state:muted?'off':'on'});}
 $('sndbtn').addEventListener('click',toggleSnd);$('sndbtn2').addEventListener('click',toggleSnd);
 $('playbtn').addEventListener('click',()=>{sfx('ui');let seen=false;try{seen=localStorage.getItem('ch_seen')==='1';}catch(e){}
   if(seen)startGame();else{G.howPlay=true;applyLang();show('how');}});
