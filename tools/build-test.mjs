@@ -33,8 +33,24 @@ for (const [lang, dir] of Object.entries(LANGS)) {
   h = subRe(h, /<script defer src="https:\/\/cloud\.umami\.is\/script\.js"[^>]*><\/script>\n/g, '', 1);
   h = sub(h, '<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, nofollow">', 1);
   h = sub(h, "LPATH={en:'/',fr:'/fr/',de:'/de/',es:'/es/'}", "LPATH={en:'/test/',fr:'/test/fr/',de:'/test/de/',es:'/test/es/'}", 1);
+  h = sub(h, "LEGAL={en:'/legal/',fr:'/fr/mentions-legales/',de:'/de/impressum/',es:'/es/aviso-legal/'}", "LEGAL={en:'/test/legal/',fr:'/test/fr/mentions-legales/',de:'/test/de/impressum/',es:'/test/es/aviso-legal/'}", 1);
   h = subRe(h, /(['"])ch_(best|mute|seen|lang|pid|reg)\1/g, (m, q, k) => q + 'cht_' + k + q, 13);
   h = sub(h, "LB_ENV='prod'", "LB_ENV='test'", 1); // tableau des héros : onglet Scores_test
+  h = sub(h, '\n</body>', '\n<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#ffd23f;color:#1b1446;font:700 12px/1.4 sans-serif;padding:2px 8px;border-radius:6px;pointer-events:none">TEST</div>\n</body>', 1);
+  const out = join(OUT, dir, 'index.html');
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, h);
+  console.log('ok', '/test/' + dir);
+}
+
+// Mentions légales de la branche, pour les relire avant la mise en ligne
+const LEGALP = ['legal/', 'fr/mentions-legales/', 'de/impressum/', 'es/aviso-legal/'];
+for (const dir of LEGALP) {
+  let h = readFileSync(join(ROOT, dir, 'index.html'), 'utf8');
+  h = subRe(h, /<script defer src="https:\/\/cloud\.umami\.is\/script\.js"[^>]*><\/script>\n/g, '', 1);
+  h = subRe(h, /<meta name="robots" content="[^"]*">/g, '<meta name="robots" content="noindex, nofollow">', 1);
+  // liens internes (jeu et autres langues) vers leurs versions de test
+  h = h.replace(/href="\/(fr\/|de\/|es\/|legal\/|fr\/mentions-legales\/|de\/impressum\/|es\/aviso-legal\/)?"/g, (m, p) => `href="/test/${p || ''}"`);
   h = sub(h, '\n</body>', '\n<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#ffd23f;color:#1b1446;font:700 12px/1.4 sans-serif;padding:2px 8px;border-radius:6px;pointer-events:none">TEST</div>\n</body>', 1);
   const out = join(OUT, dir, 'index.html');
   mkdirSync(dirname(out), { recursive: true });
