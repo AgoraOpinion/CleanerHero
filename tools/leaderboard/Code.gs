@@ -93,7 +93,7 @@ var URLISH = /(https?:|www\.|\.(com|fr|de|es|net|org|io|co|ru|xyz|info|biz|be|ch
 function clean(s, kind) {
   s = String(s || '').replace(/\s+/g, ' ').trim();
   if (!s) return '';
-  var re = kind === 'name' ? /^[\p{L}][\p{L}\p{M} '’\-]{1,19}$/u : /^[\p{L}\p{N}][\p{L}\p{M}\p{N} '’\-&.]{0,39}$/u;
+  var re = kind === 'name' ? /^[\p{L}][\p{L}\p{M} '’\-]{1,19}$/u : /^[\p{L}\p{N}][\p{L}\p{M}\p{N} '’\-&.,()\/]{0,39}$/u;
   if (!re.test(s) || URLISH.test(s) || isBad(s)) return '';
   if (kind === 'name' && (s === s.toUpperCase() || s === s.toLowerCase())) // « JULIE » ou « julie » → « Julie » (pas les entreprises : ONET, GSF…)
     s = s.toLowerCase().replace(/(^|[\s'’\-])(\p{L})/gu, function (m, a, b) { return a + b.toUpperCase(); });
@@ -209,7 +209,7 @@ function testFiltre() {
   ['Julie', 'JULIE', 'jean-paul', "N'Golo", 'Zoë', 'c0nn4rd', 'fuuuck', 'Nazih', 'www.site.fr', 'a', 'Hello🙂'].forEach(function (s) {
     Logger.log(s + ' → "' + clean(s, 'name') + '"');
   });
-  ['Propreté Martin & Fils', 'Concept Net', 'Cultura', 'ONET', 'monsite.com', 'Shit Corp'].forEach(function (s) {
+  ['Propreté Martin & Fils', 'Onet (Lyon)', 'Concept Net', 'Cultura', 'ONET', 'monsite.com', 'Shit Corp'].forEach(function (s) {
     Logger.log(s + ' → "' + clean(s, 'company') + '"');
   });
 }

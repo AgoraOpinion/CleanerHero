@@ -1793,7 +1793,7 @@ G.day=4;resetWorld();G.time=7.2;applyLang();resize();requestAnimationFrame(frame
    Chaque fin de journée envoie le score de la partie (anonyme tant que le joueur ne s'est pas inscrit).
    Sans adresse de script, rien ne s'affiche.
    ===================================================================== */
-const LB_URL='',LB_ENV='prod';
+const LB_URL='https://script.google.com/macros/s/AKfycbzv_9TAn6E5kSvT3N5h_F2-f0tPY05dCLUtERBez41ewY_7arBMSXRbIShJ-7dJqjDf/exec',LB_ENV='prod';
 const REGIONS='ADAEAFAGAIALAMAOARASATAUAWAXAZBABBBDBEBFBGBHBIBJBLBMBNBOBRBSBTBWBYBZCACDCFCGCHCICKCLCMCNCOCRCUCVCWCYCZDEDJDKDMDODZECEEEGEHERESETFIFJFKFMFOFRGAGBGDGEGFGGGHGIGLGMGNGPGQGRGTGUGWGYHKHNHRHTHUIDIEILIMINIQIRISITJEJMJOJPKEKGKHKIKMKNKPKRKWKYKZLALBLCLILKLRLSLTLULVLYMAMCMDMEMFMGMHMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYMZNANCNENFNGNINLNONPNRNUNZOMPAPEPFPGPHPKPLPMPNPRPSPTPWPYQARERORSRURWSASBSCSDSESGSHSISKSLSMSNSOSRSSSTSVSXSYSZTCTDTGTHTJTKTLTMTNTOTRTTTVTWTZUAUGUSUYUZVAVCVEVGVIVNVUWFWSXKYEYTZAZMZW'.match(/../g);
 const TZC={'Europe/Paris':'FR','Europe/Berlin':'DE','Europe/Vienna':'AT','Europe/Zurich':'CH','Europe/Brussels':'BE','Europe/Luxembourg':'LU','Europe/Madrid':'ES','Atlantic/Canary':'ES','Europe/London':'GB','Europe/Dublin':'IE','Europe/Amsterdam':'NL','Europe/Rome':'IT','Europe/Lisbon':'PT','Europe/Monaco':'MC','America/Mexico_City':'MX','America/Bogota':'CO','America/Argentina/Buenos_Aires':'AR','America/Santiago':'CL','America/Lima':'PE','America/Toronto':'CA','America/Montreal':'CA','America/New_York':'US','America/Chicago':'US','America/Denver':'US','America/Los_Angeles':'US','Africa/Casablanca':'MA','Africa/Algiers':'DZ','Africa/Tunis':'TN','Africa/Abidjan':'CI','Africa/Dakar':'SN','Indian/Reunion':'RE','America/Martinique':'MQ','America/Guadeloupe':'GP','Europe/Warsaw':'PL','Europe/Prague':'CZ','Europe/Stockholm':'SE','Europe/Copenhagen':'DK','Europe/Oslo':'NO','Europe/Helsinki':'FI','Europe/Riga':'LV','Europe/Tallinn':'EE','Europe/Vilnius':'LT'};
 function rid(n){const a='abcdefghijklmnopqrstuvwxyz0123456789',r=new Uint8Array(n);try{crypto.getRandomValues(r);}catch(e){for(let i=0;i<n;i++)r[i]=Math.random()*256;}let s='';for(const x of r)s+=a[x%36];return s;}
@@ -1808,7 +1808,7 @@ const flagOf=k=>k?String.fromCodePoint(...[...k].map(c=>0x1F1E6+c.charCodeAt(0)-
 let regionNames=null;
 function countryName(k){if(!k)return '';try{regionNames=regionNames||new Intl.DisplayNames([lang],{type:'region'});return regionNames.of(k)||k;}catch(e){return k;}}
 function ordinal(n){if(lang==='fr')return n===1?'1er':n+'e';if(lang==='en'){const h=n%100,u=n%10;return n+((h>10&&h<14)?'th':u===1?'st':u===2?'nd':u===3?'rd':'th');}return String(n);}
-const NAMERE=/^[\p{L}][\p{L}\p{M} '’\-]{1,19}$/u,CORE=/^[\p{L}\p{N}][\p{L}\p{M}\p{N} '’\-&.]{0,39}$/u,URLRE=/(https?:|www\.|\.(com|fr|de|es|net|org|io|co|ru|xyz|info|biz|be|ch|at|uk|eu|me|app|dev)\b)/i;
+const NAMERE=/^[\p{L}][\p{L}\p{M} '’\-]{1,19}$/u,CORE=/^[\p{L}\p{N}][\p{L}\p{M}\p{N} '’\-&.,()\/]{0,39}$/u,URLRE=/(https?:|www\.|\.(com|fr|de|es|net|org|io|co|ru|xyz|info|biz|be|ch|at|uk|eu|me|app|dev)\b)/i;
 const squash=s=>String(s||'').replace(/\s+/g,' ').trim();
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
 
