@@ -198,6 +198,13 @@ def smoke_lb(browser, base, prefix=''):
     podium = page.inner_text('#ttop3l')
     check(page.is_visible('.tchal') and podium.count('\n') >= 2 and 'Julie' in podium, 'écran titre : défi et podium (%s)' % podium.replace('\n', ' | '))
     page.screenshot(path=os.path.join(ROOT, 'tools', 'robot', 'out', 'lb%s-titre.png' % prefix.replace('/', '-')))
+    # le podium doit tenir sur le premier écran, même petit, avec une marge au-dessus du pied de page
+    for w, h in ((1280, 720), (1024, 560), (360, 640)):
+        page.set_viewport_size({'width': w, 'height': h})
+        page.wait_for_timeout(400)
+        r = page.evaluate("() => { const f = document.querySelector('.tfoot').getBoundingClientRect(), t = document.querySelector('#ttop').getBoundingClientRect(); return [Math.round(t.bottom), Math.round(f.top), Math.round(f.bottom), innerHeight]; }")
+        check(r[0] + 12 <= r[1] and r[2] <= r[3], 'écran titre %dx%d : podium et pied de page tiennent (%s)' % (w, h, r))
+    page.set_viewport_size({'width': 1280, 'height': 720})
     # Quitter sans être inscrit : le formulaire est proposé
     page.wait_for_timeout(200)
     page.click('#playbtn', force=True)
