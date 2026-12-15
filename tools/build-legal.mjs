@@ -37,8 +37,9 @@ const T = {
     l_cap: 'SAS au capital de', l_rep: 'Représentée par son président', l_seat: 'Siège social',
     l_siret: 'SIRET', l_rcs: 'RCS', l_vat: 'TVA intracommunautaire', l_phone: 'Téléphone', l_mail: 'E-mail',
     data: [
-      'Airport Cleaner Hero se joue sans inscription et ne dépose aucun cookie.',
+      'Airport Cleaner Hero se joue sans inscription et ne dépose aucun cookie. L’inscription au tableau des héros est facultative.',
       'Vos préférences (langue, son, meilleur score) sont enregistrées uniquement dans votre navigateur et ne nous sont jamais transmises.',
+      `Tableau des héros : à la fin de chaque journée, le score de la partie est envoyé avec un identifiant aléatoire créé dans votre navigateur, sans donnée personnelle, pour situer votre score par rapport aux autres joueurs. Si vous vous inscrivez, votre prénom, le nom de votre entreprise et votre pays sont enregistrés avec votre score et affichés publiquement dans le tableau. Ces données sont conservées dans un tableur Google (Google Workspace) géré par Taqt, jusqu’à la fermeture du tableau des héros. Pour les faire modifier ou retirer, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>.`,
       'La fréquentation est mesurée avec <a href="https://umami.is">Umami</a>, un outil sans cookie qui ne produit que des statistiques anonymes et agrégées.',
       'Le site est servi par GitHub Pages : comme tout hébergeur, ce service reçoit votre adresse IP pour afficher la page.',
       `Pour toute question ou pour exercer vos droits, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>. Voir aussi la <a href="${PRIVACY}">politique de confidentialité de Taqt</a>.`,
@@ -52,8 +53,9 @@ const T = {
     l_cap: 'French simplified joint-stock company (SAS) with a share capital of', l_rep: 'Represented by its President', l_seat: 'Registered office',
     l_siret: 'SIRET', l_rcs: 'Trade register (RCS)', l_vat: 'VAT number', l_phone: 'Phone', l_mail: 'Email',
     data: [
-      'Airport Cleaner Hero is played without signing up and sets no cookies.',
+      'Airport Cleaner Hero is played without signing up and sets no cookies. Joining the heroes board is optional.',
       'Your preferences (language, sound, best score) are stored only in your browser and are never sent to us.',
+      `Heroes board: at the end of each day, the game score is sent with a random identifier created in your browser, with no personal data, to compare your score with other players. If you join the board, your first name, company name and country are stored with your score and shown publicly on the board. This data is kept in a Google spreadsheet (Google Workspace) managed by Taqt until the heroes board is closed. To have it changed or removed, write to <a href="mailto:${CO.email}">${CO.email}</a>.`,
       'Traffic is measured with <a href="https://umami.is">Umami</a>, a cookie-free tool that only produces anonymous, aggregated statistics.',
       'The site is served by GitHub Pages: like any web host, this service receives your IP address in order to display the page.',
       `For any question or to exercise your rights, write to <a href="mailto:${CO.email}">${CO.email}</a>. See also <a href="${PRIVACY}">Taqt's privacy policy</a>.`,
@@ -67,8 +69,9 @@ const T = {
     l_cap: 'Vereinfachte Aktiengesellschaft (SAS) nach französischem Recht, Stammkapital', l_rep: 'Vertreten durch den Präsidenten', l_seat: 'Sitz',
     l_siret: 'SIRET', l_rcs: 'Handelsregister (RCS)', l_vat: 'USt-IdNr.', l_phone: 'Telefon', l_mail: 'E-Mail',
     data: [
-      'Airport Cleaner Hero wird ohne Anmeldung gespielt und setzt keine Cookies.',
+      'Airport Cleaner Hero wird ohne Anmeldung gespielt und setzt keine Cookies. Der Eintrag in die Heldentafel ist freiwillig.',
       'Ihre Einstellungen (Sprache, Ton, Bestpunktzahl) werden nur in Ihrem Browser gespeichert und nie an uns übermittelt.',
+      `Heldentafel: Am Ende jedes Tages wird die Punktzahl der Partie mit einer zufälligen, in Ihrem Browser erzeugten Kennung übermittelt, ohne personenbezogene Daten, um Ihr Ergebnis mit dem anderer Spieler zu vergleichen. Wenn Sie sich eintragen, werden Ihr Vorname, der Name Ihres Unternehmens und Ihr Land mit Ihrem Ergebnis gespeichert und öffentlich auf der Tafel angezeigt. Diese Daten werden in einer von Taqt verwalteten Google-Tabelle (Google Workspace) gespeichert, bis die Heldentafel geschlossen wird. Für Änderung oder Löschung schreiben Sie an <a href="mailto:${CO.email}">${CO.email}</a>.`,
       'Die Besucherzahlen werden mit <a href="https://umami.is">Umami</a> gemessen, einem Tool ohne Cookies, das nur anonyme, zusammengefasste Statistiken erstellt.',
       'Die Website wird über GitHub Pages ausgeliefert: Wie jeder Hoster erhält dieser Dienst Ihre IP-Adresse, um die Seite anzuzeigen.',
       `Bei Fragen oder zur Ausübung Ihrer Rechte schreiben Sie an <a href="mailto:${CO.email}">${CO.email}</a>. Siehe auch die <a href="${PRIVACY}">Datenschutzerklärung von Taqt</a>.`,
@@ -82,8 +85,9 @@ const T = {
     l_cap: 'Sociedad por acciones simplificada (SAS) de derecho francés con un capital de', l_rep: 'Representada por su presidente', l_seat: 'Domicilio social',
     l_siret: 'SIRET', l_rcs: 'Registro mercantil (RCS)', l_vat: 'NIF-IVA', l_phone: 'Teléfono', l_mail: 'Correo electrónico',
     data: [
-      'Airport Cleaner Hero se juega sin registro y no instala ninguna cookie.',
+      'Airport Cleaner Hero se juega sin registro y no instala ninguna cookie. Aparecer en la clasificación de héroes es opcional.',
       'Tus preferencias (idioma, sonido, mejor puntuación) se guardan solo en tu navegador y nunca se nos envían.',
+      `Clasificación de héroes: al final de cada día, la puntuación de la partida se envía con un identificador aleatorio creado en tu navegador, sin datos personales, para comparar tu puntuación con la de otros jugadores. Si te registras, tu nombre, el nombre de tu empresa y tu país se guardan con tu puntuación y se muestran públicamente en la clasificación. Estos datos se conservan en una hoja de cálculo de Google (Google Workspace) gestionada por Taqt hasta el cierre de la clasificación. Para modificarlos o eliminarlos, escribe a <a href="mailto:${CO.email}">${CO.email}</a>.`,
       'Las visitas se miden con <a href="https://umami.is">Umami</a>, una herramienta sin cookies que solo genera estadísticas anónimas y agregadas.',
       'El sitio se sirve mediante GitHub Pages: como cualquier alojamiento, este servicio recibe tu dirección IP para mostrar la página.',
       `Para cualquier pregunta o para ejercer tus derechos, escribe a <a href="mailto:${CO.email}">${CO.email}</a>. Consulta también la <a href="${PRIVACY}">política de privacidad de Taqt</a>.`,

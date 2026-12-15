@@ -7,6 +7,7 @@
 // - noindex : la page n'est pas référencée (et /test/ est exclu dans robots.txt)
 // - données locales séparées (préfixe cht_ au lieu de ch_) : record, langue et réglages de test
 //   ne se mélangent pas avec ceux du jeu en ligne
+// - tableau des héros branché sur l'onglet de test (Scores_test), jamais sur celui du jeu en ligne
 // - liens de langue internes à /test/, et un repère « TEST » à l'écran
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -32,7 +33,8 @@ for (const [lang, dir] of Object.entries(LANGS)) {
   h = subRe(h, /<script defer src="https:\/\/cloud\.umami\.is\/script\.js"[^>]*><\/script>\n/g, '', 1);
   h = sub(h, '<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, nofollow">', 1);
   h = sub(h, "LPATH={en:'/',fr:'/fr/',de:'/de/',es:'/es/'}", "LPATH={en:'/test/',fr:'/test/fr/',de:'/test/de/',es:'/test/es/'}", 1);
-  h = subRe(h, /(['"])ch_(best|mute|seen|lang)\1/g, (m, q, k) => q + 'cht_' + k + q, 9);
+  h = subRe(h, /(['"])ch_(best|mute|seen|lang|pid|reg)\1/g, (m, q, k) => q + 'cht_' + k + q, 13);
+  h = sub(h, "LB_ENV='prod'", "LB_ENV='test'", 1); // tableau des héros : onglet Scores_test
   h = sub(h, '\n</body>', '\n<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#ffd23f;color:#1b1446;font:700 12px/1.4 sans-serif;padding:2px 8px;border-radius:6px;pointer-events:none">TEST</div>\n</body>', 1);
   const out = join(OUT, dir, 'index.html');
   mkdirSync(dirname(out), { recursive: true });

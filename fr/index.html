@@ -251,6 +251,25 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .week{display:flex;gap:5px;margin-top:14px;align-items:flex-end;height:70px}
 .week div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;font-size:11.5px;color:var(--muted);height:100%}
 .week i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--indigo);min-height:3px}
+.lb{margin:14px 0 0;padding:12px 14px;border-radius:16px;background:color-mix(in srgb,var(--indigo) 10%,transparent);font-size:15px;line-height:1.4}
+.lb p{margin:0 0 4px}.lb .lbline{font-weight:800}.lb .lbline:empty{display:none}
+.lb .btnrow{margin-top:10px}.lb .btn{height:46px;font-size:15.5px;padding:0 20px}
+.lbform label{display:grid;gap:3px;font-size:13px;font-weight:700;color:var(--muted);margin-top:9px}
+.lbform input,.lbform select{font:inherit;font-size:16px;font-weight:500;padding:9px 11px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--ink);width:100%;box-sizing:border-box}
+.lbform input:focus,.lbform select:focus{outline:none;border-color:var(--magenta)}
+.lbnote{font-size:12.5px;color:var(--muted);margin-top:9px!important}.lbnote a{color:inherit}
+.lberr{color:var(--bad);font-weight:700;font-size:13.5px}.lberr:empty{display:none}
+#board{z-index:7}
+.lb[hidden],#pausebtns[hidden]{display:none!important}
+.lbtabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.lbtabs button{border:0;border-radius:18px;padding:7px 14px;font:inherit;font-size:14.5px;font-weight:700;background:var(--line);color:var(--ink)}
+.lbtabs button.on{background:var(--grad);color:#fff}
+.lblist{list-style:none;margin:10px 0 0;padding:0;display:grid;border-top:1px solid var(--line)}
+.lblist li{display:grid;grid-template-columns:2em 1fr auto;gap:10px;align-items:center;padding:7px 4px;border-bottom:1px solid var(--line);font-size:15px}
+.lblist li.me{background:color-mix(in srgb,var(--magenta) 14%,transparent);border-radius:10px}
+.lblist .r{font-weight:900;color:var(--muted);text-align:right}
+.lblist .w{font-weight:700;min-width:0;overflow-wrap:anywhere}.lblist .w small{display:block;color:var(--muted);font-size:12.5px;font-weight:500}
+.lblist b{font-variant-numeric:tabular-nums}
 .hsteps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
 .hsteps li{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center}
 .hsteps .mi{width:52px;height:52px}
@@ -397,6 +416,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
       <div class="stars" id="sumstars"></div>
       <p class="sub" id="sumpeak"></p>
       <div class="rows" id="sumrows"></div>
+      <div class="lb" id="sumlb" hidden></div>
       <div class="tip"><strong data-i="tiphead">Sur le terrain, avec TaqtOne</strong><span id="sumtip"></span></div>
       <div class="btnrow"><button class="btn" id="nextbtn" type="button"></button></div>
     </div>
@@ -409,6 +429,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
       <div class="rank" id="finrank"></div>
       <p class="sub" id="finsat"></p>
       <div class="week" id="finweek"></div>
+      <div class="lb" id="finlb" hidden></div>
       <div class="tip"><strong data-i="pitchhead">Dans la vraie vie</strong><span data-i="pitch">Les bornes TaqtOne remontent en temps réel la satisfaction, les demandes et les passages des équipes. Vos agents vont au bon endroit, au bon moment.</span></div>
       <div class="btnrow">
         <a class="btn" id="ctalink" href="https://www.taqt.com/fr" target="_blank" rel="noopener" data-i="cta">Découvrir TaqtOne</a>
@@ -423,6 +444,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
       <h2 data-i="over_t">Service interrompu</h2>
       <p class="sub" id="overday"></p>
       <div class="tip" style="background:var(--bad)"><span id="overd"></span></div>
+      <div class="lb" id="overlb" hidden></div>
       <div class="btnrow">
         <button class="btn" id="retrybtn" type="button" data-i="retry">Recommencer la journée</button>
         <button class="btn ghost" id="overquit" type="button" data-i="quit">Quitter</button>
@@ -434,11 +456,22 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
     <div class="card">
       <h2 data-i="paused">Pause</h2>
       <p class="ctrl" id="ctrltxt2"></p>
-      <div class="btnrow">
+      <div class="btnrow" id="pausebtns">
         <button class="btn" id="resumebtn" type="button" data-i="resume">Reprendre</button>
         <button class="btn ghost" id="sndbtn2" type="button"></button>
         <button class="btn ghost" id="quitbtn" type="button" data-i="quit">Quitter</button>
       </div>
+      <div class="lb" id="pauselb" hidden></div>
+    </div>
+  </section>
+
+  <section class="screen modal" id="board">
+    <div class="card">
+      <h2 data-i="lb_title">Tableau des héros</h2>
+      <div class="lbtabs" id="lbtabs"></div>
+      <p class="sub" id="lbbsub"></p>
+      <ol class="lblist" id="lblist"></ol>
+      <div class="btnrow"><button class="btn ghost" id="lbclose" type="button" data-i="close">Fermer</button></div>
     </div>
   </section>
 
@@ -464,6 +497,7 @@ const TOUCH=(window.matchMedia&&matchMedia('(pointer:coarse)').matches)||('ontou
    ===================================================================== */
 const I18N={
 fr:{
+ lb_title:"Tableau des héros",lb_pct:"Après {day}, vous faites mieux que {n} % des joueurs.",lb_pctw:"Sur la semaine, vous faites mieux que {n} % des joueurs.",lb_few:"Vous êtes parmi les tout premiers joueurs : votre score compte !",lb_join:"Inscrire mon score",lb_joind:"Apparaissez au tableau des héros : votre score se mettra à jour chaque jour.",lb_name:"Prénom",lb_company:"Entreprise (facultatif)",lb_country:"Pays",lb_notice:"Votre prénom, votre entreprise et votre pays seront visibles par tous.",lb_remove:"Les faire retirer",lb_save:"Enregistrer",lb_later:"Plus tard",lb_saving:"Enregistrement…",lb_saved:"Votre score est au tableau des héros.",lb_rank:"Vous êtes {n} au tableau des héros !",lb_refused:"Ce prénom n’a pas été accepté : vous apparaissez comme « Héros anonyme ».",lb_anon:"Héros anonyme",lb_see:"Voir le tableau",lb_all:"Général",lb_co:"Entreprises",lb_ct:"Pays",lb_err:"Tableau des héros indisponible pour le moment.",lb_badname:"Prénom : 2 à 20 lettres, sans chiffres.",lb_badco:"Entreprise : 40 caractères au maximum, sans lien.",lb_quitq:"Inscrire votre score au tableau des héros avant de partir ?",lb_savequit:"Enregistrer et quitter",lb_nosave:"Quitter sans enregistrer",lb_team:"{n} joueur(s)",
  seo_title:"Airport Cleaner Hero · Jeu de nettoyage gratuit en ligne, en aéroport",seo_desc:"Jouez à Airport Cleaner Hero, un jeu de nettoyage gratuit en ligne : agent d’entretien en aéroport, gardez les sanitaires propres et les usagers satisfaits. Sans téléchargement, sur mobile et PC.",og_title:"Airport Cleaner Hero · Tiendrez-vous une semaine comme agent d’entretien en aéroport ?",og_desc:"Le serious game gratuit de TaqtOne : trouvez le bon sanitaire, réglez le problème, badgez la borne. Jouable en quelques minutes, sur mobile ou ordinateur.",og_alt:"Écran-titre du jeu Airport Cleaner Hero dans un aéroport",nojs:"Airport Cleaner Hero est un jeu gratuit jouable dans le navigateur. Activez JavaScript pour jouer.",a_pause:"Pause",a_snd:"Son",more:"Le jeu en bref",about_h2:"Airport Cleaner Hero, le jeu de nettoyage gratuit en ligne",about_p1:"Airport Cleaner Hero est un jeu de nettoyage gratuit qui se joue en ligne, directement dans le navigateur, sur mobile comme sur ordinateur, sans téléchargement ni inscription. À mi-chemin entre la simulation de ménage et le jeu de gestion, il vous met dans la peau d’un agent d’entretien dans un aéroport : les vols s’enchaînent, les passagers passent par les sanitaires, et votre mission est de les garder propres pendant toute une semaine.",about_h3a:"Comment jouer à ce jeu de nettoyage",about_p2:"Votre manager vous transmet les signalements du terrain : papier toilette épuisé, savon vide, poubelle pleine, sol sale, sèche-mains en panne ou fuite d’eau. Trouvez le bon sanitaire, réglez le problème, puis badgez la borne TaqtOne pour valider votre passage. Plus vous êtes rapide, plus vous marquez de points. Mais si la satisfaction des usagers tombe trop bas, la partie est perdue.",about_h3b:"Pourquoi ce jeu ?",about_p3:"Dans la peau d’un agent d’entretien, découvrez l’exigence d’un métier essentiel, mais trop souvent invisible :",about_l1:"des demandes qui tombent sans prévenir",about_l2:"des sanitaires dispersés aux quatre coins du terminal",about_l3:"des pics de fréquentation à chaque vol",about_l4:"la pression constante de la satisfaction des usagers",about_p4:"Derrière chaque sanitaire propre, il y a le savoir-faire, la réactivité et l’engagement des agents et des entreprises de propreté.",about_p5:"Le jeu montre aussi comment la technologie les aide à mieux s’organiser. Avec TaqtOne, la borne connectée créée par Taqt, les avis et les demandes des usagers remontent en temps réel, et chaque passage est enregistré d’un simple badge.",about_p6:"Résultat : les agents interviennent là où on a vraiment besoin d’eux, et le travail des équipes et des entreprises de propreté est enfin visible et reconnu.",faq_a4:"À tous les amateurs de jeux de nettoyage et de ménage, et à tous ceux qui veulent mieux comprendre les métiers de la propreté : gestionnaires de sites, entreprises de propreté, équipes de formation ou simples curieux.",faq_q4:"À qui s’adresse ce jeu ?",faq_a3:"Chaque journée de jeu dure environ deux minutes : une semaine complète de sept jours se joue donc en un petit quart d’heure. Idéal pour une pause.",faq_q3:"Combien de temps dure une partie ?",faq_a2:"Oui. Airport Cleaner Hero fonctionne dans n’importe quel navigateur récent, sur smartphone, tablette ou ordinateur, au doigt, à la souris ou au clavier.",faq_q2:"Peut-on y jouer sur mobile ?",faq_a1:"Oui. Ce jeu de nettoyage est entièrement gratuit et se joue en ligne : pas de téléchargement, pas d’inscription, rien à installer.",faq_q1:"Airport Cleaner Hero est-il gratuit ?",about_h3c:"Questions fréquentes",about_langs:"Disponible en français, anglais, allemand et espagnol.",about_link:"Découvrir TaqtOne sur taqt.com",legal:"Mentions légales",
  ty_round:'Ronde de contrôle',m_round:'Passe contrôler les sanitaires {wc} et badge la borne : le dernier passage affiché commence à dater.',brk_go:'Salle de pause · instructions',
  w_paper:'Recharge du papier',w_soap:'Recharge du savon',w_bin:'Vidage de la poubelle',w_stain:'Nettoyage du sol',w_dryer:'Réparation',w_leak:'Réparation de la fuite',over_t:'Service interrompu',over_d:'La satisfaction des usagers est tombée sous {n} %. Votre manager reprend la main.',retry:'Recommencer la journée',warn:'Satisfaction critique ! Sous {n} %, la partie est perdue.',rule:'Attention : si la satisfaction tombe sous {n} %, la partie est perdue.',
@@ -508,6 +542,7 @@ fr:{
  h_mgr:'Approchez-vous de votre manager pour recevoir vos missions.',h_go:'Suivez la flèche jusqu’au sanitaire indiqué.',h_find:'Arrêtez-vous à côté du cercle rose pour intervenir.',h_badge:'Sortez et placez-vous devant la borne TaqtOne pour badger.',h_tag:'Badgez en bas de la borne pour valider votre passage.',h_idle:'Plus de mission : passez en salle de pause prendre vos instructions.'
 },
 en:{
+ lb_title:"Heroes board",lb_pct:"After {day}, you are ahead of {n}% of players.",lb_pctw:"Over the whole week, you are ahead of {n}% of players.",lb_few:"You are among the very first players: your score counts!",lb_join:"Add my score",lb_joind:"Join the heroes board: your score will update every day.",lb_name:"First name",lb_company:"Company (optional)",lb_country:"Country",lb_notice:"Your first name, company and country will be visible to everyone.",lb_remove:"Ask for removal",lb_save:"Save",lb_later:"Later",lb_saving:"Saving…",lb_saved:"Your score is on the heroes board.",lb_rank:"You are {n} on the heroes board!",lb_refused:"This first name was not accepted: you appear as “Anonymous hero”.",lb_anon:"Anonymous hero",lb_see:"See the board",lb_all:"Overall",lb_co:"Companies",lb_ct:"Countries",lb_err:"The heroes board is unavailable right now.",lb_badname:"First name: 2 to 20 letters, no digits.",lb_badco:"Company: 40 characters max, no links.",lb_quitq:"Add your score to the heroes board before you leave?",lb_savequit:"Save and quit",lb_nosave:"Quit without saving",lb_team:"{n} player(s)",
  seo_title:"Airport Cleaner Hero · Free Online Cleaning Game & Simulator",seo_desc:"Play Airport Cleaner Hero, a free online cleaning game: as an airport cleaner, keep the restrooms spotless and travellers happy all week. No download, on mobile or desktop.",og_title:"Airport Cleaner Hero · Can you last a week as an airport cleaner?",og_desc:"The free TaqtOne serious game: find the right restroom, fix the problem, tag the device. Playable in minutes, on mobile or desktop.",og_alt:"Airport Cleaner Hero title screen in an airport",nojs:"Airport Cleaner Hero is a free game you play in your browser. Enable JavaScript to play.",a_pause:"Pause",a_snd:"Sound",more:"About the game",about_h2:"Airport Cleaner Hero, the free online cleaning game",about_p1:"Airport Cleaner Hero is a free cleaning game you play online, right in your browser, on mobile or desktop, with no download and no sign-up. Half cleaning simulator, half management game, it puts you in the shoes of an airport cleaner: flights keep coming, passengers use the restrooms, and your mission is to keep them clean for a whole week.",about_h3a:"How to play this cleaning game",about_p2:"Your manager passes on reports from the field: no toilet paper, empty soap, overflowing bin, dirty floor, broken hand dryer or a water leak. Find the right restroom, fix the problem, then tag the TaqtOne device to validate your visit. The faster you are, the more points you score. But if user satisfaction drops too low, the game is over.",about_h3b:"Why this game?",about_p3:"Step into the shoes of a cleaner and discover how demanding an essential yet too often invisible job really is:",about_l1:"requests that come out of nowhere",about_l2:"restrooms spread across the terminal",about_l3:"rushes with every flight",about_l4:"constant pressure to keep users satisfied",about_p4:"Behind every clean restroom lie the skills, responsiveness and commitment of cleaners and cleaning companies.",about_p5:"The game also shows how technology helps them work smarter. With TaqtOne, the connected device created by Taqt, user feedback and requests come in in real time, and every visit is recorded with a simple tag.",about_p6:"The result: cleaners go where they are really needed, and the work of cleaning teams and companies finally gets the visibility and recognition it deserves.",faq_a4:"For anyone who enjoys cleaning games and simulators, and for everyone who wants to understand the cleaning profession better: facility managers, cleaning companies, training teams or simply curious players.",faq_q4:"Who is this game for?",faq_a3:"Each in-game day lasts about two minutes, so a full seven-day week takes around a quarter of an hour. Perfect for a quick break.",faq_q3:"How long does a game last?",faq_a2:"Yes. Airport Cleaner Hero runs in any recent browser, on smartphone, tablet or computer, with touch, mouse or keyboard controls.",faq_q2:"Can I play on my phone?",faq_a1:"Yes. This cleaning game is completely free to play online: no download, no sign-up, nothing to install.",faq_q1:"Is Airport Cleaner Hero free?",about_h3c:"Frequently asked questions",about_langs:"Available in English, French, German and Spanish.",about_link:"Discover TaqtOne on taqt.com",legal:"Legal notice",
  ty_round:'Check round',m_round:'Go and check restroom {wc} and tag the device: the last visit shown is getting old.',brk_go:'Break room · instructions',
  w_paper:'Restocking paper',w_soap:'Refilling soap',w_bin:'Emptying the bin',w_stain:'Cleaning the floor',w_dryer:'Repairing',w_leak:'Fixing the leak',over_t:'Shift cut short',over_d:'User satisfaction fell below {n}%. Your manager is taking over.',retry:'Retry the day',warn:'Satisfaction is critical! Below {n}%, the game is lost.',rule:'Careful: if satisfaction falls below {n}%, the game is lost.',
@@ -552,6 +587,7 @@ en:{
  h_mgr:'Walk up to your manager to get your tasks.',h_go:'Follow the arrow to the restroom.',h_find:'Stop next to the pink circle to fix it.',h_badge:'Go out and stand in front of the TaqtOne device to tag.',h_tag:'Tag the bottom of the device to validate your visit.',h_idle:'No task left: go to the break room for your instructions.'
 },
 de:{
+ lb_title:"Heldentafel",lb_pct:"Nach dem {day} sind Sie besser als {n} % der Spieler.",lb_pctw:"Über die ganze Woche sind Sie besser als {n} % der Spieler.",lb_few:"Sie gehören zu den allerersten Spielern: Ihr Ergebnis zählt!",lb_join:"Ergebnis eintragen",lb_joind:"Erscheinen Sie auf der Heldentafel: Ihr Ergebnis wird jeden Tag aktualisiert.",lb_name:"Vorname",lb_company:"Unternehmen (optional)",lb_country:"Land",lb_notice:"Ihr Vorname, Ihr Unternehmen und Ihr Land sind für alle sichtbar.",lb_remove:"Löschung beantragen",lb_save:"Speichern",lb_later:"Später",lb_saving:"Wird gespeichert…",lb_saved:"Ihr Ergebnis steht auf der Heldentafel.",lb_rank:"Sie stehen auf Platz {n} der Heldentafel!",lb_refused:"Dieser Vorname wurde nicht akzeptiert: Sie erscheinen als „Anonymer Held“.",lb_anon:"Anonymer Held",lb_see:"Tafel ansehen",lb_all:"Gesamt",lb_co:"Unternehmen",lb_ct:"Länder",lb_err:"Die Heldentafel ist gerade nicht verfügbar.",lb_badname:"Vorname: 2 bis 20 Buchstaben, keine Ziffern.",lb_badco:"Unternehmen: höchstens 40 Zeichen, keine Links.",lb_quitq:"Ergebnis vor dem Verlassen auf der Heldentafel eintragen?",lb_savequit:"Speichern und beenden",lb_nosave:"Ohne Speichern beenden",lb_team:"{n} Spieler",
  seo_title:"Airport Cleaner Hero · Kostenloses Putzspiel online am Flughafen",seo_desc:"Spielen Sie Airport Cleaner Hero, ein kostenloses Putzspiel online: Halten Sie als Reinigungskraft am Flughafen die Toiletten sauber und die Nutzer zufrieden. Ohne Download, auf Handy und PC.",og_title:"Airport Cleaner Hero · Schaffen Sie eine Woche als Reinigungskraft am Flughafen?",og_desc:"Das kostenlose Serious Game von TaqtOne: die richtige Toilette finden, das Problem beheben, am Gerät badgen. In wenigen Minuten spielbar, auf Smartphone oder Computer.",og_alt:"Titelbildschirm von Airport Cleaner Hero an einem Flughafen",nojs:"Airport Cleaner Hero ist ein kostenloses Browserspiel. Aktivieren Sie JavaScript, um zu spielen.",a_pause:"Pause",a_snd:"Ton",more:"Das Spiel im Überblick",about_h2:"Airport Cleaner Hero, das kostenlose Putzspiel online",about_p1:"Airport Cleaner Hero ist ein kostenloses Reinigungsspiel, das Sie online direkt im Browser spielen, auf dem Smartphone wie am Computer, ohne Download und ohne Anmeldung. Halb Cleaning Simulator, halb Managementspiel, versetzt es Sie in die Rolle einer Reinigungskraft an einem Flughafen: Die Flüge folgen aufeinander, die Passagiere nutzen die Toiletten, und Ihre Aufgabe ist es, sie eine ganze Woche lang sauber zu halten.",about_h3a:"So funktioniert das Putzspiel",about_p2:"Ihr Vorgesetzter gibt die Meldungen vom Einsatzort weiter: kein Toilettenpapier, leerer Seifenspender, voller Mülleimer, schmutziger Boden, defekter Händetrockner oder ein Wasserleck. Finden Sie die richtige Toilette, beheben Sie das Problem und badgen Sie am TaqtOne-Gerät, um Ihren Einsatz zu bestätigen. Je schneller Sie sind, desto mehr Punkte. Fällt die Zufriedenheit der Nutzer jedoch zu tief, ist das Spiel verloren.",about_h3b:"Warum dieses Spiel?",about_p3:"Schlüpfen Sie in die Rolle einer Reinigungskraft und erleben Sie, wie anspruchsvoll ein unverzichtbarer, aber oft unsichtbarer Beruf ist:",about_l1:"Anfragen, die ohne Vorwarnung eintreffen",about_l2:"über das ganze Terminal verteilte Toiletten",about_l3:"Andrang bei jedem Flug",about_l4:"der ständige Druck, die Nutzer zufriedenzustellen",about_p4:"Hinter jeder sauberen Toilette stehen das Know-how, die Reaktionsschnelligkeit und das Engagement der Reinigungskräfte und Reinigungsunternehmen.",about_p5:"Das Spiel zeigt außerdem, wie Technologie ihnen hilft, die Arbeit besser zu organisieren. Mit TaqtOne, dem vernetzten Gerät von Taqt, kommen Feedback und Anfragen der Nutzer in Echtzeit an, und jeder Einsatz wird per Badge erfasst.",about_p6:"Das Ergebnis: Die Reinigungskräfte sind dort im Einsatz, wo sie wirklich gebraucht werden, und die Arbeit von Reinigungsteams und -unternehmen wird endlich sichtbar und anerkannt.",faq_a4:"Für alle, die Putzspiele und Simulatoren mögen, und für alle, die den Beruf der Reinigungskraft besser verstehen möchten: Facility Manager, Reinigungsunternehmen, Schulungsteams oder einfach Neugierige.",faq_q4:"Für wen ist das Spiel gedacht?",faq_a3:"Jeder Spieltag dauert etwa zwei Minuten, eine ganze Woche mit sieben Tagen also rund eine Viertelstunde. Ideal für eine kurze Pause.",faq_q3:"Wie lange dauert ein Spiel?",faq_a2:"Ja. Airport Cleaner Hero läuft in jedem aktuellen Browser, auf Smartphone, Tablet oder Computer, per Touch, Maus oder Tastatur.",faq_q2:"Kann ich auf dem Smartphone spielen?",faq_a1:"Ja. Dieses Putzspiel ist komplett kostenlos und läuft online: kein Download, keine Anmeldung, nichts zu installieren.",faq_q1:"Ist Airport Cleaner Hero kostenlos?",about_h3c:"Häufige Fragen",about_langs:"Verfügbar auf Deutsch, Englisch, Französisch und Spanisch.",about_link:"TaqtOne auf taqt.com entdecken",legal:"Impressum",
  ty_round:'Kontrollgang',m_round:'Sieh in Toilette {wc} nach dem Rechten und badge am Gerät: Der letzte angezeigte Einsatz liegt lange zurück.',brk_go:'Pausenraum · Anweisungen',
  w_paper:'Papier nachfüllen',w_soap:'Seife nachfüllen',w_bin:'Mülleimer leeren',w_stain:'Boden reinigen',w_dryer:'Reparatur',w_leak:'Leck abdichten',over_t:'Schicht abgebrochen',over_d:'Die Zufriedenheit der Nutzer ist unter {n} % gefallen. Ihr Vorgesetzter übernimmt.',retry:'Tag wiederholen',warn:'Zufriedenheit kritisch! Unter {n} % ist das Spiel verloren.',rule:'Achtung: Fällt die Zufriedenheit unter {n} %, ist das Spiel verloren.',
@@ -596,6 +632,7 @@ de:{
  h_mgr:'Gehen Sie zu Ihrem Vorgesetzten, um Ihre Aufträge zu erhalten.',h_go:'Folgen Sie dem Pfeil zur Toilette.',h_find:'Bleiben Sie neben dem rosa Kreis stehen.',h_badge:'Gehen Sie hinaus und stellen Sie sich vor das TaqtOne-Gerät.',h_tag:'Badgen Sie unten am Gerät, um Ihren Einsatz zu bestätigen.',h_idle:'Kein Auftrag mehr: Holen Sie sich im Pausenraum Ihre Anweisungen.'
 },
 es:{
+ lb_title:"Clasificación de héroes",lb_pct:"Después del {day}, superas al {n} % de los jugadores.",lb_pctw:"En toda la semana, superas al {n} % de los jugadores.",lb_few:"Estás entre los primeros jugadores: ¡tu puntuación cuenta!",lb_join:"Registrar mi puntuación",lb_joind:"Aparece en la clasificación de héroes: tu puntuación se actualizará cada día.",lb_name:"Nombre",lb_company:"Empresa (opcional)",lb_country:"País",lb_notice:"Tu nombre, tu empresa y tu país serán visibles para todos.",lb_remove:"Pedir que se eliminen",lb_save:"Guardar",lb_later:"Más tarde",lb_saving:"Guardando…",lb_saved:"Tu puntuación está en la clasificación de héroes.",lb_rank:"¡Estás en el puesto {n} de la clasificación de héroes!",lb_refused:"Este nombre no se ha aceptado: apareces como «Héroe anónimo».",lb_anon:"Héroe anónimo",lb_see:"Ver la clasificación",lb_all:"General",lb_co:"Empresas",lb_ct:"Países",lb_err:"La clasificación no está disponible en este momento.",lb_badname:"Nombre: de 2 a 20 letras, sin números.",lb_badco:"Empresa: 40 caracteres como máximo, sin enlaces.",lb_quitq:"¿Registrar tu puntuación en la clasificación antes de salir?",lb_savequit:"Guardar y salir",lb_nosave:"Salir sin guardar",lb_team:"{n} jugador(es)",
  seo_title:"Airport Cleaner Hero · Juego de limpieza gratis online en un aeropuerto",seo_desc:"Juega a Airport Cleaner Hero, un juego de limpieza gratis online: como agente de limpieza en un aeropuerto, mantén los aseos limpios y a los usuarios satisfechos. Sin descargas, en móvil y PC.",og_title:"Airport Cleaner Hero · ¿Aguantarás una semana como agente de limpieza en el aeropuerto?",og_desc:"El serious game gratuito de TaqtOne: encuentra el aseo correcto, resuelve el problema y ficha en el dispositivo. Se juega en pocos minutos, en móvil u ordenador.",og_alt:"Pantalla de inicio de Airport Cleaner Hero en un aeropuerto",nojs:"Airport Cleaner Hero es un juego gratuito que se juega en el navegador. Activa JavaScript para jugar.",a_pause:"Pausa",a_snd:"Sonido",more:"El juego en breve",about_h2:"Airport Cleaner Hero, el juego de limpieza gratis online",about_p1:"Airport Cleaner Hero es un juego de limpieza gratuito que se juega online, directamente en el navegador, en el móvil o en el ordenador, sin descargas ni registro. A medio camino entre simulador de limpieza y juego de gestión, te pone en la piel de un agente de limpieza en un aeropuerto: los vuelos se suceden, los pasajeros usan los aseos y tu misión es mantenerlos limpios durante toda una semana.",about_h3a:"Cómo jugar a este juego de limpieza",about_p2:"Tu responsable te transmite los avisos del terreno: se acabó el papel, el jabón está vacío, la papelera rebosa, el suelo está sucio, el secamanos está averiado o hay una fuga de agua. Encuentra el aseo correcto, resuelve el problema y ficha en el dispositivo TaqtOne para validar tu paso. Cuanto más rápido, más puntos. Pero si la satisfacción de los usuarios cae demasiado, pierdes la partida.",about_h3b:"¿Por qué este juego?",about_p3:"Ponte en la piel de un agente de limpieza y descubre lo exigente que es un oficio esencial, pero a menudo invisible:",about_l1:"solicitudes que llegan sin previo aviso",about_l2:"aseos repartidos por toda la terminal",about_l3:"picos de afluencia con cada vuelo",about_l4:"la presión constante de mantener satisfechos a los usuarios",about_p4:"Detrás de cada aseo limpio están el saber hacer, la reactividad y el compromiso de los agentes y de las empresas de limpieza.",about_p5:"El juego muestra también cómo la tecnología les ayuda a organizarse mejor. Con TaqtOne, el dispositivo conectado creado por Taqt, las opiniones y solicitudes de los usuarios llegan en tiempo real, y cada paso queda registrado con un simple fichaje.",about_p6:"El resultado: los agentes intervienen allí donde realmente se les necesita, y el trabajo de los equipos y de las empresas de limpieza por fin se ve y se reconoce.",faq_a4:"Para todos los que disfrutan de los juegos de limpiar y de los simuladores, y para quienes quieren entender mejor el oficio de la limpieza: responsables de instalaciones, empresas de limpieza, equipos de formación o simples curiosos.",faq_q4:"¿Para quién es este juego?",faq_a3:"Cada jornada de juego dura unos dos minutos, así que una semana completa de siete días se juega en un cuarto de hora. Ideal para una pausa.",faq_q3:"¿Cuánto dura una partida?",faq_a2:"Sí. Airport Cleaner Hero funciona en cualquier navegador reciente, en smartphone, tableta u ordenador, con pantalla táctil, ratón o teclado.",faq_q2:"¿Se puede jugar en el móvil?",faq_a1:"Sí. Este juego de limpieza es totalmente gratuito y se juega online: sin descargas, sin registro, sin nada que instalar.",faq_q1:"¿Airport Cleaner Hero es gratis?",about_h3c:"Preguntas frecuentes",about_langs:"Disponible en español, inglés, francés y alemán.",about_link:"Descubrir TaqtOne en taqt.com",legal:"Aviso legal",
  ty_round:'Ronda de control',m_round:'Pasa a revisar el aseo {wc} y ficha en el dispositivo: el último paso mostrado ya es antiguo.',brk_go:'Sala de descanso · instrucciones',
  w_paper:'Reponiendo papel',w_soap:'Reponiendo jabón',w_bin:'Vaciando la papelera',w_stain:'Limpiando el suelo',w_dryer:'Reparando',w_leak:'Reparando la fuga',over_t:'Turno interrumpido',over_d:'La satisfacción de los usuarios ha caído por debajo del {n} %. Tu responsable toma el relevo.',retry:'Repetir el día',warn:'¡Satisfacción crítica! Por debajo del {n} %, pierdes la partida.',rule:'Atención: si la satisfacción cae por debajo del {n} %, pierdes la partida.',
@@ -1055,7 +1092,7 @@ function trackLeave(){
 }
 addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')trackLeave();});
 addEventListener('pagehide',trackLeave);
-function startGame(){G.day=0;G.score=0;G.weekSat=[];track('game-start');startDay();}
+function startGame(){G.day=0;G.score=0;G.weekSat=[];G.run=rid(10);G.runDays=[];G.runT0=performance.now();LB.res=null;LB.refused=null;track('game-start');startDay();}
 function resetWorld(){
   G.time=6;G.now=0;G.votes={h:0,n:0,u:0};G.roll=new Array(40).fill(1);G.warned=false;G.minSat=100;G.near=null;G.termClosed=false;G.termAuto=0;G.roundT=8;G.missions=[];G.queue=[];G.pax=[];G.floats=[];G.fx=[];G.term=null;G.spots=[];G.trackId=0;G.badT=0;G.waitT=0;G.cardT=0;G.musPh='calm';G.musPhT=0;
   G.stats={done:0,pts:0,pro:0,late:0};
@@ -1064,7 +1101,7 @@ function resetWorld(){
   mgr.x=DESK[0]+.5;mgr.y=DESK[1]+.5;mgr.tx=DESK[0];mgr.ty=DESK[1];mgr.state='desk';mgr.field=null;mgr.fx=0;mgr.fy=1;
 }
 function startDay(){
-  G.attract=false;G.dayStart=G.score;G.leaveKey=null;resetWorld();
+  G.attract=false;G.dayStart=G.score;G.leaveKey=null;LB.form=false;resetWorld();
   if(G.day===0){const w=WCS[5];w.st[1].paper=0;checkIssues(w,true);report(w.is.paper,'precise');w.is.paper.mission.first=true;}
   pl.x=SPAWN[0];pl.y=SPAWN[1];pl.busy=null;pl.fx=0;pl.fy=-1;G.cam.x=pl.x;G.cam.y=pl.y;
   $('dayname').textContent=t('days')[G.day];$('mgrcard').classList.remove('on');$('tcard').classList.remove('on');$('mapov').classList.remove('on');
@@ -1076,6 +1113,7 @@ function endDay(){
   const sat=satPct(G.votes),s=sat===null?100:sat,bonus=Math.round(s*8/5)*5;
   const left=G.missions.filter(m=>m.state==='todo'||m.state==='fixed').length+G.queue.length,pen=left*40;
   G.score=Math.max(0,G.score+bonus-pen);G.weekSat.push(s);
+  if(G.runDays){G.runDays.push({p:Math.max(0,G.score-G.dayStart),s});lbSave();}
   $('sumtitle').textContent=t('sumtitle',{day:t('days')[G.day]});
   const st=s>=82?3:s>=68?2:s>=50?1:0;$('sumstars').innerHTML='<b>'+'★'.repeat(st)+'</b>'+'★'.repeat(3-st);
   $('sumpeak').textContent=t('peak',{h:String(G.peakH).padStart(2,'0')+':00',zone:t('pier_'+G.peakPier)});
@@ -1087,7 +1125,7 @@ function endDay(){
   $('sumtip').textContent=t('tips')[G.day];
   const dn=G.day<6?t('days')[G.day+1]:'';$('nextbtn').textContent=G.day<6?t('next',{day:(lang==='fr'||lang==='es')?dn.toLowerCase():dn}):t('seefinal');
   track('day-complete',{day:G.day+1,stars:st,satisfaction:s});
-  sfx(st>=2?'win':'done');show('sum');
+  lbRender($('sumlb'),'sum');sfx(st>=2?'win':'done');show('sum');
 }
 function showFinal(){
   G.state='final';
@@ -1097,7 +1135,7 @@ function showFinal(){
   const wk=$('finweek');wk.textContent='';
   G.weekSat.forEach((s,i)=>{const d=document.createElement('div'),b=document.createElement('i');b.style.height=Math.max(4,s*.48)+'px';if(s<65)b.style.background='var(--bad)';else if(s<80)b.style.background='var(--warn)';d.append(b,document.createTextNode(t('dshort')[i]));wk.appendChild(d);});
   try{const b=+localStorage.getItem('ch_best')||0;if(G.score>b)localStorage.setItem('ch_best',String(G.score));}catch(e){}
-  G.finAvg=avg;track('week-complete',{score:G.score,satisfaction:avg,rank:avg>=85?3:avg>=75?2:avg>=60?1:0});sfx('win');show('final');
+  G.finAvg=avg;track('week-complete',{score:G.score,satisfaction:avg,rank:avg>=85?3:avg>=75?2:avg>=60?1:0});lbRender($('finlb'),'final');sfx('win');show('final');
 }
 
 /* ---------- Boucle ---------- */
@@ -1121,7 +1159,7 @@ function update(dt){
 }
 function gameOver(){
   G.state='over';$('tcard').classList.remove('on');$('mapov').classList.remove('on');$('hud').classList.remove('on');joy=null;
-  $('overd').textContent=t('over_d',{n:SATMIN});$('overday').textContent=t('days')[G.day]+' · '+clockStr(G.time);track('game-over',{day:G.day+1,hour:Math.floor(G.time)});sfx('lose');show('over');
+  $('overd').textContent=t('over_d',{n:SATMIN});$('overday').textContent=t('days')[G.day]+' · '+clockStr(G.time);track('game-over',{day:G.day+1,hour:Math.floor(G.time)});lbRender($('overlb'),'over');sfx('lose');show('over');
 }
 function target(){
   const cand=G.missions.filter(m=>m.state==='fixed'||(m.state==='todo'&&m.kind!=='zone'));
@@ -1686,7 +1724,7 @@ function frame(ts_){
 }
 
 /* ---------- Entrées ---------- */
-function pause(on){if(on&&G.state==='play'){G.state='pause';joy=null;show('pause');}else if(!on&&G.state==='pause'){G.state='play';show(null);last=0;}}
+function pause(on){if(on&&G.state==='play'){G.state='pause';joy=null;$('pauselb').hidden=true;$('pausebtns').hidden=false;show('pause');}else if(!on&&G.state==='pause'){G.state='play';show(null);last=0;}}
 function toggleMap(){if(G.state!=='play'&&!$('mapov').classList.contains('on'))return;joy=null;$('mapov').classList.toggle('on');}
 addEventListener('keydown',e=>{
   const c=e.code,k=(e.key||'').toLowerCase();
@@ -1715,7 +1753,7 @@ $('mapclose').addEventListener('click',toggleMap);
 $('mapov').addEventListener('click',e=>{if(e.target===$('mapov'))toggleMap();});
 $('pausebtn').addEventListener('click',()=>pause(true));
 $('resumebtn').addEventListener('click',()=>pause(false));
-$('quitbtn').addEventListener('click',()=>{if(G.state==='pause')track('quit',{day:G.day+1});toMenu();});
+$('quitbtn').addEventListener('click',()=>{if(G.state==='pause')track('quit',{day:G.day+1});lbQuit();});
 $('mgrcard').addEventListener('click',()=>{$('mgrcard').classList.remove('on');});
 function toggleSnd(){
   /* tant que le son n'est pas encore déverrouillé, ce bouton l'active au lieu de le couper */
@@ -1750,6 +1788,131 @@ Object.keys(I18N).forEach(l=>{const b=document.createElement('button');b.type='b
 addEventListener('resize',resize);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{chunks.clear();});
 G.day=4;resetWorld();G.time=7.2;applyLang();resize();requestAnimationFrame(frame);
+/* =====================================================================
+   Tableau des héros : scores enregistrés par un script Google (voir tools/leaderboard).
+   Chaque fin de journée envoie le score de la partie (anonyme tant que le joueur ne s'est pas inscrit).
+   Sans adresse de script, rien ne s'affiche.
+   ===================================================================== */
+const LB_URL='',LB_ENV='prod';
+const REGIONS='ADAEAFAGAIALAMAOARASATAUAWAXAZBABBBDBEBFBGBHBIBJBLBMBNBOBRBSBTBWBYBZCACDCFCGCHCICKCLCMCNCOCRCUCVCWCYCZDEDJDKDMDODZECEEEGEHERESETFIFJFKFMFOFRGAGBGDGEGFGGGHGIGLGMGNGPGQGRGTGUGWGYHKHNHRHTHUIDIEILIMINIQIRISITJEJMJOJPKEKGKHKIKMKNKPKRKWKYKZLALBLCLILKLRLSLTLULVLYMAMCMDMEMFMGMHMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYMZNANCNENFNGNINLNONPNRNUNZOMPAPEPFPGPHPKPLPMPNPRPSPTPWPYQARERORSRURWSASBSCSDSESGSHSISKSLSMSNSOSRSSSTSVSXSYSZTCTDTGTHTJTKTLTMTNTOTRTTTVTWTZUAUGUSUYUZVAVCVEVGVIVNVUWFWSXKYEYTZAZMZW'.match(/../g);
+const TZC={'Europe/Paris':'FR','Europe/Berlin':'DE','Europe/Vienna':'AT','Europe/Zurich':'CH','Europe/Brussels':'BE','Europe/Luxembourg':'LU','Europe/Madrid':'ES','Atlantic/Canary':'ES','Europe/London':'GB','Europe/Dublin':'IE','Europe/Amsterdam':'NL','Europe/Rome':'IT','Europe/Lisbon':'PT','Europe/Monaco':'MC','America/Mexico_City':'MX','America/Bogota':'CO','America/Argentina/Buenos_Aires':'AR','America/Santiago':'CL','America/Lima':'PE','America/Toronto':'CA','America/Montreal':'CA','America/New_York':'US','America/Chicago':'US','America/Denver':'US','America/Los_Angeles':'US','Africa/Casablanca':'MA','Africa/Algiers':'DZ','Africa/Tunis':'TN','Africa/Abidjan':'CI','Africa/Dakar':'SN','Indian/Reunion':'RE','America/Martinique':'MQ','America/Guadeloupe':'GP','Europe/Warsaw':'PL','Europe/Prague':'CZ','Europe/Stockholm':'SE','Europe/Copenhagen':'DK','Europe/Oslo':'NO','Europe/Helsinki':'FI','Europe/Riga':'LV','Europe/Tallinn':'EE','Europe/Vilnius':'LT'};
+function rid(n){const a='abcdefghijklmnopqrstuvwxyz0123456789',r=new Uint8Array(n);try{crypto.getRandomValues(r);}catch(e){for(let i=0;i<n;i++)r[i]=Math.random()*256;}let s='';for(const x of r)s+=a[x%36];return s;}
+const LB={on:!!LB_URL,pid:null,reg:null,res:null,resDays:0,busy:false,form:false,draft:null,refused:null,q:Promise.resolve(),tab:'all',data:null};
+try{LB.pid=localStorage.getItem('ch_pid');if(!/^[a-z0-9]{16}$/.test(LB.pid||'')){LB.pid=rid(16);localStorage.setItem('ch_pid',LB.pid);}LB.reg=JSON.parse(localStorage.getItem('ch_reg')||'null');}catch(e){if(!LB.pid)LB.pid=rid(16);}
+function guessCountry(){
+  try{const z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(TZC[z])return TZC[z];}catch(e){}
+  for(const l of (navigator.languages||[navigator.language||''])){const m=/[-_]([A-Za-z]{2})$/.exec(l);if(m&&REGIONS.includes(m[1].toUpperCase()))return m[1].toUpperCase();}
+  return '';
+}
+const flagOf=k=>k?String.fromCodePoint(...[...k].map(c=>0x1F1E6+c.charCodeAt(0)-65)):'';
+let regionNames=null;
+function countryName(k){if(!k)return '';try{regionNames=regionNames||new Intl.DisplayNames([lang],{type:'region'});return regionNames.of(k)||k;}catch(e){return k;}}
+function ordinal(n){if(lang==='fr')return n===1?'1er':n+'e';if(lang==='en'){const h=n%100,u=n%10;return n+((h>10&&h<14)?'th':u===1?'st':u===2?'nd':u===3?'rd':'th');}return String(n);}
+const NAMERE=/^[\p{L}][\p{L}\p{M} '’\-]{1,19}$/u,CORE=/^[\p{L}\p{N}][\p{L}\p{M}\p{N} '’\-&.]{0,39}$/u,URLRE=/(https?:|www\.|\.(com|fr|de|es|net|org|io|co|ru|xyz|info|biz|be|ch|at|uk|eu|me|app|dev)\b)/i;
+const squash=s=>String(s||'').replace(/\s+/g,' ').trim();
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
+
+// Envoi du score de la partie en cours (les envois se suivent, jamais deux à la fois)
+function lbSave(){
+  if(!LB.on||!G.runDays||!G.runDays.length)return;
+  const body={a:'save',env:LB_ENV,id:LB.pid,run:G.run,lang,el:Math.round((performance.now()-G.runT0)/1000),days:G.runDays.slice(),reg:!!LB.reg};
+  if(LB.reg){body.name=LB.reg.n;body.company=LB.reg.c;body.country=LB.reg.k;}
+  LB.busy=true;lbRenderAll();
+  const send=tries=>fetch(LB_URL,{method:'POST',body:JSON.stringify(body)}).then(r=>r.json())
+    .then(j=>(!j.ok&&j.err==='wait'&&tries>0)?new Promise(ok=>setTimeout(ok,3300)).then(()=>send(tries-1)):j);
+  LB.q=LB.q.then(()=>send(2)).then(j=>{
+    if(j&&j.ok){LB.res=j;LB.resDays=body.days.length;if(body.reg)LB.refused={n:!!body.name&&!j.name};}
+    else LB.res={err:true};
+  }).catch(()=>{LB.res={err:true};}).then(()=>{LB.busy=false;lbRenderAll();});
+}
+function lbRenderAll(){[['sumlb','sum'],['finlb','final'],['overlb','over']].forEach(a=>lbRender($(a[0]),a[1]));}
+function lbRender(box,ctx){
+  if(!box)return;
+  // ne pas effacer un formulaire en cours de saisie
+  if(LB.form&&box.contains(document.activeElement)&&document.activeElement.tagName!=='BUTTON'){const s=box.querySelector('.lbline');if(s)s.textContent=lbStatus();return;}
+  box.textContent='';
+  const done=G.runDays?G.runDays.length:0;
+  if(!LB.on||!done){box.hidden=true;return;}
+  box.hidden=false;
+  box.appendChild(el('p','lbline',lbStatus()));
+  const r=LB.res;
+  if(r&&!r.err&&!LB.busy&&LB.reg){
+    box.appendChild(el('p','',r.rank&&r.rank<=50?t('lb_rank',{n:ordinal(r.rank)}):t('lb_saved')));
+    if(LB.refused&&LB.refused.n)box.appendChild(el('p','lberr',t('lb_refused')));
+  }
+  const row=el('div','btnrow');
+  if(!LB.reg){
+    if(LB.form)box.appendChild(lbForm(ctx));
+    else{const b=el('button','btn',t('lb_join'));b.type='button';b.addEventListener('click',()=>{LB.form=true;lbRenderAll();const i=box.querySelector('input');if(i)i.focus();});row.appendChild(b);}
+  }
+  if(r&&r.board&&!LB.form){const b=el('button','btn ghost',t('lb_see'));b.type='button';b.addEventListener('click',lbOpenBoard);row.appendChild(b);}
+  if(row.childNodes.length)box.appendChild(row);
+}
+function lbStatus(){
+  const r=LB.res;
+  if(LB.busy)return t('lb_saving');
+  if(!r)return '';
+  if(r.err)return t('lb_err');
+  const dn=t('days')[LB.resDays-1]||'',day=(lang==='fr'||lang==='es')?dn.toLowerCase():dn;
+  return r.pct==null?t('lb_few'):LB.resDays>=7?t('lb_pctw',{n:r.pct}):t('lb_pct',{day,n:r.pct});
+}
+// Formulaire d'inscription ; ctx 'pause' = juste avant de quitter la partie
+function lbForm(ctx,onDone){
+  const f=el('form','lbform');f.noValidate=true;
+  const d=LB.draft||(LB.draft={n:'',c:'',k:guessCountry()});
+  f.appendChild(el('p','',t(ctx==='pause'?'lb_quitq':'lb_joind')));
+  const field=(lbl,inp)=>{const l=el('label','',lbl);l.appendChild(inp);f.appendChild(l);return inp;};
+  const n=field(t('lb_name'),el('input'));n.maxLength=20;n.autocomplete='given-name';n.value=d.n;n.addEventListener('input',()=>{d.n=n.value;});
+  const c=field(t('lb_company'),el('input'));c.maxLength=40;c.autocomplete='organization';c.value=d.c;c.addEventListener('input',()=>{d.c=c.value;});
+  const k=field(t('lb_country'),el('select'));k.appendChild(el('option','','—')).value='';
+  REGIONS.map(x=>[x,countryName(x)]).sort((a,b)=>a[1].localeCompare(b[1],lang)).forEach(x=>{const o=el('option','',flagOf(x[0])+' '+x[1]);o.value=x[0];k.appendChild(o);});
+  k.value=d.k;k.addEventListener('change',()=>{d.k=k.value;});
+  const note=el('p','lbnote',t('lb_notice')+' ');const a=el('a','',t('lb_remove'));a.href=LEGAL[lang];a.target='_blank';a.rel='noopener';note.appendChild(a);f.appendChild(note);
+  const err=el('p','lberr');f.appendChild(err);
+  const row=el('div','btnrow');
+  const ok=el('button','btn',t(ctx==='pause'?'lb_savequit':'lb_save'));ok.type='submit';
+  const no=el('button','btn ghost',t(ctx==='pause'?'lb_nosave':'lb_later'));no.type='button';
+  row.append(ok,no);f.appendChild(row);
+  no.addEventListener('click',()=>{if(onDone)onDone(false);else{LB.form=false;lbRenderAll();}});
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const nv=squash(n.value),cv2=squash(c.value);
+    if(!NAMERE.test(nv)){err.textContent=t('lb_badname');n.focus();return;}
+    if(cv2&&(!CORE.test(cv2)||URLRE.test(cv2))){err.textContent=t('lb_badco');c.focus();return;}
+    LB.reg={n:nv,c:cv2,k:k.value};try{localStorage.setItem('ch_reg',JSON.stringify(LB.reg));}catch(x){}
+    LB.form=false;track('lb-join',{day:G.runDays.length});
+    if(document.activeElement)document.activeElement.blur();
+    lbSave();
+    if(onDone)onDone(true);else lbRenderAll();
+  });
+  return f;
+}
+// Quitter depuis la pause : proposer l'inscription si une journée au moins est terminée
+function lbQuit(){
+  const box=$('pauselb');
+  if(!LB.on||LB.reg||!G.runDays||!G.runDays.length){toMenu();return;}
+  box.hidden=false;box.textContent='';$('pausebtns').hidden=true;
+  const back=()=>{box.hidden=true;box.textContent='';$('pausebtns').hidden=false;toMenu();};
+  box.appendChild(lbForm('pause',back));
+  const i=box.querySelector('input');if(i)i.focus();
+}
+function lbOpenBoard(){
+  $('board').classList.add('on');$('lbtabs').textContent='';$('lblist').textContent='';$('lbbsub').textContent='…';
+  track('lb-view');
+  fetch(LB_URL+'?a=board&env='+LB_ENV+'&id='+LB.pid).then(r=>r.json()).then(j=>{LB.data=j;lbBoard();}).catch(()=>{$('lbbsub').textContent=t('lb_err');});
+}
+function lbBoard(){
+  const j=LB.data,tabs=$('lbtabs');tabs.textContent='';
+  [['all','lb_all'],['co','lb_co'],['ct','lb_ct']].forEach(x=>{const b=el('button',LB.tab===x[0]?'on':'',t(x[1]));b.type='button';b.addEventListener('click',()=>{LB.tab=x[0];lbBoard();});tabs.appendChild(b);});
+  const ol=$('lblist');ol.textContent='';$('lbbsub').textContent='';
+  if(!j||!j.ok){$('lbbsub').textContent=t('lb_err');return;}
+  const line=(i,main,sub,score,me)=>{const li=el('li',me?'me':'');li.appendChild(el('span','r',String(i+1)));const w=el('span','w',main);if(sub)w.appendChild(el('small','',sub));li.appendChild(w);li.appendChild(el('b','',Number(score).toLocaleString(lang)));ol.appendChild(li);};
+  if(LB.tab==='all')j.top.forEach((p,i)=>line(i,p.n||t('lb_anon'),[p.c,p.k?flagOf(p.k)+' '+countryName(p.k):''].filter(Boolean).join(' · '),p.s,j.me===i+1));
+  else (LB.tab==='co'?j.companies:j.countries).forEach((g,i)=>line(i,LB.tab==='ct'?flagOf(g.l)+' '+countryName(g.l):g.l,t('lb_team',{n:g.n}),g.s,false));
+  if(!ol.childNodes.length)$('lbbsub').textContent='—';
+}
+$('lbclose').addEventListener('click',()=>$('board').classList.remove('on'));
+$('board').addEventListener('click',e=>{if(e.target===$('board'))$('board').classList.remove('on');});
 window.__CH={roundFor,satLive,gameOver,G,pl,mgr,WCS,F,GATES,update,startGame,startDay,endDay,showFinal,doBadge,grid,W,H,walk,deliver,renderUI,draw,drawMap,I18N,TYPES,spotsOf,quality,target,toMenu,musPhase,mus:()=>{const k=x=>x?Object.keys(SONGS).find(n=>SONGS[n]===x):null;return{ac:AC&&AC.state,song:k(song),next:k(songNext)};}};
 })();
 </script>

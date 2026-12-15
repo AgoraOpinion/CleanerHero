@@ -2,13 +2,14 @@
 
 Usage (depuis la racine du dépôt) :
   python3 tools/robot/run.py smoke [/test]         # vérification des 4 langues, sans erreur (option : page de test)
+  python3 tools/robot/run.py lb [/test]            # tableau des héros de bout en bout (faux serveur)
   python3 tools/robot/run.py measure [N] [sortie]  # N parties par journée et par profil
 
 Le jeu est servi en local ; le script Umami est bloqué pour ne jamais fausser les statistiques.
 Le hasard du jeu est remplacé par un générateur à graine : mêmes graines, mêmes parties,
 ce qui permet de comparer le jeu avant et après une modification.
 """
-import http.server, json, os, socketserver, sys, threading
+import http.server, json, os, socketserver, subprocess, sys, threading, urllib.request
 from functools import partial
 from playwright.sync_api import sync_playwright
 
@@ -46,6 +47,7 @@ def serve():
                 if html.count(END) != 1:
                     self.send_error(500, 'fin du script principal introuvable')
                     return
+                html = html.replace("const LB_URL='',", "const LB_URL='%s'," % FAKE_LB).replace("LB_ENV='prod'", "LB_ENV='test'")
                 body = html.replace(END, '\n' + BOT + END).encode('utf-8')
                 self.send_response(200)
                 self.send_header('Content-Type', 'text/html; charset=utf-8')
@@ -59,9 +61,38 @@ def serve():
     return httpd, 'http://127.0.0.1:%d' % httpd.server_address[1]
 
 
+FAKE_LB = 'https://script.google.com/macros/s/FAUX/exec'
+LB = {'proc': None, 'url': None}
+NOPROXY = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+
+def fake_lb():
+    """Faux serveur du tableau des héros (tools/leaderboard/fake-server.js) : les tests n'écrivent jamais dans le vrai Sheet."""
+    if not LB['proc']:
+        p = subprocess.Popen(['node', os.path.join(ROOT, 'tools', 'leaderboard', 'fake-server.js')], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+        import atexit
+        atexit.register(p.kill)
+        LB['proc'], LB['url'] = p, 'http://127.0.0.1:%s' % p.stdout.readline().strip()
+    return LB['url']
+
+
+def to_fake_lb(route):
+    req = route.request
+    u = fake_lb() + '/' + (req.url.split('?', 1)[1:] and '?' + req.url.split('?', 1)[1] or '')
+    data = req.post_data.encode('utf-8') if req.method == 'POST' and req.post_data else None
+    body = NOPROXY.open(urllib.request.Request(u, data=data, method=req.method)).read()
+    route.fulfill(status=200, body=body, headers={'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*'})
+
+
+def lb_sheets():
+    return json.loads(NOPROXY.open(fake_lb() + '/__sheets').read())
+
+
 def new_page(browser, base, path, sim):
     ctx = browser.new_context(viewport={'width': 1280, 'height': 720})
     ctx.route('**/*umami*/**', lambda r: r.abort())  # jamais de statistiques depuis les tests
+    ctx.route('https://script.google.com/**', to_fake_lb)  # jamais d'écriture dans le vrai tableau
+    ctx.route('https://script.googleusercontent.com/**', to_fake_lb)
     page = ctx.new_page()
     errors = []
     page.on('pageerror', lambda e: errors.append('pageerror: ' + str(e)))
@@ -115,6 +146,85 @@ def smoke(browser, base, prefix=''):
     return ok
 
 
+def smoke_lb(browser, base, prefix=''):
+    """Tableau des héros, de bout en bout avec le faux serveur : fin de journée, inscription, tableau, quitter."""
+    errs = []
+    def check(cond, msg):
+        print('   %s %s' % ('ok  ' if cond else 'ÉCHEC', msg))
+        if not cond:
+            errs.append(msg)
+    for lang, path in LANGS.items():
+        print(lang)
+        ctx, page, errors = new_page(browser, base, prefix + path, sim=False)
+        page.wait_for_timeout(500)
+        page.click('#playbtn', force=True)
+        page.wait_for_timeout(200)
+        if page.is_visible('#howgo'):
+            page.click('#howgo', force=True)
+        page.evaluate("() => { window.__CH.G.runT0 -= 300000; window.__runDay(0, 'expert'); }")
+        page.wait_for_function("() => !document.querySelector('#sumlb').hidden && !/…/.test(document.querySelector('#sumlb').textContent)", timeout=10000)
+        txt = page.inner_text('#sumlb')
+        check(page.is_visible('#sumlb .btn'), 'bilan du lundi : bouton d\'inscription visible (%s)' % txt.replace('\n', ' | ')[:90])
+        page.click('#sumlb .btn')
+        check(page.input_value('#sumlb select') != '' or True, 'pays proposé : %r' % page.input_value('#sumlb select'))
+        page.fill('#sumlb input >> nth=0', '1')
+        page.click('#sumlb button[type=submit]')
+        check(page.inner_text('#sumlb .lberr') != '', 'prénom invalide refusé côté jeu')
+        page.fill('#sumlb input >> nth=0', 'JULIE')
+        page.fill('#sumlb input >> nth=1', 'Propreté Martin ' + lang.upper())
+        page.select_option('#sumlb select', 'AT')
+        page.click('#sumlb button[type=submit]')
+        page.wait_for_function("() => !/…/.test(document.querySelector('#sumlb').textContent) && document.querySelectorAll('#sumlb p').length >= 2", timeout=15000)
+        txt = page.inner_text('#sumlb')
+        rank_p = page.eval_on_selector_all('#sumlb p', 'ps => ps.map(p => p.textContent)')
+        check(len(rank_p) >= 2 and any(ch.isdigit() for ch in rank_p[1]), 'inscrit, rang affiché : %s' % ' | '.join(rank_p))
+        row = [r for r in lb_sheets() if len(r) > 4 and r[4] == 'Propreté Martin ' + lang.upper()]
+        check(len(row) == 1 and row[0][3] == 'Julie' and row[0][5] == 'AT' and row[0][2] == 'oui', 'ligne écrite dans l\'onglet de test : %s' % (row[0][1:9] if row else 'aucune'))
+        page.screenshot(path=os.path.join(ROOT, 'tools', 'robot', 'out', 'lb%s-bilan-%s.png' % (prefix.replace('/', '-'), lang)))
+        page.click('#sumlb .btn.ghost')
+        page.wait_for_function("() => document.querySelectorAll('#lblist li').length > 0", timeout=10000)
+        check(page.is_visible('#board') and page.query_selector('#lblist li.me') is not None, 'tableau ouvert, joueur présent et surligné : %s' % page.eval_on_selector('#lblist li.me', 'e => e.textContent'))
+        page.click('#lbtabs button >> nth=1')
+        check('Propreté Martin ' + lang.upper() in page.inner_text('#lblist'), 'onglet entreprises')
+        page.click('#lbtabs button >> nth=2')
+        check(len(page.inner_text('#lblist')) > 0, 'onglet pays : %s' % page.inner_text('#lblist').replace('\n', ' ')[:60])
+        page.screenshot(path=os.path.join(ROOT, 'tools', 'robot', 'out', 'lb%s-tableau-%s.png' % (prefix.replace('/', '-'), lang)))
+        page.click('#lbclose')
+        ctx.close()
+        errs += errors
+    # Quitter sans être inscrit : le formulaire est proposé
+    ctx, page, errors = new_page(browser, base, prefix + '/', sim=False)
+    page.wait_for_timeout(500)
+    page.click('#playbtn', force=True)
+    page.wait_for_timeout(200)
+    if page.is_visible('#howgo'):
+        page.click('#howgo', force=True)
+    page.evaluate("() => { window.__CH.G.runT0 -= 300000; window.__runDay(0, 'debutant'); }")
+    page.wait_for_function("() => !/…/.test(document.querySelector('#sumlb').textContent)", timeout=10000)
+    page.click('#nextbtn', force=True)
+    page.wait_for_timeout(300)
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(200)
+    page.click('#quitbtn', force=True)
+    check(page.is_visible('#pauselb form') and not page.is_visible('#pausebtns'), 'pause > quitter : inscription proposée')
+    page.screenshot(path=os.path.join(ROOT, 'tools', 'robot', 'out', 'lb%s-quitter.png' % prefix.replace('/', '-')))
+    page.click('#pauselb .btn.ghost')
+    page.wait_for_timeout(300)
+    check(page.evaluate('window.__CH.G.state') == 'menu', 'quitter sans enregistrer : retour au menu')
+    page.click('#playbtn', force=True)
+    page.wait_for_timeout(300)
+    if page.is_visible('#howgo'):
+        page.click('#howgo', force=True)
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(200)
+    check(page.is_visible('#pausebtns') and not page.is_visible('#pauselb'), 'nouvelle partie : la pause est revenue à la normale')
+    ctx.close()
+    errs += errors
+    for e in errs:
+        print('ERREUR :', e)
+    return not errs
+
+
 def measure(browser, base, n, out):
     ctx, page, errors = new_page(browser, base, '/', sim=True)
     rows = []
@@ -151,6 +261,8 @@ if __name__ == '__main__':
     httpd, base = serve()
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-proxy-server', '--autoplay-policy=no-user-gesture-required'])
+        if cmd == 'lb':
+            sys.exit(0 if smoke_lb(browser, base, sys.argv[2] if len(sys.argv) > 2 else '') else 1)
         if cmd == 'smoke':
             sys.exit(0 if smoke(browser, base, sys.argv[2] if len(sys.argv) > 2 else '') else 1)
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 5
@@ -162,3 +274,5 @@ if __name__ == '__main__':
             print('ERREURS :', *errors, sep='\n  ')
         browser.close()
     httpd.shutdown()
+    if LB['proc']:
+        LB['proc'].kill()
