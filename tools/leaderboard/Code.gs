@@ -1,3 +1,5 @@
+/** @OnlyCurrentDoc  (accès limité à ce seul Google Sheet) */
+
 /**
  * Tableau des héros de Cleaner Hero : script Google (Apps Script) attaché au Google Sheet.
  * Publié en « application web » (exécuter en tant que : moi ; accès : tout le monde).
