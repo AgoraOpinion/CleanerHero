@@ -260,6 +260,17 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .lbnote{font-size:12.5px;color:var(--muted);margin-top:9px!important}.lbnote a{color:inherit}
 .lberr{color:var(--bad);font-weight:700;font-size:13.5px}.lberr:empty{display:none}
 #board{z-index:7}
+/* écran titre : défi entre collègues et pays, et podium du tableau des héros */
+.ttop{margin-top:clamp(10px,2.4vh,22px);text-align:center}
+/* avec le podium, le logo et les marges se resserrent pour que tout tienne sur le premier écran */
+#title.withtop .logo{font-size:clamp(50px,min(13vw,15.5vh),130px)}#title.withtop .tagl{margin-top:clamp(12px,2.6vh,28px)}#title.withtop .playbtn{margin-top:clamp(12px,2.6vh,24px)}
+.tchal{margin:0;font-size:clamp(14px,2vw,16px);font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.ttop3{display:inline-block;margin-top:8px;padding:8px 16px 6px;border-radius:16px;background:rgba(20,16,50,.6);text-align:left}
+.ttop3 ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.ttop3 li{display:flex;gap:8px;align-items:baseline;font-size:14.5px;white-space:nowrap}
+.ttop3 li span{overflow:hidden;text-overflow:ellipsis;max-width:min(52vw,260px)}
+.ttop3 li b{margin-left:auto;padding-left:14px;font-variant-numeric:tabular-nums}
+.ttop3 button{background:none;border:0;color:#fff;font:inherit;font-size:13.5px;font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:4px 0 2px;cursor:pointer}
 /* bilan de la journée compact : l'inscription au tableau des héros doit se voir sans faire défiler */
 #sum .card{padding:20px 22px 18px}
 .sumhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.sumhead h2{min-width:0}
@@ -274,7 +285,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .spin{display:inline-block;width:16px;height:16px;border:3px solid var(--line);border-top-color:var(--magenta);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-3px;margin-right:8px}
 @keyframes spin{to{transform:rotate(360deg)}}
 #lbbsub{font-weight:700;color:var(--ink);margin-top:14px}
-.lb[hidden],#pausebtns[hidden]{display:none!important}
+.lb[hidden],#pausebtns[hidden],.ttop[hidden],.ttop3[hidden]{display:none!important}
 .lbtabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
 .lbtabs button{border:0;border-radius:18px;padding:7px 14px;font:inherit;font-size:14.5px;font-weight:700;background:var(--line);color:var(--ink)}
 .lbtabs button.on{background:var(--grad);color:#fff}
@@ -379,6 +390,10 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
       <p class="tagl" data-i="tagline">El aseo correcto, en el momento justo.</p>
       <button class="playbtn" id="playbtn" type="button" data-i="play">JUGAR</button>
       <button class="howbtn" id="howbtn" type="button" data-i="howto">Cómo se juega</button>
+      <div class="ttop" id="ttop" hidden>
+        <p class="tchal" data-i="lb_chal">¡Reta a tus compañeros y a otros países en la clasificación de héroes!</p>
+        <div class="ttop3" id="ttop3" hidden><ol id="ttop3l"></ol><button type="button" id="ttopsee" data-i="lb_see">Ver la clasificación</button></div>
+      </div>
     </div>
     <div class="tfoot"><span data-i="byline">Un serious game de</span><img alt="Taqt" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FscXVlXzIiIGRhdGEtbmFtZT0iQ2FscXVlIDIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHZpZXdCb3g9IjAgMCAxMjIxIDU0Ny4zOSI+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbDogI2ZmZjsKICAgICAgfQoKICAgICAgLmNscy0xLCAuY2xzLTIsIC5jbHMtMyB7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAwcHg7CiAgICAgIH0KCiAgICAgIC5jbHMtMiB7CiAgICAgICAgZmlsbDogdXJsKCNEw6lncmFkw6lfc2Fuc19ub21fMi0yKTsKICAgICAgfQoKICAgICAgLmNscy0zIHsKICAgICAgICBmaWxsOiB1cmwoI0TDqWdyYWTDqV9zYW5zX25vbV8yKTsKICAgICAgfQogICAgPC9zdHlsZT4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iRMOpZ3JhZMOpX3NhbnNfbm9tXzIiIGRhdGEtbmFtZT0iRMOpZ3JhZMOpIHNhbnMgbm9tIDIiIHgxPSIxMDE0Ljc3IiB5MT0iNDQxLjY3IiB4Mj0iMTM2NS41NiIgeTI9IjQ0MS42NyIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDU0Ni45NCkgc2NhbGUoMSAtMSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjA2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjA2IiBzdG9wLWNvbG9yPSIjZWMwMDZlIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjQyIiBzdG9wLWNvbG9yPSIjODgwMDk2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiMzZjAwYjMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuOSIgc3RvcC1jb2xvcj0iIzExMDBjNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMGMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IkTDqWdyYWTDqV9zYW5zX25vbV8yLTIiIGRhdGEtbmFtZT0iRMOpZ3JhZMOpIHNhbnMgbm9tIDIiIHkxPSIzOTkuNTYiIHgyPSIxMzY1LjU2IiB5Mj0iMzk5LjU2IiB4bGluazpocmVmPSIjRMOpZ3JhZMOpX3NhbnNfbm9tXzIiLz4KICA8L2RlZnM+CiAgPGcgaWQ9IkNhbHF1ZV8xLTIiIGRhdGEtbmFtZT0iQ2FscXVlIDEiPgogICAgPGcgaWQ9IlRhcXQiPgogICAgICA8cG9seWdvbiBjbGFzcz0iY2xzLTEiIHBvaW50cz0iMzAzLjg2IDQyLjE3IDAgNDIuMTcgMCA4NC4yMiAxMjUuNDcgODQuMjIgMTI1LjQ3IDQyOC4zOCAxNzguMzkgNDI4LjM4IDE3OC4zOSA4NC4yMiAzMDMuODYgODQuMjIgMzAzLjg2IDQyLjE3Ii8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0ibTQ3OS4yLDM4MS4wM3YtMTMzLjI0Yy4wMy0xMS4yMy0yLjEzLTIyLjM1LTYuMzQtMzIuNzYtNC4zNC0xMC42Mi0xMS4wMy0yMC4xMy0xOS41Ni0yNy44MS04LjgyLTguMDctMjAuMTItMTQuNDktMzMuODktMTkuMjZzLTMwLjIxLTcuMTUtNDkuMzItNy4xNmMtMTguNzguMDctMzcuNDEsMy4zMi01NS4xLDkuNi0xNy45OCw2LjE2LTM0LjUsMTUuOTYtNDguNTIsMjguNzlsMjkuNzksMzAuNzFjNC40MS0zLjI2LDkuMDEtNi43MSwxMy44LTEwLjM1LDQuOTctMy43NSwxMC4zNC02Ljk0LDE2LTkuNTIsNi4zLTIuODcsMTIuODYtNS4xNSwxOS41OS02LjgxLDguMjItMS45MywxNi42NS0yLjg1LDI1LjEtMi43MywxMC42NywwLDE5Ljg2LDEuNTYsMjcuNTksNC42OSw3LjI2LDIuODIsMTMuODMsNy4xNCwxOS4zLDEyLjY4LDUuMDMsNS4xMyw4Ljk3LDExLjIzLDExLjU5LDE3LjkyLDIuNTIsNi4zMiwzLjgzLDEzLjA1LDMuODcsMTkuODV2MTFoLTM2LjM4Yy0xOC43Ny0uMDktMzcuNTEsMS40Ny01Niw0LjY3LTE3LjQ3LDMuMTEtMzIuNzMsOC4yNC00NS43OCwxNS4zOHMtMjMuMzMsMTYuNC0zMC44NiwyNy43OWMtNy41NCwxMS4zMy0xMS4zMSwyNS40My0xMS4zLDQyLjMsMCwxMi44MiwyLjM5LDI0LjA4LDcuMTYsMzMuNzgsNC42Miw5LjUxLDExLjMxLDE3Ljg2LDE5LjU4LDI0LjQ1LDguNjIsNi43NywxOC40NywxMS44MSwyOSwxNC44NCwxMS4yOCwzLjMyLDIyLjk5LDQuOTksMzQuNzUsNC45NCwxOS44NSwwLDM3LjMyLTMuNDgsNTIuMzktMTAuNDQsMTUuMDctNi45NiwyOC4xMy0xOC44NiwzOS4xNi0zNS43MWgxLjFjMCwxMy4yNi41NSwyNi41MiwxLjY1LDM5Ljc3aDQzLjg3Yy0uNzMtNi45Ni0xLjI4LTE0LjI5LTEuNjUtMjJzLS41Ny0xNi4xNi0uNTktMjUuMzdabS00Ni4wNy02MS42NWMtLjA0LDktMS4zNCwxNy45NS0zLjg3LDI2LjU5LTIuNTUsOC45MS02Ljg3LDE3LjIyLTEyLjcsMjQuNDItNi4yOCw3LjYyLTE0LjIxLDEzLjcxLTIzLjE5LDE3LjgyLTkuNTcsNC41Ny0yMS4xNiw2Ljg1LTM0Ljc4LDYuODUtMTcuMywwLTMxLjAxLTMuMjktNDEuMTMtOS44N3MtMTUuMTgtMTcuMzctMTUuMTktMzIuMzZjMC0xMC4yMywzLjIyLTE4LjY0LDkuNjctMjUuMjNzMTQuNzMtMTEuNywyNC44NC0xNS4zNWMxMC44OS0zLjgzLDIyLjItNi4zMiwzMy42OS03LjQxLDEyLjAxLTEuMjYsMjQuMDgtMS45LDM2LjE2LTEuOTJoMjYuNTF2MTYuNDZaIi8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0ibTc1Ny44MywyMDQuODFoLTEuNTZjLTkuNTYtMTMuOTQtMjIuNy0yNC43Ni0zOS40My0zMi40NS0xNi4xMy03LjU4LTMzLjczLTExLjUyLTUxLjU1LTExLjU2LTIwLjIxLDAtMzguNSwzLjQ4LTU0Ljg2LDEwLjQ1LTE1Ljg3LDYuNjQtMzAuMTYsMTYuNTgtNDEuOSwyOS4xNi0xMS43MSwxMi42OC0yMC43OSwyNy41NC0yNi43NCw0My43NC02LjMyLDE3LjE3LTkuNDcsMzUuMzQtOS4zMiw1My42My0uMTcsMTguNDgsMy4wMSwzNi44Myw5LjM3LDU0LjE4LDUuODgsMTYuMTUsMTQuOTYsMzAuOTUsMjYuNjksNDMuNTEsMTEuODIsMTIuNDMsMjYuMTEsMjIuMjUsNDEuOTQsMjguODQsMTYuMzYsNi45NiwzNC42NSwxMC40NCw1NC44NiwxMC40NSwxOC4zMS4wOSwzNi40LTMuOTUsNTIuOTMtMTEuODMsMTYuNTQtNy44OCwyOS4yMS0xOC42MSwzOC0zMi4xOGgxLjU2djE1Ni42NGg0OVYxNjguNDdoLTQ5djM2LjM0Wm0tNi41MywxMjkuNjZjLTMuNjksMTAuNjEtOS41LDIwLjM2LTE3LjA5LDI4LjY1LTcuNTksOC4wNy0xNi43OSwxNC40NS0yNywxOC43NC0xMC42Nyw0LjU5LTIyLjYxLDYuODgtMzUuODMsNi44OHMtMjUuMTctMi4yOS0zNS44NC02Ljg4Yy0xMC4yMS00LjI5LTE5LjQxLTEwLjY3LTI3LTE4Ljc0LTcuNi04LjI5LTEzLjQyLTE4LjA0LTE3LjEzLTI4LjY1LTguMDgtMjMuNzYtOC4wOC00OS41MiwwLTczLjI4LDMuNjgtMTAuNjMsOS40OC0yMC40MSwxNy4wNi0yOC43Miw3LjU5LTguMDYsMTYuNzktMTQuNDQsMjctMTguNzMsMTAuNjctNC41OSwyMi42MS02Ljg5LDM1Ljg0LTYuODlzMjUuMTcsMi4zLDM1LjgzLDYuODljMTAuMjEsNC4yOSwxOS40MSwxMC42NywyNywxOC43Myw3LjU5LDguMjksMTMuNCwxOC4wNCwxNy4wOSwyOC42NSw4LjA5LDIzLjc2LDguMDksNDkuNTIsMCw3My4yOGwuMDcuMDdaIi8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0ibTEwMTAuNDcsMzgxLjg0Yy00LjgyLDIuNTEtMTAsNC4yNy0xNS4zNiw1LjItNS45OCwxLjA4LTEyLjA0LDEuNjMtMTguMTIsMS42NS05LjUzLDAtMTYuNzctMS43NC0yMS43MS01LjIzLTQuOTItMy40My04Ljc0LTguMjEtMTEtMTMuNzYtLjY4LTEuNjMtMS4yNy0zLjMtMS43Ni01LTEuMzUtNC42My0yLjE0LTkuNDEtMi4zNS0xNC4yMy0uMzctNy4xNi0uNTYtMTQuNDEtLjU1LTIxLjc1di0xMTguNDJoNzAuODV2LTQxLjgzaC03MC44NXYtODQuMjVoLTQ5LjV2OC40OGgwdjc1Ljc3aC00OC4wOHY0MS44N2g0OC4wOHYxMzUuODRjMCwxMC42Ny40NiwyMS4yMSwxLjM3LDMxLjY0LjIxLDIuNC41NSw0Ljc5LDEsNy4xNiwxLjM1LDcuNDYsMy45OSwxNC42Myw3LjgsMjEuMTgsNC45NCw4LjQ0LDEyLjYzLDE1LjMyLDIzLjA4LDIwLjYzLDEwLjQ1LDUuMzEsMjUuMiw3Ljk4LDQ0LjI2LDgsNy4yNy0uMTgsMTQuNTEtLjgzLDIxLjctMS45Miw4LjUxLTEuMTcsMTUuNTEtMy4yMSwyMS4xNC02LC41NS0uMjcsMS4xNi0uNTEsMS42OC0uODF2LTQ1Yy0uNTUuMjMtMS4xMi40OS0xLjY4Ljc4WiIvPgogICAgPC9nPgogICAgPGcgaWQ9Ik9uZGUiPgogICAgICA8cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Im0xMDEwLjQ3LDB2NDIuMTFjOTAuMjksMCwxNjguNDMsNzEuNjYsMTY4LjQzLDE2OC40M2g0Mi4xYzAtMTE1LjcyLTkyLjg5LTIxMC4wMi0yMTAuNTMtMjEwLjU0WiIvPgogICAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Im0xMDEwLjQ3LDg0LjIydjQyLjFjNDYuNDYsMCw4NC40OCwzOCw4NC4yMSw4NC4yMmg0Mi4xMWMuMTQtNjkuNjMtNTYuMTktMTI2LjE4LTEyNS44Mi0xMjYuMzItLjE3LDAtLjMzLDAtLjUsMFoiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPg=="><span class="best" id="best"></span><a class="more" href="#about" data-i="more">El juego en breve</a></div>
    </div>
@@ -509,6 +524,7 @@ const TOUCH=(window.matchMedia&&matchMedia('(pointer:coarse)').matches)||('ontou
    ===================================================================== */
 const I18N={
 fr:{
+ lb_chal:'Défiez vos collègues et les autres pays au tableau des héros !',
  h_zone:'Consigne vague : faites le tour des sanitaires marqués d’un « ? » et regardez leurs bornes.',
  r_work:'Interventions',r_bonus2:'Bonus satisfaction ({s} %)',r_day:'Total de la journée',lb_loading:'Chargement du tableau…',
  lb_title:"Tableau des héros",lb_pct:"Après {day}, vous faites mieux que {n} % des joueurs.",lb_pctw:"Sur la semaine, vous faites mieux que {n} % des joueurs.",lb_few:"Vous êtes parmi les tout premiers joueurs : votre score compte !",lb_join:"Inscrire mon score",lb_joind:"Apparaissez au tableau des héros : votre score se mettra à jour chaque jour.",lb_name:"Prénom",lb_company:"Entreprise (facultatif)",lb_country:"Pays",lb_notice:"Votre prénom, votre entreprise et votre pays seront visibles par tous.",lb_remove:"Les faire retirer",lb_save:"Enregistrer",lb_later:"Plus tard",lb_saving:"Enregistrement…",lb_saved:"Votre score est au tableau des héros.",lb_rank:"Vous êtes {n} au tableau des héros !",lb_refused:"Ce prénom n’a pas été accepté : vous apparaissez comme « Héros anonyme ».",lb_anon:"Héros anonyme",lb_see:"Voir le tableau",lb_all:"Général",lb_co:"Entreprises",lb_ct:"Pays",lb_err:"Tableau des héros indisponible pour le moment.",lb_badname:"Prénom : 2 à 20 lettres, sans chiffres.",lb_badco:"Entreprise : 40 caractères au maximum, sans lien.",lb_quitq:"Inscrire votre score au tableau des héros avant de partir ?",lb_savequit:"Enregistrer et quitter",lb_nosave:"Quitter sans enregistrer",lb_team:"{n} joueur(s)",
@@ -556,6 +572,7 @@ fr:{
  h_mgr:'Approchez-vous de votre manager pour recevoir vos missions.',h_go:'Suivez la flèche jusqu’au sanitaire indiqué.',h_find:'Arrêtez-vous à côté du cercle rose pour intervenir.',h_badge:'Sortez et placez-vous devant la borne TaqtOne pour badger.',h_tag:'Badgez en bas de la borne pour valider votre passage.',h_idle:'Plus de mission : passez en salle de pause prendre vos instructions.'
 },
 en:{
+ lb_chal:'Take on your colleagues and other countries on the heroes board!',
  h_zone:'Vague request: check the restrooms marked with a “?” and look at their devices.',
  r_work:'Jobs done',r_bonus2:'Satisfaction bonus ({s}%)',r_day:'Day total',lb_loading:'Loading the board…',
  lb_title:"Heroes board",lb_pct:"After {day}, you are ahead of {n}% of players.",lb_pctw:"Over the whole week, you are ahead of {n}% of players.",lb_few:"You are among the very first players: your score counts!",lb_join:"Add my score",lb_joind:"Join the heroes board: your score will update every day.",lb_name:"First name",lb_company:"Company (optional)",lb_country:"Country",lb_notice:"Your first name, company and country will be visible to everyone.",lb_remove:"Ask for removal",lb_save:"Save",lb_later:"Later",lb_saving:"Saving…",lb_saved:"Your score is on the heroes board.",lb_rank:"You are {n} on the heroes board!",lb_refused:"This first name was not accepted: you appear as “Anonymous hero”.",lb_anon:"Anonymous hero",lb_see:"See the board",lb_all:"Overall",lb_co:"Companies",lb_ct:"Countries",lb_err:"The heroes board is unavailable right now.",lb_badname:"First name: 2 to 20 letters, no digits.",lb_badco:"Company: 40 characters max, no links.",lb_quitq:"Add your score to the heroes board before you leave?",lb_savequit:"Save and quit",lb_nosave:"Quit without saving",lb_team:"{n} player(s)",
@@ -603,6 +620,7 @@ en:{
  h_mgr:'Walk up to your manager to get your tasks.',h_go:'Follow the arrow to the restroom.',h_find:'Stop next to the pink circle to fix it.',h_badge:'Go out and stand in front of the TaqtOne device to tag.',h_tag:'Tag the bottom of the device to validate your visit.',h_idle:'No task left: go to the break room for your instructions.'
 },
 de:{
+ lb_chal:'Fordern Sie Ihre Kollegen und andere Länder auf der Heldentafel heraus!',
  h_zone:'Vager Auftrag: Prüfen Sie die mit „?“ markierten Toiletten und schauen Sie auf deren Geräte.',
  r_work:'Einsätze',r_bonus2:'Zufriedenheitsbonus ({s} %)',r_day:'Tagessumme',lb_loading:'Tafel wird geladen…',
  lb_title:"Heldentafel",lb_pct:"Nach dem {day} sind Sie besser als {n} % der Spieler.",lb_pctw:"Über die ganze Woche sind Sie besser als {n} % der Spieler.",lb_few:"Sie gehören zu den allerersten Spielern: Ihr Ergebnis zählt!",lb_join:"Ergebnis eintragen",lb_joind:"Erscheinen Sie auf der Heldentafel: Ihr Ergebnis wird jeden Tag aktualisiert.",lb_name:"Vorname",lb_company:"Unternehmen (optional)",lb_country:"Land",lb_notice:"Ihr Vorname, Ihr Unternehmen und Ihr Land sind für alle sichtbar.",lb_remove:"Löschung beantragen",lb_save:"Speichern",lb_later:"Später",lb_saving:"Wird gespeichert…",lb_saved:"Ihr Ergebnis steht auf der Heldentafel.",lb_rank:"Sie stehen auf Platz {n} der Heldentafel!",lb_refused:"Dieser Vorname wurde nicht akzeptiert: Sie erscheinen als „Anonymer Held“.",lb_anon:"Anonymer Held",lb_see:"Tafel ansehen",lb_all:"Gesamt",lb_co:"Unternehmen",lb_ct:"Länder",lb_err:"Die Heldentafel ist gerade nicht verfügbar.",lb_badname:"Vorname: 2 bis 20 Buchstaben, keine Ziffern.",lb_badco:"Unternehmen: höchstens 40 Zeichen, keine Links.",lb_quitq:"Ergebnis vor dem Verlassen auf der Heldentafel eintragen?",lb_savequit:"Speichern und beenden",lb_nosave:"Ohne Speichern beenden",lb_team:"{n} Spieler",
@@ -650,6 +668,7 @@ de:{
  h_mgr:'Gehen Sie zu Ihrem Vorgesetzten, um Ihre Aufträge zu erhalten.',h_go:'Folgen Sie dem Pfeil zur Toilette.',h_find:'Bleiben Sie neben dem rosa Kreis stehen.',h_badge:'Gehen Sie hinaus und stellen Sie sich vor das TaqtOne-Gerät.',h_tag:'Badgen Sie unten am Gerät, um Ihren Einsatz zu bestätigen.',h_idle:'Kein Auftrag mehr: Holen Sie sich im Pausenraum Ihre Anweisungen.'
 },
 es:{
+ lb_chal:'¡Reta a tus compañeros y a otros países en la clasificación de héroes!',
  h_zone:'Aviso impreciso: revisa los aseos marcados con «?» y mira sus dispositivos.',
  r_work:'Intervenciones',r_bonus2:'Bonus de satisfacción ({s} %)',r_day:'Total del día',lb_loading:'Cargando la clasificación…',
  lb_title:"Clasificación de héroes",lb_pct:"Después del {day}, superas al {n} % de los jugadores.",lb_pctw:"En toda la semana, superas al {n} % de los jugadores.",lb_few:"Estás entre los primeros jugadores: ¡tu puntuación cuenta!",lb_join:"Registrar mi puntuación",lb_joind:"Aparece en la clasificación de héroes: tu puntuación se actualizará cada día.",lb_name:"Nombre",lb_company:"Empresa (opcional)",lb_country:"País",lb_notice:"Tu nombre, tu empresa y tu país serán visibles para todos.",lb_remove:"Pedir que se eliminen",lb_save:"Guardar",lb_later:"Más tarde",lb_saving:"Guardando…",lb_saved:"Tu puntuación está en la clasificación de héroes.",lb_rank:"¡Estás en el puesto {n} de la clasificación de héroes!",lb_refused:"Este nombre no se ha aceptado: apareces como «Héroe anónimo».",lb_anon:"Héroe anónimo",lb_see:"Ver la clasificación",lb_all:"General",lb_co:"Empresas",lb_ct:"Países",lb_err:"La clasificación no está disponible en este momento.",lb_badname:"Nombre: de 2 a 20 letras, sin números.",lb_badco:"Empresa: 40 caracteres como máximo, sin enlaces.",lb_quitq:"¿Registrar tu puntuación en la clasificación antes de salir?",lb_savequit:"Guardar y salir",lb_nosave:"Salir sin guardar",lb_team:"{n} jugador(es)",
@@ -1153,7 +1172,7 @@ function startDay(){
   $('dayname').textContent=t('days')[G.day];$('mgrcard').classList.remove('on');$('tcard').classList.remove('on');$('mapov').classList.remove('on');
   show(null);$('hud').classList.add('on');G.state='play';G.dirtyUI=true;last=0;sfx('day');
 }
-function toMenu(){G.state='menu';G.attract=true;G.day=4;resetWorld();$('hud').classList.remove('on');$('tcard').classList.remove('on');show('title');applyLang();}
+function toMenu(){if(typeof lbTitle==='function')lbTitle();G.state='menu';G.attract=true;G.day=4;resetWorld();$('hud').classList.remove('on');$('tcard').classList.remove('on');show('title');applyLang();}
 function endDay(){
   G.state='sum';$('tcard').classList.remove('on');$('mapov').classList.remove('on');$('hud').classList.remove('on');joy=null;
   const sat=satPct(G.votes),s=sat===null?100:sat,bonus=Math.round(s*8/5)*5;
@@ -1962,6 +1981,20 @@ function lbBoard(){
   else (LB.tab==='co'?j.companies:j.countries).forEach((g,i)=>line(i,LB.tab==='ct'?flagOf(g.l)+' '+countryName(g.l):g.l,t('lb_team',{n:g.n}),g.s,false));
   if(!ol.childNodes.length)$('lbbsub').textContent='—';
 }
+// Écran titre : phrase de défi, et podium dès que le tableau est ouvert au public
+function lbTitle(){
+  if(!LB.on)return;
+  $('ttop').hidden=false;
+  if(LB.titleT&&performance.now()-LB.titleT<30000)return;LB.titleT=performance.now();
+  fetch(LB_URL+'?a=board&env='+LB_ENV+'&id='+LB.pid).then(r=>r.json()).then(j=>{
+    LB.data=j;const ol=$('ttop3l');ol.textContent='';
+    if(!j.ok||!j.board||!j.top||!j.top.length){$('ttop3').hidden=true;$('title').classList.remove('withtop');return;}
+    j.top.slice(0,3).forEach((p,i)=>{const li=el('li');li.append(['🥇','🥈','🥉'][i]+' ',el('span','',(p.n||t('lb_anon'))+(p.c?' · '+p.c:'')+(p.k?' '+flagOf(p.k):'')),el('b','',Number(p.s).toLocaleString(lang)));ol.appendChild(li);});
+    $('ttop3').hidden=false;$('title').classList.add('withtop');
+  }).catch(()=>{});
+}
+$('ttopsee').addEventListener('click',()=>{LB.tab='all';lbOpenBoard();});
+lbTitle();
 $('lbclose').addEventListener('click',()=>$('board').classList.remove('on'));
 $('board').addEventListener('click',e=>{if(e.target===$('board'))$('board').classList.remove('on');});
 window.__CH={roundFor,satLive,gameOver,G,pl,mgr,WCS,F,GATES,update,startGame,startDay,endDay,showFinal,doBadge,grid,W,H,walk,deliver,renderUI,draw,drawMap,I18N,TYPES,spotsOf,quality,target,toMenu,musPhase,mus:()=>{const k=x=>x?Object.keys(SONGS).find(n=>SONGS[n]===x):null;return{ac:AC&&AC.state,song:k(song),next:k(songNext)};}};

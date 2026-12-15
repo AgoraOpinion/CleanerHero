@@ -192,9 +192,14 @@ def smoke_lb(browser, base, prefix=''):
         page.click('#lbclose')
         ctx.close()
         errs += errors
-    # Quitter sans être inscrit : le formulaire est proposé
+    # Écran titre : phrase de défi et podium (les 4 joueurs inscrits ci-dessus)
     ctx, page, errors = new_page(browser, base, prefix + '/', sim=False)
-    page.wait_for_timeout(500)
+    page.wait_for_function("() => !document.querySelector('#ttop3').hidden", timeout=10000)
+    podium = page.inner_text('#ttop3l')
+    check(page.is_visible('.tchal') and podium.count('\n') >= 2 and 'Julie' in podium, 'écran titre : défi et podium (%s)' % podium.replace('\n', ' | '))
+    page.screenshot(path=os.path.join(ROOT, 'tools', 'robot', 'out', 'lb%s-titre.png' % prefix.replace('/', '-')))
+    # Quitter sans être inscrit : le formulaire est proposé
+    page.wait_for_timeout(200)
     page.click('#playbtn', force=True)
     page.wait_for_timeout(200)
     if page.is_visible('#howgo'):
