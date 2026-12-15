@@ -8,4 +8,4 @@
 Dans le jeu (`index.html`) : `LB_URL` = adresse du script déployé (vide = tableau désactivé), `LB_ENV` = `prod`
 (onglet « Scores ») ; la page /test/ utilise `test` (onglet « Scores_test »).
 
-Modération : colonne « affiché » (oui / non) de l'onglet. Seuil d'affichage du tableau : 30 inscrits en production.
+Modération : colonne « affiché » (oui / non) de l'onglet. Le tableau s'affiche dès le premier inscrit (plus de seuil).

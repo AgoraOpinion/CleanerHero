@@ -22,7 +22,7 @@
 var CFG = {
   MAX_DAY_POINTS: 3500,     // plafond de points pour une journée (large : le meilleur robot en fait ~2 000)
   MIN_SEC_PER_DAY: 45,      // durée minimale plausible d'une journée jouée, en secondes réelles
-  MIN_BOARD: { prod: 30, test: 0 }, // nombre d'inscrits avant d'afficher le tableau
+  MIN_BOARD: { prod: 0, test: 0 }, // nombre d'inscrits avant d'afficher le tableau (le jeu n'en tient plus compte)
   TOP: 50, TEAMS: 30, TEAM_SIZE: 5, // tailles des classements ; une équipe compte ses 5 meilleurs
   SAVE_EVERY: 3,            // secondes minimum entre deux enregistrements d'un même joueur
   MAX_SAVES_PER_MIN: 300,   // limite globale

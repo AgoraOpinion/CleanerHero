@@ -77,10 +77,10 @@ ok(b.me === 4, 'ma place dans le classement : ' + b.me);
 sheets.Scores_test.data.find(x => x[0] === 'autriche0000')[13] = 'non';
 clock += 61000;
 ok(get({ a: 'board', env: 'test' }).top.every(x => x.n !== 'Lukas'), 'ligne masquée par la colonne « affiché »');
-// 9. seuil en production
+// 9. production : tableau visible dès le premier inscrit
 clock += 10000;
 r = post({ ...base, env: 'prod', id: 'prod00000000', run: 'runp01', reg: true, name: 'Paul', days: [day(1200, 70)] });
-ok(r.ok && r.board === false && sheets.Scores.data.length === 2, 'en production, tableau masqué sous 30 inscrits');
+ok(r.ok && r.board === true && r.regCount === 1 && sheets.Scores.data.length === 2, 'en production, tableau visible dès le premier inscrit');
 Date.now = realNow;
 console.log(fails ? fails + ' échec(s)' : 'tout est bon');
 process.exit(fails ? 1 : 0);
