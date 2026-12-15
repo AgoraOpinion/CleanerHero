@@ -1,7 +1,7 @@
 """Robot de test de Cleaner Hero.
 
 Usage (depuis la racine du dépôt) :
-  python3 tools/robot/run.py smoke                 # vérification des 4 langues, sans erreur
+  python3 tools/robot/run.py smoke [/test]         # vérification des 4 langues, sans erreur (option : page de test)
   python3 tools/robot/run.py measure [N] [sortie]  # N parties par journée et par profil
 
 Le jeu est servi en local ; le script Umami est bloqué pour ne jamais fausser les statistiques.
@@ -24,9 +24,11 @@ SEEDED = """
 })();
 """
 NO_RAF = "window.requestAnimationFrame = () => 0;"
+# Umami est bloqué ; ce faux Umami enregistre les événements que le jeu enverrait, pour les vérifier
+FAKE_UMAMI = "window.__ev = []; window.umami = { track: (n, d) => window.__ev.push([n, d || null]) };"
 
 
-END = '\n})();\n</script>\n</body>'
+END = '\n})();\n</script>\n'
 
 
 def serve():
@@ -38,10 +40,10 @@ def serve():
 
         def do_GET(self):
             path = self.path.split('?')[0]
-            if path.rstrip('/') in ('', '/fr', '/de', '/es') or path.endswith('/index.html'):
-                f = os.path.join(ROOT, path.lstrip('/'), '' if path.endswith('.html') else 'index.html')
+            f = os.path.join(ROOT, path.lstrip('/'), '' if path.endswith('.html') else 'index.html')
+            if (path.endswith('/') or path.endswith('/index.html')) and os.path.isfile(f):
                 html = open(f, encoding='utf-8').read()
-                if END not in html:
+                if html.count(END) != 1:
                     self.send_error(500, 'fin du script principal introuvable')
                     return
                 body = html.replace(END, '\n' + BOT + END).encode('utf-8')
@@ -67,6 +69,7 @@ def new_page(browser, base, path, sim):
     page.on('console', lambda m: m.type == 'error' and not m.text.startswith('Failed to load resource') and errors.append('console: ' + m.text))
     page.on('requestfailed', lambda r: 'umami' not in r.url and errors.append('ressource en échec : ' + r.url))
     page.add_init_script(SEEDED)
+    page.add_init_script(FAKE_UMAMI)
     if sim:
         page.add_init_script(NO_RAF)
     page.goto(base + path)
@@ -74,10 +77,10 @@ def new_page(browser, base, path, sim):
     return ctx, page, errors
 
 
-def smoke(browser, base):
+def smoke(browser, base, prefix=''):
     ok = True
     for lang, path in LANGS.items():
-        ctx, page, errors = new_page(browser, base, path, sim=False)
+        ctx, page, errors = new_page(browser, base, prefix + path, sim=False)
         page.wait_for_timeout(800)
         page.click('#playbtn', force=True)
         page.wait_for_timeout(300)
@@ -89,9 +92,20 @@ def smoke(browser, base):
         page.evaluate("""() => { const b = window.__makeBot('expert'); window.__smokeBot = setInterval(() => b.tick(1 / 30), 33); }""")
         page.wait_for_timeout(6000)
         hud = page.is_visible('#hud')
-        shot = os.path.join(ROOT, 'tools', 'robot', 'out', 'smoke-%s.png' % lang)
+        shot = os.path.join(ROOT, 'tools', 'robot', 'out', 'smoke%s-%s.png' % (prefix.replace('/', '-'), lang))
         os.makedirs(os.path.dirname(shot), exist_ok=True)
         page.screenshot(path=shot)
+        # événements : départ pendant le jeu, puis départ sur le bilan du jour
+        page.evaluate("() => { clearInterval(window.__smokeBot); dispatchEvent(new Event('pagehide')); }")
+        page.evaluate("() => { window.__runDay(0, 'expert'); dispatchEvent(new Event('pagehide')); dispatchEvent(new Event('pagehide')); }")
+        ev = page.evaluate('window.__ev')
+        names = [e[0] for e in ev]
+        leaves = [e[1] for e in ev if e[0] == 'leave']
+        ev_ok = ('game-start' in names and 'day-complete' in names and len(leaves) == 2
+                 and leaves[0]['day'] == 1 and leaves[0]['where'] == 'play' and leaves[0]['sec'] > 0
+                 and leaves[1]['where'] == 'summary')
+        if not ev_ok:
+            errors.append('événements inattendus : %s' % ev)
         good = state == 'play' and hud and not errors
         ok &= good
         print('%-3s %s  état=%s hud=%s erreurs=%d' % (lang, 'OK ' if good else 'ÉCHEC', state, hud, len(errors)))
@@ -138,7 +152,7 @@ if __name__ == '__main__':
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-proxy-server', '--autoplay-policy=no-user-gesture-required'])
         if cmd == 'smoke':
-            sys.exit(0 if smoke(browser, base) else 1)
+            sys.exit(0 if smoke(browser, base, sys.argv[2] if len(sys.argv) > 2 else '') else 1)
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 5
         out = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, 'tools', 'robot', 'out', 'mesure.json')
         os.makedirs(os.path.dirname(out), exist_ok=True)

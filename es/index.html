@@ -1045,6 +1045,16 @@ function doBadge(w){
 function show(id){['title','how','sum','final','pause','over'].forEach(s=>$(s).classList.toggle('on',s===id));}
 /* Statistiques Umami : événements de partie (ignorés si le script est bloqué ou absent) */
 function track(n,d){try{if(window.umami)umami.track(n,d);}catch(e){}}
+/* Départ du joueur : page masquée ou quittée pendant une partie (jeu, pause, bilan du jour, game over, écran final).
+   Une seule fois par journée et par écran ; un simple changement d'onglet compte aussi. */
+const LEAVEST={play:'play',pause:'pause',sum:'summary',over:'over',final:'final'};
+function trackLeave(){
+  const w=LEAVEST[G.state];if(!w||G.attract)return;
+  const k=G.day+'|'+w;if(G.leaveKey===k)return;G.leaveKey=k;
+  track('leave',{day:G.day+1,where:w,sec:Math.round(G.now),sat:satLive()});
+}
+addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')trackLeave();});
+addEventListener('pagehide',trackLeave);
 function startGame(){G.day=0;G.score=0;G.weekSat=[];track('game-start');startDay();}
 function resetWorld(){
   G.time=6;G.now=0;G.votes={h:0,n:0,u:0};G.roll=new Array(40).fill(1);G.warned=false;G.minSat=100;G.near=null;G.termClosed=false;G.termAuto=0;G.roundT=8;G.missions=[];G.queue=[];G.pax=[];G.floats=[];G.fx=[];G.term=null;G.spots=[];G.trackId=0;G.badT=0;G.waitT=0;G.cardT=0;G.musPh='calm';G.musPhT=0;
@@ -1054,7 +1064,7 @@ function resetWorld(){
   mgr.x=DESK[0]+.5;mgr.y=DESK[1]+.5;mgr.tx=DESK[0];mgr.ty=DESK[1];mgr.state='desk';mgr.field=null;mgr.fx=0;mgr.fy=1;
 }
 function startDay(){
-  G.attract=false;G.dayStart=G.score;resetWorld();
+  G.attract=false;G.dayStart=G.score;G.leaveKey=null;resetWorld();
   if(G.day===0){const w=WCS[5];w.st[1].paper=0;checkIssues(w,true);report(w.is.paper,'precise');w.is.paper.mission.first=true;}
   pl.x=SPAWN[0];pl.y=SPAWN[1];pl.busy=null;pl.fx=0;pl.fy=-1;G.cam.x=pl.x;G.cam.y=pl.y;
   $('dayname').textContent=t('days')[G.day];$('mgrcard').classList.remove('on');$('tcard').classList.remove('on');$('mapov').classList.remove('on');
