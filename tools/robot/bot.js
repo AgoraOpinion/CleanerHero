@@ -119,6 +119,8 @@
   }
 
   window.__makeBot = makeBot;
+  // essais d'équilibrage : modifie les réglages du jeu (TUNE) pour la suite des mesures
+  window.__tune = o => (typeof TUNE !== 'undefined' ? Object.assign(TUNE, o) : null);
 
   // Simule une journée complète en accéléré et renvoie les mesures
   window.__runDay = function (day, profile, dt) {

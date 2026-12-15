@@ -225,8 +225,10 @@ def smoke_lb(browser, base, prefix=''):
     return not errs
 
 
-def measure(browser, base, n, out):
+def measure(browser, base, n, out, tune=None):
     ctx, page, errors = new_page(browser, base, '/', sim=True)
+    if tune:
+        print('réglages essayés :', page.evaluate('t => JSON.stringify(window.__tune(t))', tune))
     rows = []
     for profile in ('debutant', 'expert'):
         for day in range(7):
@@ -241,6 +243,20 @@ def measure(browser, base, n, out):
     return rows, errors
 
 
+def spread(rs):
+    """Part des problèmes isolés (aucun autre à moins de 6 s) et nombre moyen de sanitaires touchés."""
+    iso = tot = 0
+    wcs = 0
+    for r in rs:
+        ts = sorted(i[0] for i in r.get('issues', []))
+        for k, t in enumerate(ts):
+            tot += 1
+            if all(abs(t - u) >= 6 for j, u in enumerate(ts) if j != k):
+                iso += 1
+        wcs += len(set(i[1] for i in r.get('issues', [])))
+    return (100 * iso / tot if tot else 0), wcs / len(rs), tot / len(rs)
+
+
 def summary(rows):
     keys = ['sat', 'minSat', 'dayScore', 'done', 'late', 'idle', 'noReal', 'busy3', 'blocked', 'firstMission', 'firstRush']
     print('profil    jour  over  ' + '  '.join('%8s' % k for k in keys))
@@ -253,7 +269,8 @@ def summary(rows):
                 v = [r[k] for r in rs if r[k] is not None]
                 vals.append('%8.0f' % (sum(v) / len(v)) if v else '%8s' % '-')
             tl = [sum(r['timeline'][i] for r in rs) / len(rs) for i in range(8)]
-            print('%-9s %4d  %2d/%d  %s   [%s]' % (profile, day, over, len(rs), '  '.join(vals), ' '.join('%.1f' % x for x in tl)))
+            iso, wcs, nb = spread(rs)
+            print('%-9s %4d  %2d/%d  %s   [%s]  problèmes=%.1f isolés=%.0f%% sanitaires=%.1f/8' % (profile, day, over, len(rs), '  '.join(vals), ' '.join('%.1f' % x for x in tl), nb, iso, wcs))
 
 
 if __name__ == '__main__':
@@ -268,7 +285,8 @@ if __name__ == '__main__':
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 5
         out = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, 'tools', 'robot', 'out', 'mesure.json')
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        rows, errors = measure(browser, base, n, out)
+        tune = json.loads(sys.argv[4]) if len(sys.argv) > 4 else None
+        rows, errors = measure(browser, base, n, out, tune)
         summary(rows)
         if errors:
             print('ERREURS :', *errors, sep='\n  ')
