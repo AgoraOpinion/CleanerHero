@@ -1,0 +1,14865 @@
+{
+ "rows": [
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 7,
+   "busy3": 11,
+   "maxActive": 3,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 9,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     14,
+     "B2",
+     "bin"
+    ],
+    [
+     32,
+     "A2",
+     "dirty"
+    ],
+    [
+     49,
+     "F1",
+     "dirty"
+    ],
+    [
+     62,
+     "R1",
+     "paper"
+    ],
+    [
+     74,
+     "B1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 93,
+   "minSat": 93,
+   "dayScore": 1165,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 7,
+   "stars": 3,
+   "seed": 0
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 8,
+   "busy3": 2,
+   "maxActive": 3,
+   "firstMission": 24,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 7,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     11,
+     "F1",
+     "bin"
+    ],
+    [
+     27,
+     "C1",
+     "dirty"
+    ],
+    [
+     41,
+     "H1",
+     "paper"
+    ],
+    [
+     58,
+     "R1",
+     "bin"
+    ],
+    [
+     73,
+     "A1",
+     "dirty"
+    ],
+    [
+     85,
+     "A2",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 89,
+   "minSat": 90,
+   "dayScore": 1280,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 1
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 14,
+   "busy3": 7,
+   "maxActive": 3,
+   "firstMission": 30,
+   "firstRush": 30,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     21,
+     "B2",
+     "bin"
+    ],
+    [
+     28,
+     "A2",
+     "paper"
+    ],
+    [
+     39,
+     "R1",
+     "paper"
+    ],
+    [
+     54,
+     "A1",
+     "bin"
+    ],
+    [
+     70,
+     "B1",
+     "dirty"
+    ],
+    [
+     85,
+     "A1",
+     "leak"
+    ],
+    [
+     86,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 92,
+   "minSat": 94,
+   "dayScore": 1260,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 8,
+   "stars": 3,
+   "seed": 2
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 8,
+   "busy3": 10,
+   "maxActive": 3,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     14,
+     "B1",
+     "paper"
+    ],
+    [
+     29,
+     "F1",
+     "paper"
+    ],
+    [
+     42,
+     "A1",
+     "dirty"
+    ],
+    [
+     55,
+     "H1",
+     "soap"
+    ],
+    [
+     75,
+     "A2",
+     "dirty"
+    ],
+    [
+     85,
+     "F1",
+     "bin"
+    ],
+    [
+     89,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 89,
+   "minSat": 90,
+   "dayScore": 1280,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 13,
+   "busy3": 38,
+   "maxActive": 5,
+   "firstMission": 34,
+   "firstRush": 34,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     21,
+     "H1",
+     "leak"
+    ],
+    [
+     31,
+     "A2",
+     "soap"
+    ],
+    [
+     32,
+     "C1",
+     "bin"
+    ],
+    [
+     44,
+     "R1",
+     "dryer"
+    ],
+    [
+     55,
+     "A1",
+     "leak"
+    ],
+    [
+     70,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 88,
+   "minSat": 89,
+   "dayScore": 1035,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 8,
+   "stars": 3,
+   "seed": 4
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 7,
+   "busy3": 0,
+   "maxActive": 3,
+   "firstMission": 27,
+   "firstRush": 27,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     17,
+     "R1",
+     "dryer"
+    ],
+    [
+     18,
+     "F1",
+     "dryer"
+    ],
+    [
+     34,
+     "H1",
+     "soap"
+    ],
+    [
+     46,
+     "A1",
+     "bin"
+    ],
+    [
+     64,
+     "C1",
+     "dirty"
+    ],
+    [
+     70,
+     "B1",
+     "dirty"
+    ],
+    [
+     90,
+     "A2",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 86,
+   "dayScore": 1180,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 7,
+   "stars": 3,
+   "seed": 5
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 0,
+   "busy3": 26,
+   "maxActive": 4,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     10,
+     "F1",
+     "dirty"
+    ],
+    [
+     19,
+     "F1",
+     "dryer"
+    ],
+    [
+     26,
+     "B1",
+     "dirty"
+    ],
+    [
+     35,
+     "A2",
+     "soap"
+    ],
+    [
+     50,
+     "B2",
+     "dirty"
+    ],
+    [
+     62,
+     "F1",
+     "bin"
+    ],
+    [
+     75,
+     "A1",
+     "leak"
+    ],
+    [
+     88,
+     "F1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    1,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 84,
+   "dayScore": 1385,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 6
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 9,
+   "busy3": 11,
+   "maxActive": 3,
+   "firstMission": 17,
+   "firstRush": 17,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     12,
+     "C1",
+     "bin"
+    ],
+    [
+     29,
+     "R1",
+     "dirty"
+    ],
+    [
+     41,
+     "H1",
+     "dirty"
+    ],
+    [
+     59,
+     "R1",
+     "paper"
+    ],
+    [
+     73,
+     "B2",
+     "dirty"
+    ],
+    [
+     84,
+     "F1",
+     "leak"
+    ],
+    [
+     87,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 90,
+   "minSat": 90,
+   "dayScore": 1380,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 7
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 8,
+   "busy3": 26,
+   "maxActive": 3,
+   "firstMission": 27,
+   "firstRush": 46,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     15,
+     "A1",
+     "leak"
+    ],
+    [
+     31,
+     "B1",
+     "dirty"
+    ],
+    [
+     32,
+     "A1",
+     "dryer"
+    ],
+    [
+     45,
+     "R1",
+     "leak"
+    ],
+    [
+     55,
+     "H1",
+     "dirty"
+    ],
+    [
+     80,
+     "F1",
+     "bin"
+    ],
+    [
+     84,
+     "A2",
+     "soap"
+    ],
+    [
+     85,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 83,
+   "minSat": 83,
+   "dayScore": 1280,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 11,
+   "stars": 3,
+   "seed": 8
+  },
+  {
+   "day": 1,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 8,
+   "busy3": 32,
+   "maxActive": 4,
+   "firstMission": 29,
+   "firstRush": 29,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     15,
+     "B2",
+     "paper"
+    ],
+    [
+     33,
+     "A1",
+     "dryer"
+    ],
+    [
+     36,
+     "C1",
+     "dirty"
+    ],
+    [
+     41,
+     "F1",
+     "dirty"
+    ],
+    [
+     54,
+     "R1",
+     "paper"
+    ],
+    [
+     70,
+     "A2",
+     "dirty"
+    ],
+    [
+     86,
+     "F1",
+     "dryer"
+    ],
+    [
+     87,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    3,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 83,
+   "dayScore": 1030,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 9
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 20,
+   "busy3": 19,
+   "maxActive": 4,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "A1",
+     "bin"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     29,
+     "C1",
+     "dryer"
+    ],
+    [
+     49,
+     "A1",
+     "dirty"
+    ],
+    [
+     59,
+     "H1",
+     "paper"
+    ],
+    [
+     70,
+     "B1",
+     "bin"
+    ],
+    [
+     72,
+     "B2",
+     "dryer"
+    ],
+    [
+     88,
+     "A2",
+     "bin"
+    ],
+    [
+     89,
+     "A2",
+     "soap"
+    ],
+    [
+     89,
+     "A2",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    1,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 80,
+   "minSat": 88,
+   "dayScore": 1285,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 12,
+   "stars": 2,
+   "seed": 0
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 23,
+   "busy3": 31,
+   "maxActive": 4,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     19,
+     "A2",
+     "paper"
+    ],
+    [
+     23,
+     "B1",
+     "paper"
+    ],
+    [
+     26,
+     "A2",
+     "dryer"
+    ],
+    [
+     27,
+     "A2",
+     "leak"
+    ],
+    [
+     43,
+     "B2",
+     "dirty"
+    ],
+    [
+     49,
+     "C1",
+     "dryer"
+    ],
+    [
+     63,
+     "A1",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "bin"
+    ],
+    [
+     76,
+     "B1",
+     "soap"
+    ],
+    [
+     78,
+     "H1",
+     "dirty"
+    ],
+    [
+     84,
+     "A2",
+     "paper"
+    ],
+    [
+     89,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 72,
+   "minSat": 81,
+   "dayScore": 1190,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 15,
+   "stars": 2,
+   "seed": 1
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 22,
+   "busy3": 66,
+   "maxActive": 6,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     17,
+     "H1",
+     "dirty"
+    ],
+    [
+     21,
+     "F1",
+     "dryer"
+    ],
+    [
+     22,
+     "F1",
+     "soap"
+    ],
+    [
+     30,
+     "A2",
+     "leak"
+    ],
+    [
+     31,
+     "R1",
+     "dirty"
+    ],
+    [
+     40,
+     "A1",
+     "bin"
+    ],
+    [
+     57,
+     "B2",
+     "dryer"
+    ],
+    [
+     76,
+     "H1",
+     "paper"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "soap"
+    ],
+    [
+     89,
+     "A2",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    3,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 74,
+   "minSat": 84,
+   "dayScore": 900,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 2
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 23,
+   "busy3": 18,
+   "maxActive": 4,
+   "firstMission": 28,
+   "firstRush": 28,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     18,
+     "B1",
+     "leak"
+    ],
+    [
+     20,
+     "F1",
+     "soap"
+    ],
+    [
+     31,
+     "H1",
+     "dirty"
+    ],
+    [
+     43,
+     "B1",
+     "dryer"
+    ],
+    [
+     63,
+     "A1",
+     "soap"
+    ],
+    [
+     71,
+     "B1",
+     "soap"
+    ],
+    [
+     72,
+     "R1",
+     "dirty"
+    ],
+    [
+     84,
+     "A2",
+     "soap"
+    ],
+    [
+     87,
+     "A2",
+     "dryer"
+    ],
+    [
+     88,
+     "A1",
+     "dryer"
+    ],
+    [
+     88,
+     "A2",
+     "bin"
+    ],
+    [
+     89,
+     "A2",
+     "paper"
+    ],
+    [
+     89,
+     "A2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 84,
+   "minSat": 91,
+   "dayScore": 975,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 18,
+   "busy3": 22,
+   "maxActive": 3,
+   "firstMission": 22,
+   "firstRush": 43,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "A1",
+     "leak"
+    ],
+    [
+     31,
+     "B2",
+     "dirty"
+    ],
+    [
+     42,
+     "B1",
+     "bin"
+    ],
+    [
+     44,
+     "H1",
+     "soap"
+    ],
+    [
+     55,
+     "R1",
+     "dryer"
+    ],
+    [
+     63,
+     "F1",
+     "bin"
+    ],
+    [
+     78,
+     "A1",
+     "dirty"
+    ],
+    [
+     87,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 87,
+   "minSat": 92,
+   "dayScore": 1130,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 11,
+   "stars": 3,
+   "seed": 4
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 13,
+   "busy3": 40,
+   "maxActive": 5,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "C1",
+     "dirty"
+    ],
+    [
+     20,
+     "F1",
+     "leak"
+    ],
+    [
+     23,
+     "F1",
+     "soap"
+    ],
+    [
+     25,
+     "A2",
+     "dryer"
+    ],
+    [
+     34,
+     "B2",
+     "paper"
+    ],
+    [
+     47,
+     "A1",
+     "dirty"
+    ],
+    [
+     55,
+     "C1",
+     "bin"
+    ],
+    [
+     61,
+     "F1",
+     "bin"
+    ],
+    [
+     72,
+     "A2",
+     "dirty"
+    ],
+    [
+     82,
+     "A1",
+     "dryer"
+    ],
+    [
+     84,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    4,
+    0,
+    2,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 81,
+   "minSat": 89,
+   "dayScore": 1335,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 14,
+   "stars": 2,
+   "seed": 5
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 17,
+   "busy3": 52,
+   "maxActive": 5,
+   "firstMission": 17,
+   "firstRush": 17,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "A2",
+     "bin"
+    ],
+    [
+     22,
+     "B1",
+     "bin"
+    ],
+    [
+     23,
+     "F1",
+     "bin"
+    ],
+    [
+     32,
+     "A2",
+     "soap"
+    ],
+    [
+     39,
+     "B1",
+     "leak"
+    ],
+    [
+     48,
+     "B2",
+     "dirty"
+    ],
+    [
+     53,
+     "C1",
+     "dryer"
+    ],
+    [
+     59,
+     "R1",
+     "paper"
+    ],
+    [
+     70,
+     "B1",
+     "dryer"
+    ],
+    [
+     72,
+     "A2",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    1,
+    3,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 79,
+   "minSat": 87,
+   "dayScore": 1305,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 14,
+   "stars": 2,
+   "seed": 6
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 3,
+   "noReal": 17,
+   "busy3": 25,
+   "maxActive": 5,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B1",
+     "paper"
+    ],
+    [
+     29,
+     "F1",
+     "dryer"
+    ],
+    [
+     39,
+     "B1",
+     "soap"
+    ],
+    [
+     50,
+     "C1",
+     "paper"
+    ],
+    [
+     57,
+     "F1",
+     "soap"
+    ],
+    [
+     63,
+     "B1",
+     "dryer"
+    ],
+    [
+     69,
+     "B1",
+     "bin"
+    ],
+    [
+     78,
+     "B2",
+     "paper"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 89,
+   "dayScore": 1120,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 14,
+   "stars": 3,
+   "seed": 7
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 21,
+   "busy3": 27,
+   "maxActive": 4,
+   "firstMission": 32,
+   "firstRush": 32,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     16,
+     "B2",
+     "dryer"
+    ],
+    [
+     22,
+     "F1",
+     "soap"
+    ],
+    [
+     24,
+     "A1",
+     "soap"
+    ],
+    [
+     45,
+     "R1",
+     "soap"
+    ],
+    [
+     56,
+     "C1",
+     "dirty"
+    ],
+    [
+     71,
+     "B1",
+     "bin"
+    ],
+    [
+     74,
+     "B1",
+     "soap"
+    ],
+    [
+     78,
+     "A2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    3,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 81,
+   "minSat": 89,
+   "dayScore": 1030,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 2,
+   "seed": 8
+  },
+  {
+   "day": 2,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 17,
+   "busy3": 55,
+   "maxActive": 5,
+   "firstMission": 33,
+   "firstRush": 33,
+   "delivered": 0,
+   "blocked": 7,
+   "steps": 2701,
+   "issues": [
+    [
+     17,
+     "F1",
+     "dryer"
+    ],
+    [
+     23,
+     "F1",
+     "soap"
+    ],
+    [
+     26,
+     "F1",
+     "bin"
+    ],
+    [
+     29,
+     "C1",
+     "dirty"
+    ],
+    [
+     45,
+     "A2",
+     "dirty"
+    ],
+    [
+     54,
+     "A1",
+     "dirty"
+    ],
+    [
+     74,
+     "B1",
+     "soap"
+    ],
+    [
+     75,
+     "B1",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     77,
+     "C1",
+     "paper"
+    ],
+    [
+     89,
+     "A2",
+     "soap"
+    ],
+    [
+     90,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    3,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 80,
+   "minSat": 88,
+   "dayScore": 1020,
+   "done": 7,
+   "late": 2,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 9
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 21,
+   "busy3": 22,
+   "maxActive": 6,
+   "firstMission": 36,
+   "firstRush": 36,
+   "delivered": 0,
+   "blocked": 7,
+   "steps": 2701,
+   "issues": [
+    [
+     16,
+     "A2",
+     "dryer"
+    ],
+    [
+     33,
+     "A1",
+     "dryer"
+    ],
+    [
+     49,
+     "R1",
+     "paper"
+    ],
+    [
+     64,
+     "B1",
+     "soap"
+    ],
+    [
+     64,
+     "A2",
+     "dirty"
+    ],
+    [
+     70,
+     "C1",
+     "soap"
+    ],
+    [
+     70,
+     "F1",
+     "soap"
+    ],
+    [
+     72,
+     "A1",
+     "dirty"
+    ],
+    [
+     87,
+     "F1",
+     "paper"
+    ],
+    [
+     87,
+     "F1",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    2,
+    0,
+    3,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 88,
+   "minSat": 90,
+   "dayScore": 860,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 0
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 19,
+   "busy3": 26,
+   "maxActive": 5,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "B1",
+     "dirty"
+    ],
+    [
+     31,
+     "A1",
+     "soap"
+    ],
+    [
+     38,
+     "H1",
+     "paper"
+    ],
+    [
+     38,
+     "C1",
+     "soap"
+    ],
+    [
+     55,
+     "A2",
+     "dirty"
+    ],
+    [
+     65,
+     "C1",
+     "bin"
+    ],
+    [
+     69,
+     "B2",
+     "bin"
+    ],
+    [
+     89,
+     "F1",
+     "leak"
+    ],
+    [
+     89,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    1,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 87,
+   "minSat": 89,
+   "dayScore": 1245,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 11,
+   "stars": 3,
+   "seed": 1
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 5,
+   "noReal": 20,
+   "busy3": 15,
+   "maxActive": 6,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "A2",
+     "bin"
+    ],
+    [
+     31,
+     "B1",
+     "paper"
+    ],
+    [
+     41,
+     "R1",
+     "leak"
+    ],
+    [
+     59,
+     "A2",
+     "dirty"
+    ],
+    [
+     66,
+     "C1",
+     "soap"
+    ],
+    [
+     69,
+     "F1",
+     "soap"
+    ],
+    [
+     71,
+     "C1",
+     "paper"
+    ],
+    [
+     77,
+     "F1",
+     "bin"
+    ],
+    [
+     90,
+     "F1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 84,
+   "minSat": 88,
+   "dayScore": 1025,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 2
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 20,
+   "busy3": 31,
+   "maxActive": 5,
+   "firstMission": 28,
+   "firstRush": 28,
+   "delivered": 0,
+   "blocked": 5,
+   "steps": 2701,
+   "issues": [
+    [
+     17,
+     "B2",
+     "dirty"
+    ],
+    [
+     19,
+     "F1",
+     "dryer"
+    ],
+    [
+     23,
+     "B1",
+     "dirty"
+    ],
+    [
+     42,
+     "H1",
+     "dirty"
+    ],
+    [
+     57,
+     "A2",
+     "paper"
+    ],
+    [
+     62,
+     "B1",
+     "paper"
+    ],
+    [
+     69,
+     "C1",
+     "soap"
+    ],
+    [
+     76,
+     "B2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    1,
+    3,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 83,
+   "minSat": 87,
+   "dayScore": 1305,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 11,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 23,
+   "busy3": 20,
+   "maxActive": 4,
+   "firstMission": 23,
+   "firstRush": 23,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     18,
+     "R1",
+     "paper"
+    ],
+    [
+     25,
+     "B1",
+     "dirty"
+    ],
+    [
+     27,
+     "F1",
+     "soap"
+    ],
+    [
+     44,
+     "C1",
+     "soap"
+    ],
+    [
+     56,
+     "A2",
+     "soap"
+    ],
+    [
+     78,
+     "A1",
+     "dirty"
+    ],
+    [
+     88,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 87,
+   "dayScore": 1130,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 4
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 19,
+   "busy3": 19,
+   "maxActive": 5,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "H1",
+     "dirty"
+    ],
+    [
+     31,
+     "B1",
+     "dirty"
+    ],
+    [
+     42,
+     "A2",
+     "dirty"
+    ],
+    [
+     43,
+     "C1",
+     "soap"
+    ],
+    [
+     54,
+     "A1",
+     "soap"
+    ],
+    [
+     71,
+     "C1",
+     "dryer"
+    ],
+    [
+     75,
+     "F1",
+     "bin"
+    ],
+    [
+     77,
+     "R1",
+     "dirty"
+    ],
+    [
+     85,
+     "F1",
+     "soap"
+    ],
+    [
+     86,
+     "F1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    2,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 78,
+   "minSat": 83,
+   "dayScore": 805,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 5
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 5,
+   "noReal": 20,
+   "busy3": 30,
+   "maxActive": 5,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "R1",
+     "dirty"
+    ],
+    [
+     34,
+     "H1",
+     "paper"
+    ],
+    [
+     47,
+     "F1",
+     "dirty"
+    ],
+    [
+     63,
+     "B1",
+     "soap"
+    ],
+    [
+     65,
+     "C1",
+     "bin"
+    ],
+    [
+     66,
+     "C1",
+     "soap"
+    ],
+    [
+     78,
+     "A2",
+     "dirty"
+    ],
+    [
+     85,
+     "F1",
+     "soap"
+    ],
+    [
+     86,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 88,
+   "minSat": 90,
+   "dayScore": 840,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 6
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 12,
+   "busy3": 38,
+   "maxActive": 5,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "A1",
+     "bin"
+    ],
+    [
+     27,
+     "C1",
+     "dirty"
+    ],
+    [
+     37,
+     "C1",
+     "soap"
+    ],
+    [
+     40,
+     "A2",
+     "soap"
+    ],
+    [
+     54,
+     "B1",
+     "dryer"
+    ],
+    [
+     61,
+     "B1",
+     "soap"
+    ],
+    [
+     64,
+     "F1",
+     "leak"
+    ],
+    [
+     72,
+     "F1",
+     "bin"
+    ],
+    [
+     77,
+     "R1",
+     "paper"
+    ],
+    [
+     88,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    2,
+    0,
+    5,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 70,
+   "minSat": 80,
+   "dayScore": 1175,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 2,
+   "seed": 7
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 3,
+   "noReal": 20,
+   "busy3": 47,
+   "maxActive": 6,
+   "firstMission": 29,
+   "firstRush": 29,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "A2",
+     "dirty"
+    ],
+    [
+     25,
+     "H1",
+     "paper"
+    ],
+    [
+     38,
+     "C1",
+     "soap"
+    ],
+    [
+     41,
+     "B1",
+     "paper"
+    ],
+    [
+     42,
+     "C1",
+     "bin"
+    ],
+    [
+     58,
+     "B1",
+     "soap"
+    ],
+    [
+     60,
+     "B2",
+     "dryer"
+    ],
+    [
+     69,
+     "A1",
+     "soap"
+    ],
+    [
+     88,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 83,
+   "minSat": 88,
+   "dayScore": 1040,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 8
+  },
+  {
+   "day": 3,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 17,
+   "busy3": 6,
+   "maxActive": 3,
+   "firstMission": 27,
+   "firstRush": 27,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "R1",
+     "dirty"
+    ],
+    [
+     22,
+     "A2",
+     "bin"
+    ],
+    [
+     46,
+     "A1",
+     "paper"
+    ],
+    [
+     58,
+     "F1",
+     "dirty"
+    ],
+    [
+     69,
+     "R1",
+     "dryer"
+    ],
+    [
+     88,
+     "F1",
+     "bin"
+    ],
+    [
+     90,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 87,
+   "minSat": 89,
+   "dayScore": 1115,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 9
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 5,
+   "noReal": 14,
+   "busy3": 38,
+   "maxActive": 5,
+   "firstMission": 15,
+   "firstRush": 15,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B1",
+     "paper"
+    ],
+    [
+     20,
+     "A1",
+     "dryer"
+    ],
+    [
+     23,
+     "F1",
+     "dryer"
+    ],
+    [
+     35,
+     "C1",
+     "dryer"
+    ],
+    [
+     47,
+     "R1",
+     "dirty"
+    ],
+    [
+     61,
+     "B1",
+     "bin"
+    ],
+    [
+     73,
+     "B1",
+     "soap"
+    ],
+    [
+     76,
+     "B2",
+     "dryer"
+    ],
+    [
+     78,
+     "C1",
+     "soap"
+    ],
+    [
+     83,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 74,
+   "minSat": 76,
+   "dayScore": 910,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 11,
+   "stars": 2,
+   "seed": 0
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 19,
+   "busy3": 10,
+   "maxActive": 8,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 4,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "R1",
+     "paper"
+    ],
+    [
+     26,
+     "A2",
+     "soap"
+    ],
+    [
+     33,
+     "C1",
+     "leak"
+    ],
+    [
+     45,
+     "C1",
+     "dryer"
+    ],
+    [
+     54,
+     "B1",
+     "dirty"
+    ],
+    [
+     68,
+     "A1",
+     "dirty"
+    ],
+    [
+     72,
+     "B2",
+     "paper"
+    ],
+    [
+     74,
+     "C1",
+     "leak"
+    ],
+    [
+     75,
+     "B1",
+     "bin"
+    ],
+    [
+     79,
+     "B1",
+     "soap"
+    ],
+    [
+     83,
+     "A2",
+     "paper"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "F1",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    2,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 72,
+   "minSat": 73,
+   "dayScore": 810,
+   "done": 5,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 16,
+   "stars": 2,
+   "seed": 1
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 20,
+   "busy3": 47,
+   "maxActive": 10,
+   "firstMission": 30,
+   "firstRush": 30,
+   "delivered": 0,
+   "blocked": 2,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "B2",
+     "dirty"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     27,
+     "H1",
+     "dirty"
+    ],
+    [
+     38,
+     "R1",
+     "dryer"
+    ],
+    [
+     46,
+     "B1",
+     "dryer"
+    ],
+    [
+     51,
+     "C1",
+     "dryer"
+    ],
+    [
+     61,
+     "A2",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "soap"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     79,
+     "H1",
+     "paper"
+    ],
+    [
+     80,
+     "B1",
+     "paper"
+    ],
+    [
+     85,
+     "A2",
+     "soap"
+    ],
+    [
+     88,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    4,
+    0,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 78,
+   "minSat": 82,
+   "dayScore": 730,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 15,
+   "stars": 2,
+   "seed": 2
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 20,
+   "busy3": 35,
+   "maxActive": 3,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "B2",
+     "dirty"
+    ],
+    [
+     20,
+     "F1",
+     "bin"
+    ],
+    [
+     22,
+     "B1",
+     "dirty"
+    ],
+    [
+     36,
+     "H1",
+     "paper"
+    ],
+    [
+     53,
+     "R1",
+     "dirty"
+    ],
+    [
+     58,
+     "B1",
+     "soap"
+    ],
+    [
+     68,
+     "F1",
+     "leak"
+    ],
+    [
+     80,
+     "A1",
+     "dirty"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "A2",
+     "soap"
+    ],
+    [
+     88,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 87,
+   "dayScore": 1160,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 17,
+   "busy3": 39,
+   "maxActive": 5,
+   "firstMission": 31,
+   "firstRush": 31,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "C1",
+     "dirty"
+    ],
+    [
+     26,
+     "R1",
+     "paper"
+    ],
+    [
+     35,
+     "B2",
+     "leak"
+    ],
+    [
+     49,
+     "H1",
+     "bin"
+    ],
+    [
+     60,
+     "A2",
+     "dirty"
+    ],
+    [
+     67,
+     "B1",
+     "soap"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     80,
+     "B2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 84,
+   "dayScore": 890,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 11,
+   "stars": 3,
+   "seed": 4
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 18,
+   "busy3": 47,
+   "maxActive": 9,
+   "firstMission": 31,
+   "firstRush": 31,
+   "delivered": 0,
+   "blocked": 17,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "B1",
+     "dirty"
+    ],
+    [
+     25,
+     "A1",
+     "paper"
+    ],
+    [
+     31,
+     "A2",
+     "soap"
+    ],
+    [
+     32,
+     "B2",
+     "dirty"
+    ],
+    [
+     51,
+     "H1",
+     "paper"
+    ],
+    [
+     64,
+     "R1",
+     "paper"
+    ],
+    [
+     72,
+     "F1",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "bin"
+    ],
+    [
+     73,
+     "B1",
+     "soap"
+    ],
+    [
+     75,
+     "C1",
+     "soap"
+    ],
+    [
+     82,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "F1",
+     "bin"
+    ],
+    [
+     87,
+     "F1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    2,
+    3,
+    0,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 79,
+   "minSat": 81,
+   "dayScore": 530,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 16,
+   "stars": 2,
+   "seed": 5
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 18,
+   "busy3": 41,
+   "maxActive": 7,
+   "firstMission": 21,
+   "firstRush": 30,
+   "delivered": 0,
+   "blocked": 15,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "B1",
+     "leak"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     28,
+     "A1",
+     "dirty"
+    ],
+    [
+     36,
+     "C1",
+     "dirty"
+    ],
+    [
+     52,
+     "B2",
+     "dirty"
+    ],
+    [
+     67,
+     "H1",
+     "paper"
+    ],
+    [
+     72,
+     "B1",
+     "bin"
+    ],
+    [
+     75,
+     "R1",
+     "bin"
+    ],
+    [
+     76,
+     "B1",
+     "soap"
+    ],
+    [
+     77,
+     "B1",
+     "dryer"
+    ],
+    [
+     85,
+     "A2",
+     "soap"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     87,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 69,
+   "minSat": 70,
+   "dayScore": 785,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 16,
+   "stars": 2,
+   "seed": 6
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 13,
+   "busy3": 37,
+   "maxActive": 7,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 14,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "A2",
+     "leak"
+    ],
+    [
+     21,
+     "A1",
+     "dirty"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     36,
+     "R1",
+     "soap"
+    ],
+    [
+     46,
+     "B1",
+     "dirty"
+    ],
+    [
+     59,
+     "C1",
+     "dryer"
+    ],
+    [
+     59,
+     "A2",
+     "bin"
+    ],
+    [
+     73,
+     "B1",
+     "soap"
+    ],
+    [
+     77,
+     "A1",
+     "dryer"
+    ],
+    [
+     77,
+     "B1",
+     "paper"
+    ],
+    [
+     84,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 73,
+   "minSat": 75,
+   "dayScore": 735,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 7
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 17,
+   "busy3": 42,
+   "maxActive": 8,
+   "firstMission": 32,
+   "firstRush": 32,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "F1",
+     "dirty"
+    ],
+    [
+     20,
+     "B1",
+     "dirty"
+    ],
+    [
+     37,
+     "B1",
+     "leak"
+    ],
+    [
+     39,
+     "A2",
+     "soap"
+    ],
+    [
+     52,
+     "B2",
+     "dryer"
+    ],
+    [
+     60,
+     "A1",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "bin"
+    ],
+    [
+     78,
+     "C1",
+     "dirty"
+    ],
+    [
+     78,
+     "B1",
+     "soap"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "F1",
+     "soap"
+    ],
+    [
+     87,
+     "F1",
+     "bin"
+    ],
+    [
+     89,
+     "A2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    4,
+    0,
+    2,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 74,
+   "minSat": 75,
+   "dayScore": 1015,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 14,
+   "stars": 2,
+   "seed": 8
+  },
+  {
+   "day": 4,
+   "profile": "debutant",
+   "idle": 3,
+   "noReal": 19,
+   "busy3": 63,
+   "maxActive": 10,
+   "firstMission": 27,
+   "firstRush": 27,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "B1",
+     "paper"
+    ],
+    [
+     19,
+     "F1",
+     "dryer"
+    ],
+    [
+     20,
+     "H1",
+     "dryer"
+    ],
+    [
+     23,
+     "F1",
+     "bin"
+    ],
+    [
+     31,
+     "A2",
+     "bin"
+    ],
+    [
+     40,
+     "B2",
+     "dirty"
+    ],
+    [
+     52,
+     "A1",
+     "dirty"
+    ],
+    [
+     68,
+     "R1",
+     "dirty"
+    ],
+    [
+     71,
+     "B1",
+     "soap"
+    ],
+    [
+     75,
+     "B2",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     78,
+     "B1",
+     "dirty"
+    ],
+    [
+     85,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    4,
+    0,
+    2,
+    1,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 78,
+   "minSat": 79,
+   "dayScore": 870,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 15,
+   "stars": 2,
+   "seed": 9
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 17,
+   "busy3": 38,
+   "maxActive": 10,
+   "firstMission": 17,
+   "firstRush": 17,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B2",
+     "dryer"
+    ],
+    [
+     17,
+     "H1",
+     "leak"
+    ],
+    [
+     31,
+     "A2",
+     "paper"
+    ],
+    [
+     42,
+     "B1",
+     "soap"
+    ],
+    [
+     48,
+     "B1",
+     "dryer"
+    ],
+    [
+     51,
+     "F1",
+     "dryer"
+    ],
+    [
+     57,
+     "B2",
+     "dirty"
+    ],
+    [
+     66,
+     "C1",
+     "dirty"
+    ],
+    [
+     76,
+     "A1",
+     "dirty"
+    ],
+    [
+     77,
+     "F1",
+     "bin"
+    ],
+    [
+     79,
+     "A1",
+     "soap"
+    ],
+    [
+     79,
+     "B1",
+     "bin"
+    ],
+    [
+     79,
+     "A2",
+     "soap"
+    ],
+    [
+     84,
+     "F1",
+     "soap"
+    ],
+    [
+     84,
+     "B1",
+     "dirty"
+    ],
+    [
+     85,
+     "C1",
+     "soap"
+    ],
+    [
+     86,
+     "F1",
+     "dirty"
+    ],
+    [
+     87,
+     "B1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 61,
+   "minSat": 57,
+   "dayScore": 580,
+   "done": 6,
+   "late": 1,
+   "pro": 1,
+   "missionsCreated": 21,
+   "stars": 1,
+   "seed": 0
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 12,
+   "busy3": 50,
+   "maxActive": 11,
+   "firstMission": 13,
+   "firstRush": 13,
+   "delivered": 0,
+   "blocked": 14,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "R1",
+     "bin"
+    ],
+    [
+     17,
+     "A2",
+     "bin"
+    ],
+    [
+     25,
+     "A1",
+     "dirty"
+    ],
+    [
+     38,
+     "H1",
+     "bin"
+    ],
+    [
+     42,
+     "B1",
+     "dryer"
+    ],
+    [
+     49,
+     "B2",
+     "dryer"
+    ],
+    [
+     61,
+     "A1",
+     "paper"
+    ],
+    [
+     65,
+     "R1",
+     "soap"
+    ],
+    [
+     72,
+     "A2",
+     "soap"
+    ],
+    [
+     76,
+     "C1",
+     "paper"
+    ],
+    [
+     78,
+     "F1",
+     "soap"
+    ],
+    [
+     82,
+     "F1",
+     "bin"
+    ],
+    [
+     84,
+     "B1",
+     "bin"
+    ],
+    [
+     85,
+     "B1",
+     "soap"
+    ],
+    [
+     86,
+     "B1",
+     "dirty"
+    ],
+    [
+     89,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    2,
+    3,
+    0,
+    8,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 71,
+   "minSat": 71,
+   "dayScore": 615,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 18,
+   "stars": 2,
+   "seed": 1
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 17,
+   "busy3": 21,
+   "maxActive": 8,
+   "firstMission": 29,
+   "firstRush": 29,
+   "delivered": 0,
+   "blocked": 6,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B1",
+     "dryer"
+    ],
+    [
+     18,
+     "A2",
+     "soap"
+    ],
+    [
+     31,
+     "B2",
+     "soap"
+    ],
+    [
+     42,
+     "H1",
+     "dryer"
+    ],
+    [
+     46,
+     "C1",
+     "dryer"
+    ],
+    [
+     59,
+     "R1",
+     "dirty"
+    ],
+    [
+     64,
+     "F1",
+     "dirty"
+    ],
+    [
+     77,
+     "F1",
+     "soap"
+    ],
+    [
+     77,
+     "B2",
+     "soap"
+    ],
+    [
+     78,
+     "A2",
+     "bin"
+    ],
+    [
+     80,
+     "F1",
+     "bin"
+    ],
+    [
+     84,
+     "A2",
+     "paper"
+    ],
+    [
+     84,
+     "F1",
+     "dryer"
+    ],
+    [
+     86,
+     "B1",
+     "soap"
+    ],
+    [
+     88,
+     "B1",
+     "paper"
+    ],
+    [
+     90,
+     "F1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 65,
+   "minSat": 64,
+   "dayScore": 605,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 16,
+   "stars": 1,
+   "seed": 2
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 12,
+   "busy3": 51,
+   "maxActive": 13,
+   "firstMission": 12,
+   "firstRush": 12,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "A1",
+     "dryer"
+    ],
+    [
+     20,
+     "C1",
+     "dirty"
+    ],
+    [
+     30,
+     "R1",
+     "dryer"
+    ],
+    [
+     39,
+     "B1",
+     "dryer"
+    ],
+    [
+     46,
+     "H1",
+     "dryer"
+    ],
+    [
+     48,
+     "B1",
+     "soap"
+    ],
+    [
+     51,
+     "B1",
+     "bin"
+    ],
+    [
+     57,
+     "A2",
+     "dirty"
+    ],
+    [
+     67,
+     "A1",
+     "paper"
+    ],
+    [
+     73,
+     "A2",
+     "bin"
+    ],
+    [
+     74,
+     "A2",
+     "soap"
+    ],
+    [
+     79,
+     "B2",
+     "bin"
+    ],
+    [
+     80,
+     "F1",
+     "bin"
+    ],
+    [
+     83,
+     "F1",
+     "paper"
+    ],
+    [
+     85,
+     "B1",
+     "dirty"
+    ],
+    [
+     86,
+     "F1",
+     "soap"
+    ],
+    [
+     88,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    2,
+    3,
+    2,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 63,
+   "minSat": 59,
+   "dayScore": 760,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 21,
+   "stars": 1,
+   "seed": 3
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 13,
+   "busy3": 51,
+   "maxActive": 11,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "B1",
+     "dirty"
+    ],
+    [
+     18,
+     "A1",
+     "paper"
+    ],
+    [
+     28,
+     "R1",
+     "paper"
+    ],
+    [
+     38,
+     "H1",
+     "dirty"
+    ],
+    [
+     46,
+     "A2",
+     "dirty"
+    ],
+    [
+     49,
+     "B1",
+     "soap"
+    ],
+    [
+     55,
+     "B2",
+     "dryer"
+    ],
+    [
+     64,
+     "F1",
+     "dryer"
+    ],
+    [
+     66,
+     "F1",
+     "soap"
+    ],
+    [
+     77,
+     "F1",
+     "bin"
+    ],
+    [
+     78,
+     "A1",
+     "dryer"
+    ],
+    [
+     78,
+     "C1",
+     "soap"
+    ],
+    [
+     79,
+     "F1",
+     "dirty"
+    ],
+    [
+     85,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "B1",
+     "bin"
+    ],
+    [
+     87,
+     "B1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    3,
+    3,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 65,
+   "minSat": 59,
+   "dayScore": 625,
+   "done": 5,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 17,
+   "stars": 1,
+   "seed": 4
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 14,
+   "busy3": 54,
+   "maxActive": 14,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "R1",
+     "dirty"
+    ],
+    [
+     21,
+     "B2",
+     "bin"
+    ],
+    [
+     29,
+     "F1",
+     "paper"
+    ],
+    [
+     38,
+     "A2",
+     "dirty"
+    ],
+    [
+     46,
+     "B1",
+     "soap"
+    ],
+    [
+     49,
+     "A1",
+     "leak"
+    ],
+    [
+     61,
+     "C1",
+     "dirty"
+    ],
+    [
+     63,
+     "F1",
+     "soap"
+    ],
+    [
+     69,
+     "H1",
+     "leak"
+    ],
+    [
+     74,
+     "A2",
+     "bin"
+    ],
+    [
+     75,
+     "F1",
+     "bin"
+    ],
+    [
+     78,
+     "A1",
+     "dirty"
+    ],
+    [
+     79,
+     "B1",
+     "dryer"
+    ],
+    [
+     80,
+     "A2",
+     "soap"
+    ],
+    [
+     83,
+     "B1",
+     "paper"
+    ],
+    [
+     83,
+     "B1",
+     "bin"
+    ],
+    [
+     86,
+     "B1",
+     "dirty"
+    ],
+    [
+     88,
+     "F1",
+     "dirty"
+    ],
+    [
+     88,
+     "F1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    2,
+    3,
+    0,
+    10,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 57,
+   "minSat": 54,
+   "dayScore": 360,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 21,
+   "stars": 1,
+   "seed": 5
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 15,
+   "busy3": 51,
+   "maxActive": 12,
+   "firstMission": 17,
+   "firstRush": 17,
+   "delivered": 0,
+   "blocked": 16,
+   "steps": 2701,
+   "issues": [
+    [
+     10,
+     "A1",
+     "dryer"
+    ],
+    [
+     23,
+     "H1",
+     "soap"
+    ],
+    [
+     30,
+     "B2",
+     "leak"
+    ],
+    [
+     36,
+     "C1",
+     "dirty"
+    ],
+    [
+     47,
+     "B1",
+     "dirty"
+    ],
+    [
+     55,
+     "F1",
+     "paper"
+    ],
+    [
+     71,
+     "A2",
+     "paper"
+    ],
+    [
+     75,
+     "F1",
+     "soap"
+    ],
+    [
+     76,
+     "B2",
+     "dirty"
+    ],
+    [
+     80,
+     "B1",
+     "bin"
+    ],
+    [
+     82,
+     "A2",
+     "bin"
+    ],
+    [
+     83,
+     "F1",
+     "bin"
+    ],
+    [
+     84,
+     "F1",
+     "dirty"
+    ],
+    [
+     84,
+     "B1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    0,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 62,
+   "minSat": 60,
+   "dayScore": 515,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 17,
+   "stars": 1,
+   "seed": 6
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 14,
+   "busy3": 48,
+   "maxActive": 12,
+   "firstMission": 15,
+   "firstRush": 15,
+   "delivered": 0,
+   "blocked": 15,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "A2",
+     "dirty"
+    ],
+    [
+     23,
+     "H1",
+     "leak"
+    ],
+    [
+     29,
+     "R1",
+     "dirty"
+    ],
+    [
+     36,
+     "F1",
+     "dirty"
+    ],
+    [
+     45,
+     "B2",
+     "paper"
+    ],
+    [
+     56,
+     "B1",
+     "paper"
+    ],
+    [
+     69,
+     "A2",
+     "paper"
+    ],
+    [
+     75,
+     "F1",
+     "soap"
+    ],
+    [
+     75,
+     "H1",
+     "soap"
+    ],
+    [
+     79,
+     "F1",
+     "dryer"
+    ],
+    [
+     80,
+     "F1",
+     "bin"
+    ],
+    [
+     83,
+     "F1",
+     "paper"
+    ],
+    [
+     84,
+     "B1",
+     "bin"
+    ],
+    [
+     84,
+     "B1",
+     "soap"
+    ],
+    [
+     86,
+     "F1",
+     "leak"
+    ],
+    [
+     88,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    2,
+    2,
+    0,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 68,
+   "minSat": 68,
+   "dayScore": 480,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 19,
+   "stars": 2,
+   "seed": 7
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 17,
+   "busy3": 40,
+   "maxActive": 12,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 27,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B2",
+     "dryer"
+    ],
+    [
+     18,
+     "B1",
+     "bin"
+    ],
+    [
+     30,
+     "C1",
+     "dirty"
+    ],
+    [
+     40,
+     "A2",
+     "dirty"
+    ],
+    [
+     45,
+     "H1",
+     "dryer"
+    ],
+    [
+     56,
+     "B1",
+     "leak"
+    ],
+    [
+     64,
+     "F1",
+     "bin"
+    ],
+    [
+     74,
+     "A2",
+     "bin"
+    ],
+    [
+     79,
+     "A2",
+     "dryer"
+    ],
+    [
+     79,
+     "F1",
+     "soap"
+    ],
+    [
+     79,
+     "R1",
+     "dryer"
+    ],
+    [
+     85,
+     "B1",
+     "soap"
+    ],
+    [
+     85,
+     "F1",
+     "dirty"
+    ],
+    [
+     86,
+     "F1",
+     "paper"
+    ],
+    [
+     88,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    2,
+    8,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 58,
+   "minSat": 54,
+   "dayScore": 360,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 17,
+   "stars": 1,
+   "seed": 8
+  },
+  {
+   "day": 5,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 13,
+   "busy3": 27,
+   "maxActive": 16,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 13,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "A1",
+     "soap"
+    ],
+    [
+     17,
+     "F1",
+     "dirty"
+    ],
+    [
+     33,
+     "A1",
+     "dryer"
+    ],
+    [
+     35,
+     "H1",
+     "dryer"
+    ],
+    [
+     48,
+     "C1",
+     "dirty"
+    ],
+    [
+     59,
+     "F1",
+     "dirty"
+    ],
+    [
+     70,
+     "A1",
+     "dirty"
+    ],
+    [
+     71,
+     "A2",
+     "soap"
+    ],
+    [
+     73,
+     "A2",
+     "bin"
+    ],
+    [
+     77,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "F1",
+     "paper"
+    ],
+    [
+     78,
+     "B2",
+     "dirty"
+    ],
+    [
+     78,
+     "F1",
+     "bin"
+    ],
+    [
+     79,
+     "A2",
+     "dirty"
+    ],
+    [
+     79,
+     "A2",
+     "leak"
+    ],
+    [
+     80,
+     "B1",
+     "bin"
+    ],
+    [
+     80,
+     "B1",
+     "soap"
+    ],
+    [
+     82,
+     "C1",
+     "bin"
+    ],
+    [
+     85,
+     "B1",
+     "dryer"
+    ],
+    [
+     88,
+     "B1",
+     "paper"
+    ],
+    [
+     88,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    3,
+    13,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 62,
+   "minSat": 62,
+   "dayScore": 370,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 22,
+   "stars": 1,
+   "seed": 9
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 16,
+   "busy3": 53,
+   "maxActive": 14,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 10,
+   "steps": 2701,
+   "issues": [
+    [
+     11,
+     "A2",
+     "bin"
+    ],
+    [
+     18,
+     "B1",
+     "dirty"
+    ],
+    [
+     26,
+     "B2",
+     "bin"
+    ],
+    [
+     34,
+     "B1",
+     "bin"
+    ],
+    [
+     34,
+     "B1",
+     "soap"
+    ],
+    [
+     35,
+     "C1",
+     "dirty"
+    ],
+    [
+     45,
+     "C1",
+     "bin"
+    ],
+    [
+     46,
+     "H1",
+     "bin"
+    ],
+    [
+     49,
+     "R1",
+     "paper"
+    ],
+    [
+     49,
+     "B1",
+     "paper"
+    ],
+    [
+     54,
+     "C1",
+     "soap"
+    ],
+    [
+     58,
+     "C1",
+     "paper"
+    ],
+    [
+     62,
+     "F1",
+     "bin"
+    ],
+    [
+     67,
+     "A1",
+     "dirty"
+    ],
+    [
+     69,
+     "F1",
+     "soap"
+    ],
+    [
+     77,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    5,
+    5,
+    4,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 40,
+   "minSat": 36,
+   "dayScore": 530,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 18,
+   "stars": 0,
+   "seed": 0
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 15,
+   "busy3": 59,
+   "maxActive": 18,
+   "firstMission": 15,
+   "firstRush": 15,
+   "delivered": 0,
+   "blocked": 34,
+   "steps": 2701,
+   "issues": [
+    [
+     10,
+     "C1",
+     "dryer"
+    ],
+    [
+     20,
+     "B1",
+     "dirty"
+    ],
+    [
+     28,
+     "A2",
+     "leak"
+    ],
+    [
+     33,
+     "H1",
+     "paper"
+    ],
+    [
+     35,
+     "B1",
+     "soap"
+    ],
+    [
+     36,
+     "B1",
+     "bin"
+    ],
+    [
+     41,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "C1",
+     "bin"
+    ],
+    [
+     45,
+     "A1",
+     "dirty"
+    ],
+    [
+     46,
+     "C1",
+     "dirty"
+    ],
+    [
+     48,
+     "F1",
+     "leak"
+    ],
+    [
+     53,
+     "B2",
+     "dirty"
+    ],
+    [
+     57,
+     "B1",
+     "paper"
+    ],
+    [
+     59,
+     "B2",
+     "soap"
+    ],
+    [
+     63,
+     "R1",
+     "dryer"
+    ],
+    [
+     63,
+     "C1",
+     "paper"
+    ],
+    [
+     67,
+     "C1",
+     "bin"
+    ],
+    [
+     68,
+     "F1",
+     "bin"
+    ],
+    [
+     69,
+     "B2",
+     "paper"
+    ],
+    [
+     73,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    6,
+    3,
+    7,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 48,
+   "minSat": 37,
+   "dayScore": 610,
+   "done": 8,
+   "late": 1,
+   "pro": 2,
+   "missionsCreated": 24,
+   "stars": 0,
+   "seed": 1
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 11,
+   "busy3": 56,
+   "maxActive": 16,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 7,
+   "steps": 2701,
+   "issues": [
+    [
+     6,
+     "A1",
+     "soap"
+    ],
+    [
+     20,
+     "C1",
+     "dirty"
+    ],
+    [
+     24,
+     "A2",
+     "bin"
+    ],
+    [
+     34,
+     "B1",
+     "soap"
+    ],
+    [
+     34,
+     "B2",
+     "bin"
+    ],
+    [
+     34,
+     "B1",
+     "bin"
+    ],
+    [
+     39,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "F1",
+     "soap"
+    ],
+    [
+     43,
+     "C1",
+     "bin"
+    ],
+    [
+     44,
+     "R1",
+     "dirty"
+    ],
+    [
+     49,
+     "B1",
+     "dirty"
+    ],
+    [
+     50,
+     "B1",
+     "paper"
+    ],
+    [
+     53,
+     "C1",
+     "paper"
+    ],
+    [
+     55,
+     "A2",
+     "paper"
+    ],
+    [
+     60,
+     "H1",
+     "dirty"
+    ],
+    [
+     67,
+     "B2",
+     "soap"
+    ],
+    [
+     72,
+     "A1",
+     "bin"
+    ],
+    [
+     90,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    8,
+    4,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 49,
+   "minSat": 37,
+   "dayScore": 590,
+   "done": 8,
+   "late": 1,
+   "pro": 1,
+   "missionsCreated": 21,
+   "stars": 0,
+   "seed": 2
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 14,
+   "busy3": 56,
+   "maxActive": 18,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 5,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B2",
+     "dryer"
+    ],
+    [
+     19,
+     "A2",
+     "dryer"
+    ],
+    [
+     29,
+     "B1",
+     "dryer"
+    ],
+    [
+     30,
+     "A1",
+     "paper"
+    ],
+    [
+     34,
+     "B1",
+     "bin"
+    ],
+    [
+     36,
+     "B1",
+     "dirty"
+    ],
+    [
+     36,
+     "H1",
+     "dirty"
+    ],
+    [
+     39,
+     "B1",
+     "soap"
+    ],
+    [
+     43,
+     "C1",
+     "soap"
+    ],
+    [
+     44,
+     "R1",
+     "dirty"
+    ],
+    [
+     46,
+     "C1",
+     "bin"
+    ],
+    [
+     49,
+     "C1",
+     "dirty"
+    ],
+    [
+     53,
+     "B2",
+     "bin"
+    ],
+    [
+     58,
+     "C1",
+     "paper"
+    ],
+    [
+     59,
+     "H1",
+     "paper"
+    ],
+    [
+     62,
+     "B2",
+     "paper"
+    ],
+    [
+     68,
+     "B2",
+     "soap"
+    ],
+    [
+     69,
+     "F1",
+     "leak"
+    ],
+    [
+     69,
+     "F1",
+     "paper"
+    ],
+    [
+     72,
+     "F1",
+     "bin"
+    ],
+    [
+     72,
+     "B1",
+     "paper"
+    ],
+    [
+     78,
+     "H1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    2,
+    8,
+    7,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 55,
+   "minSat": 51,
+   "dayScore": 480,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 25,
+   "stars": 1,
+   "seed": 3
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 12,
+   "busy3": 47,
+   "maxActive": 21,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 10,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "A1",
+     "dryer"
+    ],
+    [
+     17,
+     "C1",
+     "dryer"
+    ],
+    [
+     28,
+     "B2",
+     "paper"
+    ],
+    [
+     30,
+     "B1",
+     "dryer"
+    ],
+    [
+     31,
+     "B1",
+     "soap"
+    ],
+    [
+     32,
+     "B1",
+     "leak"
+    ],
+    [
+     34,
+     "B1",
+     "bin"
+    ],
+    [
+     35,
+     "B1",
+     "dirty"
+    ],
+    [
+     38,
+     "F1",
+     "soap"
+    ],
+    [
+     45,
+     "A2",
+     "paper"
+    ],
+    [
+     49,
+     "C1",
+     "bin"
+    ],
+    [
+     51,
+     "A1",
+     "dirty"
+    ],
+    [
+     52,
+     "C1",
+     "soap"
+    ],
+    [
+     55,
+     "B2",
+     "soap"
+    ],
+    [
+     55,
+     "B1",
+     "paper"
+    ],
+    [
+     57,
+     "C1",
+     "dirty"
+    ],
+    [
+     59,
+     "R1",
+     "bin"
+    ],
+    [
+     61,
+     "B2",
+     "bin"
+    ],
+    [
+     63,
+     "C1",
+     "paper"
+    ],
+    [
+     69,
+     "H1",
+     "dirty"
+    ],
+    [
+     70,
+     "F1",
+     "bin"
+    ],
+    [
+     71,
+     "F1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    8,
+    7,
+    6,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 40,
+   "minSat": 35,
+   "dayScore": 0,
+   "done": 3,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 24,
+   "stars": 0,
+   "seed": 4
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 15,
+   "busy3": 51,
+   "maxActive": 19,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2701,
+   "issues": [
+    [
+     10,
+     "A1",
+     "soap"
+    ],
+    [
+     15,
+     "A2",
+     "soap"
+    ],
+    [
+     27,
+     "B1",
+     "dirty"
+    ],
+    [
+     34,
+     "B1",
+     "bin"
+    ],
+    [
+     37,
+     "C1",
+     "bin"
+    ],
+    [
+     40,
+     "B1",
+     "soap"
+    ],
+    [
+     44,
+     "F1",
+     "paper"
+    ],
+    [
+     44,
+     "C1",
+     "soap"
+    ],
+    [
+     48,
+     "C1",
+     "dirty"
+    ],
+    [
+     52,
+     "B1",
+     "paper"
+    ],
+    [
+     52,
+     "R1",
+     "leak"
+    ],
+    [
+     54,
+     "B2",
+     "soap"
+    ],
+    [
+     57,
+     "C1",
+     "paper"
+    ],
+    [
+     59,
+     "A1",
+     "dirty"
+    ],
+    [
+     66,
+     "F1",
+     "paper"
+    ],
+    [
+     67,
+     "B2",
+     "bin"
+    ],
+    [
+     67,
+     "H1",
+     "bin"
+    ],
+    [
+     67,
+     "B2",
+     "paper"
+    ],
+    [
+     73,
+     "F1",
+     "bin"
+    ],
+    [
+     73,
+     "F1",
+     "soap"
+    ],
+    [
+     73,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    4,
+    3,
+    10,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 50,
+   "minSat": 42,
+   "dayScore": 65,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 23,
+   "stars": 1,
+   "seed": 5
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 14,
+   "busy3": 58,
+   "maxActive": 15,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 5,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B2",
+     "paper"
+    ],
+    [
+     20,
+     "F1",
+     "leak"
+    ],
+    [
+     27,
+     "A1",
+     "dirty"
+    ],
+    [
+     32,
+     "B1",
+     "soap"
+    ],
+    [
+     33,
+     "B1",
+     "bin"
+    ],
+    [
+     35,
+     "B1",
+     "dirty"
+    ],
+    [
+     37,
+     "F1",
+     "dryer"
+    ],
+    [
+     37,
+     "B2",
+     "bin"
+    ],
+    [
+     41,
+     "C1",
+     "dryer"
+    ],
+    [
+     42,
+     "C1",
+     "bin"
+    ],
+    [
+     43,
+     "C1",
+     "soap"
+    ],
+    [
+     50,
+     "C1",
+     "dirty"
+    ],
+    [
+     51,
+     "A2",
+     "dirty"
+    ],
+    [
+     52,
+     "B2",
+     "soap"
+    ],
+    [
+     58,
+     "C1",
+     "paper"
+    ],
+    [
+     58,
+     "B1",
+     "paper"
+    ],
+    [
+     58,
+     "F1",
+     "dirty"
+    ],
+    [
+     67,
+     "H1",
+     "bin"
+    ],
+    [
+     72,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "R1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    10,
+    4,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 44,
+   "minSat": 39,
+   "dayScore": 585,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 23,
+   "stars": 0,
+   "seed": 6
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 14,
+   "busy3": 28,
+   "maxActive": 14,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 1,
+   "steps": 2018,
+   "issues": [
+    [
+     9,
+     "F1",
+     "paper"
+    ],
+    [
+     18,
+     "A2",
+     "dirty"
+    ],
+    [
+     30,
+     "B1",
+     "dirty"
+    ],
+    [
+     33,
+     "B1",
+     "bin"
+    ],
+    [
+     33,
+     "B1",
+     "soap"
+    ],
+    [
+     33,
+     "C1",
+     "dirty"
+    ],
+    [
+     39,
+     "F1",
+     "dryer"
+    ],
+    [
+     40,
+     "R1",
+     "paper"
+    ],
+    [
+     41,
+     "C1",
+     "bin"
+    ],
+    [
+     41,
+     "C1",
+     "soap"
+    ],
+    [
+     49,
+     "F1",
+     "paper"
+    ],
+    [
+     49,
+     "B2",
+     "bin"
+    ],
+    [
+     55,
+     "B2",
+     "paper"
+    ],
+    [
+     58,
+     "B2",
+     "soap"
+    ],
+    [
+     58,
+     "B2",
+     "leak"
+    ],
+    [
+     59,
+     "H1",
+     "paper"
+    ],
+    [
+     62,
+     "C1",
+     "paper"
+    ],
+    [
+     66,
+     "A2",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    8,
+    4,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 67,
+   "outcome": "over",
+   "overAt": "17:57",
+   "sat": 38,
+   "minSat": 34,
+   "dayScore": 620,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 20,
+   "stars": 0,
+   "seed": 7
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 3,
+   "noReal": 12,
+   "busy3": 40,
+   "maxActive": 14,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 22,
+   "steps": 2323,
+   "issues": [
+    [
+     7,
+     "C1",
+     "paper"
+    ],
+    [
+     19,
+     "B1",
+     "bin"
+    ],
+    [
+     27,
+     "B2",
+     "dirty"
+    ],
+    [
+     32,
+     "H1",
+     "dirty"
+    ],
+    [
+     35,
+     "B1",
+     "soap"
+    ],
+    [
+     37,
+     "B1",
+     "dirty"
+    ],
+    [
+     42,
+     "C1",
+     "soap"
+    ],
+    [
+     43,
+     "C1",
+     "bin"
+    ],
+    [
+     46,
+     "A2",
+     "dirty"
+    ],
+    [
+     47,
+     "C1",
+     "dirty"
+    ],
+    [
+     49,
+     "F1",
+     "dryer"
+    ],
+    [
+     52,
+     "A1",
+     "dirty"
+    ],
+    [
+     53,
+     "B1",
+     "paper"
+    ],
+    [
+     57,
+     "R1",
+     "paper"
+    ],
+    [
+     68,
+     "B2",
+     "paper"
+    ],
+    [
+     68,
+     "B2",
+     "bin"
+    ],
+    [
+     68,
+     "B2",
+     "leak"
+    ],
+    [
+     69,
+     "F1",
+     "bin"
+    ],
+    [
+     72,
+     "F1",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    4,
+    6,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 77,
+   "outcome": "over",
+   "overAt": "19:45",
+   "sat": 41,
+   "minSat": 34,
+   "dayScore": 155,
+   "done": 2,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 20,
+   "stars": 0,
+   "seed": 8
+  },
+  {
+   "day": 6,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 18,
+   "busy3": 36,
+   "maxActive": 19,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 14,
+   "steps": 2259,
+   "issues": [
+    [
+     13,
+     "B1",
+     "bin"
+    ],
+    [
+     21,
+     "B2",
+     "dirty"
+    ],
+    [
+     25,
+     "H1",
+     "soap"
+    ],
+    [
+     33,
+     "B2",
+     "leak"
+    ],
+    [
+     34,
+     "B1",
+     "soap"
+    ],
+    [
+     37,
+     "C1",
+     "bin"
+    ],
+    [
+     38,
+     "B1",
+     "dirty"
+    ],
+    [
+     39,
+     "B1",
+     "dryer"
+    ],
+    [
+     39,
+     "C1",
+     "dryer"
+    ],
+    [
+     40,
+     "C1",
+     "soap"
+    ],
+    [
+     44,
+     "C1",
+     "dirty"
+    ],
+    [
+     45,
+     "A2",
+     "dirty"
+    ],
+    [
+     52,
+     "B1",
+     "paper"
+    ],
+    [
+     53,
+     "R1",
+     "dirty"
+    ],
+    [
+     62,
+     "A1",
+     "dirty"
+    ],
+    [
+     67,
+     "F1",
+     "soap"
+    ],
+    [
+     69,
+     "B2",
+     "paper"
+    ],
+    [
+     69,
+     "B2",
+     "soap"
+    ],
+    [
+     70,
+     "F1",
+     "bin"
+    ],
+    [
+     70,
+     "F1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    8,
+    3,
+    6,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 75,
+   "outcome": "over",
+   "overAt": "19:23",
+   "sat": 42,
+   "minSat": 34,
+   "dayScore": 245,
+   "done": 3,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 23,
+   "stars": 0,
+   "seed": 9
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 2,
+   "noReal": 14,
+   "busy3": 64,
+   "maxActive": 15,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 9,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "A2",
+     "dirty"
+    ],
+    [
+     11,
+     "B1",
+     "soap"
+    ],
+    [
+     17,
+     "B2",
+     "paper"
+    ],
+    [
+     22,
+     "F1",
+     "leak"
+    ],
+    [
+     30,
+     "R1",
+     "dryer"
+    ],
+    [
+     32,
+     "H1",
+     "dryer"
+    ],
+    [
+     39,
+     "A1",
+     "dirty"
+    ],
+    [
+     42,
+     "C1",
+     "dirty"
+    ],
+    [
+     43,
+     "B2",
+     "dryer"
+    ],
+    [
+     43,
+     "B1",
+     "dryer"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     50,
+     "C1",
+     "soap"
+    ],
+    [
+     55,
+     "C1",
+     "dryer"
+    ],
+    [
+     59,
+     "C1",
+     "dirty"
+    ],
+    [
+     65,
+     "C1",
+     "dryer"
+    ],
+    [
+     69,
+     "B1",
+     "leak"
+    ],
+    [
+     71,
+     "B1",
+     "paper"
+    ],
+    [
+     73,
+     "B1",
+     "dirty"
+    ],
+    [
+     75,
+     "C1",
+     "dirty"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     84,
+     "C1",
+     "soap"
+    ],
+    [
+     89,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    3,
+    2,
+    5,
+    5,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 39,
+   "minSat": 39,
+   "dayScore": 1090,
+   "done": 8,
+   "late": 0,
+   "pro": 5,
+   "missionsCreated": 26,
+   "stars": 0,
+   "seed": 0
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 11,
+   "busy3": 61,
+   "maxActive": 16,
+   "firstMission": 12,
+   "firstRush": 12,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     6,
+     "B1",
+     "dirty"
+    ],
+    [
+     14,
+     "H1",
+     "paper"
+    ],
+    [
+     19,
+     "A1",
+     "leak"
+    ],
+    [
+     24,
+     "B2",
+     "soap"
+    ],
+    [
+     27,
+     "C1",
+     "dirty"
+    ],
+    [
+     35,
+     "R1",
+     "bin"
+    ],
+    [
+     38,
+     "A2",
+     "dirty"
+    ],
+    [
+     43,
+     "B2",
+     "leak"
+    ],
+    [
+     44,
+     "F1",
+     "paper"
+    ],
+    [
+     46,
+     "B1",
+     "soap"
+    ],
+    [
+     48,
+     "A1",
+     "dirty"
+    ],
+    [
+     51,
+     "B1",
+     "bin"
+    ],
+    [
+     56,
+     "F1",
+     "leak"
+    ],
+    [
+     57,
+     "B2",
+     "dryer"
+    ],
+    [
+     64,
+     "B2",
+     "dirty"
+    ],
+    [
+     73,
+     "R1",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "dryer"
+    ],
+    [
+     79,
+     "B1",
+     "paper"
+    ],
+    [
+     81,
+     "B2",
+     "dryer"
+    ],
+    [
+     82,
+     "C1",
+     "soap"
+    ],
+    [
+     82,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "dryer"
+    ],
+    [
+     84,
+     "C1",
+     "leak"
+    ],
+    [
+     85,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    1,
+    3,
+    0,
+    6,
+    4,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 35,
+   "minSat": 38,
+   "dayScore": 365,
+   "done": 7,
+   "late": 1,
+   "pro": 1,
+   "missionsCreated": 27,
+   "stars": 0,
+   "seed": 1
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 12,
+   "busy3": 62,
+   "maxActive": 19,
+   "firstMission": 15,
+   "firstRush": 15,
+   "delivered": 0,
+   "blocked": 18,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "A1",
+     "soap"
+    ],
+    [
+     15,
+     "H1",
+     "dirty"
+    ],
+    [
+     18,
+     "B1",
+     "dirty"
+    ],
+    [
+     22,
+     "R1",
+     "paper"
+    ],
+    [
+     27,
+     "C1",
+     "dirty"
+    ],
+    [
+     34,
+     "F1",
+     "bin"
+    ],
+    [
+     39,
+     "R1",
+     "dirty"
+    ],
+    [
+     45,
+     "B1",
+     "soap"
+    ],
+    [
+     45,
+     "B2",
+     "soap"
+    ],
+    [
+     49,
+     "B1",
+     "bin"
+    ],
+    [
+     50,
+     "A2",
+     "paper"
+    ],
+    [
+     55,
+     "H1",
+     "dirty"
+    ],
+    [
+     60,
+     "A2",
+     "leak"
+    ],
+    [
+     60,
+     "A1",
+     "dryer"
+    ],
+    [
+     62,
+     "C1",
+     "soap"
+    ],
+    [
+     66,
+     "R1",
+     "paper"
+    ],
+    [
+     74,
+     "H1",
+     "paper"
+    ],
+    [
+     77,
+     "B1",
+     "paper"
+    ],
+    [
+     80,
+     "B1",
+     "leak"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     81,
+     "C1",
+     "dryer"
+    ],
+    [
+     85,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    1,
+    3,
+    2,
+    4,
+    4,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 36,
+   "minSat": 38,
+   "dayScore": 0,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 24,
+   "stars": 0,
+   "seed": 2
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 12,
+   "busy3": 60,
+   "maxActive": 20,
+   "firstMission": 13,
+   "firstRush": 13,
+   "delivered": 0,
+   "blocked": 21,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "B1",
+     "dirty"
+    ],
+    [
+     12,
+     "R1",
+     "dirty"
+    ],
+    [
+     19,
+     "A2",
+     "dirty"
+    ],
+    [
+     25,
+     "H1",
+     "dirty"
+    ],
+    [
+     27,
+     "B2",
+     "soap"
+    ],
+    [
+     35,
+     "A1",
+     "bin"
+    ],
+    [
+     38,
+     "F1",
+     "dryer"
+    ],
+    [
+     43,
+     "B1",
+     "dirty"
+    ],
+    [
+     45,
+     "B1",
+     "soap"
+    ],
+    [
+     47,
+     "C1",
+     "dirty"
+    ],
+    [
+     53,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "H1",
+     "soap"
+    ],
+    [
+     60,
+     "F1",
+     "bin"
+    ],
+    [
+     61,
+     "F1",
+     "leak"
+    ],
+    [
+     64,
+     "F1",
+     "soap"
+    ],
+    [
+     69,
+     "H1",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "paper"
+    ],
+    [
+     75,
+     "B2",
+     "dirty"
+    ],
+    [
+     76,
+     "B1",
+     "leak"
+    ],
+    [
+     78,
+     "A1",
+     "dryer"
+    ],
+    [
+     80,
+     "C1",
+     "bin"
+    ],
+    [
+     80,
+     "C1",
+     "soap"
+    ],
+    [
+     85,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    1,
+    2,
+    2,
+    4,
+    5,
+    8,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 34,
+   "minSat": 43,
+   "dayScore": 0,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 25,
+   "stars": 0,
+   "seed": 3
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 11,
+   "busy3": 58,
+   "maxActive": 18,
+   "firstMission": 13,
+   "firstRush": 13,
+   "delivered": 0,
+   "blocked": 9,
+   "steps": 2701,
+   "issues": [
+    [
+     6,
+     "A1",
+     "dirty"
+    ],
+    [
+     11,
+     "C1",
+     "dirty"
+    ],
+    [
+     19,
+     "A2",
+     "dirty"
+    ],
+    [
+     23,
+     "R1",
+     "dryer"
+    ],
+    [
+     27,
+     "F1",
+     "soap"
+    ],
+    [
+     35,
+     "B1",
+     "dirty"
+    ],
+    [
+     38,
+     "C1",
+     "soap"
+    ],
+    [
+     40,
+     "A2",
+     "dryer"
+    ],
+    [
+     45,
+     "A1",
+     "paper"
+    ],
+    [
+     50,
+     "H1",
+     "dryer"
+    ],
+    [
+     53,
+     "B1",
+     "bin"
+    ],
+    [
+     53,
+     "B2",
+     "dirty"
+    ],
+    [
+     61,
+     "A1",
+     "dirty"
+    ],
+    [
+     63,
+     "A1",
+     "bin"
+    ],
+    [
+     68,
+     "C1",
+     "bin"
+    ],
+    [
+     72,
+     "B1",
+     "soap"
+    ],
+    [
+     73,
+     "R1",
+     "dirty"
+    ],
+    [
+     76,
+     "B1",
+     "dryer"
+    ],
+    [
+     78,
+     "B1",
+     "paper"
+    ],
+    [
+     83,
+     "C1",
+     "dirty"
+    ],
+    [
+     83,
+     "C1",
+     "soap"
+    ],
+    [
+     86,
+     "C1",
+     "paper"
+    ],
+    [
+     89,
+     "F1",
+     "bin"
+    ],
+    [
+     89,
+     "F1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    1,
+    1,
+    3,
+    6,
+    3,
+    8,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 42,
+   "minSat": 43,
+   "dayScore": 335,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 25,
+   "stars": 0,
+   "seed": 4
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 4,
+   "noReal": 13,
+   "busy3": 66,
+   "maxActive": 15,
+   "firstMission": 15,
+   "firstRush": 15,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "A1",
+     "soap"
+    ],
+    [
+     14,
+     "B1",
+     "leak"
+    ],
+    [
+     19,
+     "R1",
+     "bin"
+    ],
+    [
+     25,
+     "A2",
+     "dryer"
+    ],
+    [
+     29,
+     "F1",
+     "dryer"
+    ],
+    [
+     33,
+     "C1",
+     "dirty"
+    ],
+    [
+     37,
+     "C1",
+     "dryer"
+    ],
+    [
+     40,
+     "H1",
+     "paper"
+    ],
+    [
+     42,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "B2",
+     "dirty"
+    ],
+    [
+     48,
+     "B1",
+     "soap"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     49,
+     "R1",
+     "paper"
+    ],
+    [
+     54,
+     "C1",
+     "paper"
+    ],
+    [
+     59,
+     "R1",
+     "dirty"
+    ],
+    [
+     64,
+     "C1",
+     "bin"
+    ],
+    [
+     71,
+     "B2",
+     "paper"
+    ],
+    [
+     73,
+     "A2",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "leak"
+    ],
+    [
+     78,
+     "B1",
+     "paper"
+    ],
+    [
+     80,
+     "H1",
+     "dirty"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ],
+    [
+     83,
+     "C1",
+     "soap"
+    ],
+    [
+     85,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    3,
+    3,
+    6,
+    3,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 52,
+   "minSat": 56,
+   "dayScore": 715,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 28,
+   "stars": 1,
+   "seed": 5
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 14,
+   "busy3": 66,
+   "maxActive": 14,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 18,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "C1",
+     "soap"
+    ],
+    [
+     11,
+     "F1",
+     "bin"
+    ],
+    [
+     19,
+     "H1",
+     "dirty"
+    ],
+    [
+     22,
+     "R1",
+     "soap"
+    ],
+    [
+     26,
+     "A2",
+     "paper"
+    ],
+    [
+     35,
+     "A1",
+     "bin"
+    ],
+    [
+     39,
+     "B2",
+     "paper"
+    ],
+    [
+     42,
+     "B1",
+     "dryer"
+    ],
+    [
+     46,
+     "B1",
+     "bin"
+    ],
+    [
+     47,
+     "H1",
+     "bin"
+    ],
+    [
+     50,
+     "B1",
+     "soap"
+    ],
+    [
+     53,
+     "B1",
+     "dirty"
+    ],
+    [
+     53,
+     "C1",
+     "bin"
+    ],
+    [
+     58,
+     "A2",
+     "leak"
+    ],
+    [
+     70,
+     "F1",
+     "dryer"
+    ],
+    [
+     71,
+     "B1",
+     "paper"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ],
+    [
+     89,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    3,
+    2,
+    7,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 42,
+   "minSat": 43,
+   "dayScore": 200,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 19,
+   "stars": 0,
+   "seed": 6
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 14,
+   "busy3": 62,
+   "maxActive": 19,
+   "firstMission": 15,
+   "firstRush": 15,
+   "delivered": 0,
+   "blocked": 28,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "C1",
+     "dirty"
+    ],
+    [
+     12,
+     "B1",
+     "dirty"
+    ],
+    [
+     17,
+     "H1",
+     "bin"
+    ],
+    [
+     23,
+     "F1",
+     "dirty"
+    ],
+    [
+     29,
+     "R1",
+     "leak"
+    ],
+    [
+     34,
+     "A2",
+     "dirty"
+    ],
+    [
+     38,
+     "A1",
+     "dirty"
+    ],
+    [
+     39,
+     "C1",
+     "dryer"
+    ],
+    [
+     43,
+     "B2",
+     "dirty"
+    ],
+    [
+     46,
+     "B1",
+     "leak"
+    ],
+    [
+     51,
+     "C1",
+     "soap"
+    ],
+    [
+     53,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "B2",
+     "leak"
+    ],
+    [
+     57,
+     "F1",
+     "dryer"
+    ],
+    [
+     69,
+     "R1",
+     "dryer"
+    ],
+    [
+     71,
+     "B1",
+     "soap"
+    ],
+    [
+     75,
+     "B1",
+     "dirty"
+    ],
+    [
+     80,
+     "B1",
+     "paper"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "leak"
+    ],
+    [
+     83,
+     "C1",
+     "dirty"
+    ],
+    [
+     85,
+     "C1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    1,
+    3,
+    3,
+    3,
+    4,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 44,
+   "minSat": 48,
+   "dayScore": 0,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 24,
+   "stars": 0,
+   "seed": 7
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 1,
+   "noReal": 12,
+   "busy3": 63,
+   "maxActive": 11,
+   "firstMission": 13,
+   "firstRush": 13,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "B1",
+     "dirty"
+    ],
+    [
+     14,
+     "C1",
+     "soap"
+    ],
+    [
+     19,
+     "F1",
+     "dirty"
+    ],
+    [
+     23,
+     "B2",
+     "bin"
+    ],
+    [
+     29,
+     "R1",
+     "dryer"
+    ],
+    [
+     35,
+     "A2",
+     "paper"
+    ],
+    [
+     37,
+     "B1",
+     "paper"
+    ],
+    [
+     45,
+     "H1",
+     "paper"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     49,
+     "A1",
+     "dirty"
+    ],
+    [
+     50,
+     "B1",
+     "soap"
+    ],
+    [
+     54,
+     "B1",
+     "dirty"
+    ],
+    [
+     60,
+     "C1",
+     "paper"
+    ],
+    [
+     62,
+     "F1",
+     "bin"
+    ],
+    [
+     71,
+     "F1",
+     "bin"
+    ],
+    [
+     74,
+     "A2",
+     "soap"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ],
+    [
+     82,
+     "C1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    1,
+    2,
+    2,
+    7,
+    2,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 46,
+   "minSat": 44,
+   "dayScore": 685,
+   "done": 8,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 23,
+   "stars": 0,
+   "seed": 8
+  },
+  {
+   "day": 7,
+   "profile": "debutant",
+   "idle": 0,
+   "noReal": 11,
+   "busy3": 55,
+   "maxActive": 13,
+   "firstMission": 13,
+   "firstRush": 13,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     6,
+     "A1",
+     "paper"
+    ],
+    [
+     13,
+     "B1",
+     "dirty"
+    ],
+    [
+     17,
+     "H1",
+     "dirty"
+    ],
+    [
+     24,
+     "A2",
+     "paper"
+    ],
+    [
+     28,
+     "F1",
+     "dirty"
+    ],
+    [
+     35,
+     "C1",
+     "dirty"
+    ],
+    [
+     37,
+     "A1",
+     "dirty"
+    ],
+    [
+     38,
+     "C1",
+     "soap"
+    ],
+    [
+     44,
+     "B2",
+     "dirty"
+    ],
+    [
+     46,
+     "B1",
+     "soap"
+    ],
+    [
+     48,
+     "B2",
+     "dryer"
+    ],
+    [
+     50,
+     "R1",
+     "dirty"
+    ],
+    [
+     53,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "A2",
+     "dryer"
+    ],
+    [
+     59,
+     "F1",
+     "leak"
+    ],
+    [
+     65,
+     "F1",
+     "dirty"
+    ],
+    [
+     71,
+     "F1",
+     "dirty"
+    ],
+    [
+     80,
+     "C1",
+     "bin"
+    ],
+    [
+     80,
+     "F1",
+     "dirty"
+    ],
+    [
+     81,
+     "C1",
+     "dryer"
+    ],
+    [
+     84,
+     "B1",
+     "paper"
+    ],
+    [
+     84,
+     "C1",
+     "leak"
+    ],
+    [
+     85,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    5,
+    8,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 31,
+   "minSat": 35,
+   "dayScore": 730,
+   "done": 8,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 27,
+   "stars": 0,
+   "seed": 9
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 0,
+   "noReal": 11,
+   "busy3": 10,
+   "maxActive": 3,
+   "firstMission": 22,
+   "firstRush": 22,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     14,
+     "A2",
+     "dryer"
+    ],
+    [
+     32,
+     "R1",
+     "paper"
+    ],
+    [
+     49,
+     "A1",
+     "paper"
+    ],
+    [
+     62,
+     "B2",
+     "dirty"
+    ],
+    [
+     74,
+     "C1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 96,
+   "minSat": 95,
+   "dayScore": 1625,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 0
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 0,
+   "noReal": 8,
+   "busy3": 8,
+   "maxActive": 3,
+   "firstMission": 21,
+   "firstRush": 40,
+   "delivered": 0,
+   "blocked": 9,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     11,
+     "A1",
+     "leak"
+    ],
+    [
+     27,
+     "H1",
+     "dirty"
+    ],
+    [
+     34,
+     "F1",
+     "leak"
+    ],
+    [
+     41,
+     "C1",
+     "paper"
+    ],
+    [
+     58,
+     "A2",
+     "dirty"
+    ],
+    [
+     73,
+     "A1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 84,
+   "minSat": 85,
+   "dayScore": 1410,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 8,
+   "stars": 3,
+   "seed": 1
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 18,
+   "busy3": 16,
+   "maxActive": 4,
+   "firstMission": 34,
+   "firstRush": 34,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     21,
+     "R1",
+     "dirty"
+    ],
+    [
+     28,
+     "C1",
+     "leak"
+    ],
+    [
+     32,
+     "A2",
+     "soap"
+    ],
+    [
+     39,
+     "A1",
+     "dryer"
+    ],
+    [
+     54,
+     "H1",
+     "paper"
+    ],
+    [
+     70,
+     "B2",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    3,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 94,
+   "minSat": 95,
+   "dayScore": 1665,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 2
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 11,
+   "busy3": 1,
+   "maxActive": 3,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     14,
+     "H1",
+     "paper"
+    ],
+    [
+     29,
+     "A2",
+     "paper"
+    ],
+    [
+     38,
+     "F1",
+     "dryer"
+    ],
+    [
+     42,
+     "A1",
+     "dirty"
+    ],
+    [
+     55,
+     "B1",
+     "dirty"
+    ],
+    [
+     75,
+     "H1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 93,
+   "minSat": 93,
+   "dayScore": 1740,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 5,
+   "noReal": 18,
+   "busy3": 1,
+   "maxActive": 3,
+   "firstMission": 35,
+   "firstRush": 35,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     21,
+     "C1",
+     "soap"
+    ],
+    [
+     25,
+     "A2",
+     "dryer"
+    ],
+    [
+     32,
+     "B1",
+     "dirty"
+    ],
+    [
+     44,
+     "H1",
+     "leak"
+    ],
+    [
+     55,
+     "F1",
+     "dirty"
+    ],
+    [
+     70,
+     "H1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 87,
+   "minSat": 89,
+   "dayScore": 1570,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 8,
+   "stars": 3,
+   "seed": 4
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 14,
+   "busy3": 11,
+   "maxActive": 4,
+   "firstMission": 27,
+   "firstRush": 27,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     17,
+     "B1",
+     "dirty"
+    ],
+    [
+     34,
+     "A1",
+     "dryer"
+    ],
+    [
+     34,
+     "F1",
+     "bin"
+    ],
+    [
+     46,
+     "H1",
+     "soap"
+    ],
+    [
+     64,
+     "A2",
+     "dirty"
+    ],
+    [
+     70,
+     "B1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 88,
+   "dayScore": 1340,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 5
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 0,
+   "noReal": 6,
+   "busy3": 17,
+   "maxActive": 3,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 10,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     10,
+     "A2",
+     "paper"
+    ],
+    [
+     26,
+     "C1",
+     "dirty"
+    ],
+    [
+     50,
+     "F1",
+     "leak"
+    ],
+    [
+     62,
+     "B1",
+     "dirty"
+    ],
+    [
+     75,
+     "R1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 87,
+   "dayScore": 1375,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 6
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 0,
+   "noReal": 9,
+   "busy3": 26,
+   "maxActive": 4,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     12,
+     "B2",
+     "dirty"
+    ],
+    [
+     29,
+     "F1",
+     "dirty"
+    ],
+    [
+     34,
+     "A1",
+     "dryer"
+    ],
+    [
+     41,
+     "B1",
+     "paper"
+    ],
+    [
+     59,
+     "H1",
+     "paper"
+    ],
+    [
+     73,
+     "R1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 89,
+   "minSat": 90,
+   "dayScore": 1410,
+   "done": 7,
+   "late": 1,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 7
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 11,
+   "busy3": 24,
+   "maxActive": 4,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     15,
+     "A2",
+     "dirty"
+    ],
+    [
+     31,
+     "B2",
+     "soap"
+    ],
+    [
+     33,
+     "A1",
+     "leak"
+    ],
+    [
+     45,
+     "R1",
+     "dryer"
+    ],
+    [
+     55,
+     "C1",
+     "dirty"
+    ],
+    [
+     60,
+     "C1",
+     "dryer"
+    ],
+    [
+     80,
+     "A2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 85,
+   "dayScore": 1605,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 8
+  },
+  {
+   "day": 1,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 12,
+   "busy3": 2,
+   "maxActive": 3,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     0,
+     "F1",
+     "paper"
+    ],
+    [
+     15,
+     "B1",
+     "dryer"
+    ],
+    [
+     20,
+     "F1",
+     "leak"
+    ],
+    [
+     36,
+     "R1",
+     "bin"
+    ],
+    [
+     41,
+     "A1",
+     "paper"
+    ],
+    [
+     54,
+     "A2",
+     "dirty"
+    ],
+    [
+     70,
+     "A1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 88,
+   "minSat": 90,
+   "dayScore": 1520,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 8,
+   "stars": 3,
+   "seed": 9
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 20,
+   "busy3": 19,
+   "maxActive": 4,
+   "firstMission": 28,
+   "firstRush": 28,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "H1",
+     "paper"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     29,
+     "R1",
+     "paper"
+    ],
+    [
+     41,
+     "B1",
+     "bin"
+    ],
+    [
+     49,
+     "B2",
+     "dirty"
+    ],
+    [
+     59,
+     "R1",
+     "dirty"
+    ],
+    [
+     72,
+     "H1",
+     "leak"
+    ],
+    [
+     74,
+     "B1",
+     "paper"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    1,
+    3,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 92,
+   "minSat": 95,
+   "dayScore": 1835,
+   "done": 9,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 0
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 23,
+   "busy3": 21,
+   "maxActive": 4,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     19,
+     "H1",
+     "soap"
+    ],
+    [
+     23,
+     "A1",
+     "dirty"
+    ],
+    [
+     43,
+     "F1",
+     "leak"
+    ],
+    [
+     63,
+     "B2",
+     "dirty"
+    ],
+    [
+     66,
+     "B1",
+     "bin"
+    ],
+    [
+     69,
+     "B1",
+     "soap"
+    ],
+    [
+     78,
+     "A2",
+     "dirty"
+    ],
+    [
+     83,
+     "A2",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "soap"
+    ],
+    [
+     90,
+     "A2",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 77,
+   "minSat": 86,
+   "dayScore": 915,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 1
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 6,
+   "noReal": 22,
+   "busy3": 27,
+   "maxActive": 3,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     17,
+     "H1",
+     "leak"
+    ],
+    [
+     23,
+     "F1",
+     "soap"
+    ],
+    [
+     31,
+     "B1",
+     "dryer"
+    ],
+    [
+     40,
+     "R1",
+     "paper"
+    ],
+    [
+     57,
+     "B2",
+     "paper"
+    ],
+    [
+     66,
+     "B1",
+     "leak"
+    ],
+    [
+     76,
+     "R1",
+     "paper"
+    ],
+    [
+     88,
+     "A2",
+     "leak"
+    ],
+    [
+     89,
+     "A2",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 92,
+   "dayScore": 1595,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 11,
+   "stars": 3,
+   "seed": 2
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 22,
+   "busy3": 1,
+   "maxActive": 3,
+   "firstMission": 27,
+   "firstRush": 27,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     18,
+     "A1",
+     "soap"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     31,
+     "R1",
+     "bin"
+    ],
+    [
+     43,
+     "B1",
+     "dirty"
+    ],
+    [
+     63,
+     "A1",
+     "dirty"
+    ],
+    [
+     72,
+     "C1",
+     "paper"
+    ],
+    [
+     85,
+     "A2",
+     "soap"
+    ],
+    [
+     90,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 92,
+   "minSat": 95,
+   "dayScore": 1305,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 9,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 5,
+   "noReal": 18,
+   "busy3": 25,
+   "maxActive": 5,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "B1",
+     "paper"
+    ],
+    [
+     31,
+     "R1",
+     "soap"
+    ],
+    [
+     39,
+     "B1",
+     "bin"
+    ],
+    [
+     44,
+     "A2",
+     "dryer"
+    ],
+    [
+     50,
+     "C1",
+     "leak"
+    ],
+    [
+     55,
+     "A1",
+     "dirty"
+    ],
+    [
+     60,
+     "F1",
+     "bin"
+    ],
+    [
+     78,
+     "B2",
+     "dirty"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ],
+    [
+     89,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    3,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 77,
+   "minSat": 86,
+   "dayScore": 1355,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 4
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 13,
+   "busy3": 30,
+   "maxActive": 3,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 7,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "F1",
+     "dirty"
+    ],
+    [
+     23,
+     "F1",
+     "soap"
+    ],
+    [
+     34,
+     "R1",
+     "dirty"
+    ],
+    [
+     47,
+     "B2",
+     "dryer"
+    ],
+    [
+     54,
+     "C1",
+     "bin"
+    ],
+    [
+     61,
+     "A2",
+     "bin"
+    ],
+    [
+     72,
+     "B1",
+     "bin"
+    ],
+    [
+     75,
+     "B1",
+     "soap"
+    ],
+    [
+     88,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    0,
+    2,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 90,
+   "minSat": 93,
+   "dayScore": 1115,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 5
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 17,
+   "busy3": 36,
+   "maxActive": 4,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 5,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B1",
+     "paper"
+    ],
+    [
+     22,
+     "H1",
+     "dryer"
+    ],
+    [
+     24,
+     "F1",
+     "bin"
+    ],
+    [
+     33,
+     "A2",
+     "soap"
+    ],
+    [
+     48,
+     "C1",
+     "dryer"
+    ],
+    [
+     59,
+     "A1",
+     "paper"
+    ],
+    [
+     61,
+     "F1",
+     "soap"
+    ],
+    [
+     72,
+     "R1",
+     "dryer"
+    ],
+    [
+     82,
+     "B2",
+     "dryer"
+    ],
+    [
+     84,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    1,
+    0,
+    3,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 83,
+   "minSat": 89,
+   "dayScore": 1195,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 6
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 7,
+   "noReal": 17,
+   "busy3": 23,
+   "maxActive": 4,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 1,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B1",
+     "paper"
+    ],
+    [
+     29,
+     "F1",
+     "dirty"
+    ],
+    [
+     39,
+     "B1",
+     "soap"
+    ],
+    [
+     50,
+     "C1",
+     "dirty"
+    ],
+    [
+     54,
+     "C1",
+     "leak"
+    ],
+    [
+     61,
+     "F1",
+     "soap"
+    ],
+    [
+     63,
+     "H1",
+     "paper"
+    ],
+    [
+     78,
+     "R1",
+     "dirty"
+    ],
+    [
+     87,
+     "A2",
+     "dryer"
+    ],
+    [
+     87,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    3,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 85,
+   "minSat": 91,
+   "dayScore": 1380,
+   "done": 8,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 15,
+   "stars": 3,
+   "seed": 7
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 17,
+   "busy3": 27,
+   "maxActive": 4,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     16,
+     "F1",
+     "dirty"
+    ],
+    [
+     22,
+     "F1",
+     "soap"
+    ],
+    [
+     24,
+     "H1",
+     "dirty"
+    ],
+    [
+     26,
+     "A2",
+     "leak"
+    ],
+    [
+     45,
+     "B2",
+     "paper"
+    ],
+    [
+     56,
+     "B1",
+     "dirty"
+    ],
+    [
+     71,
+     "B1",
+     "bin"
+    ],
+    [
+     72,
+     "B1",
+     "soap"
+    ],
+    [
+     78,
+     "C1",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 75,
+   "minSat": 83,
+   "dayScore": 1190,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 2,
+   "seed": 8
+  },
+  {
+   "day": 2,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 22,
+   "busy3": 20,
+   "maxActive": 3,
+   "firstMission": 23,
+   "firstRush": 23,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     17,
+     "B2",
+     "dirty"
+    ],
+    [
+     24,
+     "F1",
+     "soap"
+    ],
+    [
+     27,
+     "F1",
+     "bin"
+    ],
+    [
+     29,
+     "A1",
+     "paper"
+    ],
+    [
+     45,
+     "A2",
+     "soap"
+    ],
+    [
+     54,
+     "R1",
+     "soap"
+    ],
+    [
+     72,
+     "B1",
+     "soap"
+    ],
+    [
+     77,
+     "C1",
+     "paper"
+    ],
+    [
+     89,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    1,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 93,
+   "minSat": 96,
+   "dayScore": 1710,
+   "done": 10,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 9
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 21,
+   "busy3": 48,
+   "maxActive": 6,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     16,
+     "H1",
+     "dirty"
+    ],
+    [
+     25,
+     "F1",
+     "soap"
+    ],
+    [
+     33,
+     "C1",
+     "dirty"
+    ],
+    [
+     39,
+     "C1",
+     "soap"
+    ],
+    [
+     49,
+     "A2",
+     "bin"
+    ],
+    [
+     59,
+     "B1",
+     "dryer"
+    ],
+    [
+     60,
+     "B1",
+     "soap"
+    ],
+    [
+     64,
+     "H1",
+     "dirty"
+    ],
+    [
+     72,
+     "B2",
+     "bin"
+    ],
+    [
+     84,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    0,
+    3,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 79,
+   "minSat": 84,
+   "dayScore": 1040,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 14,
+   "stars": 2,
+   "seed": 0
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 6,
+   "noReal": 17,
+   "busy3": 21,
+   "maxActive": 3,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "F1",
+     "dirty"
+    ],
+    [
+     31,
+     "A2",
+     "dirty"
+    ],
+    [
+     38,
+     "C1",
+     "dirty"
+    ],
+    [
+     55,
+     "F1",
+     "soap"
+    ],
+    [
+     64,
+     "B1",
+     "bin"
+    ],
+    [
+     68,
+     "C1",
+     "soap"
+    ],
+    [
+     69,
+     "A1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    3,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 85,
+   "minSat": 88,
+   "dayScore": 1650,
+   "done": 9,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 1
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 20,
+   "busy3": 31,
+   "maxActive": 4,
+   "firstMission": 29,
+   "firstRush": 29,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "A2",
+     "paper"
+    ],
+    [
+     31,
+     "R1",
+     "dirty"
+    ],
+    [
+     36,
+     "C1",
+     "dryer"
+    ],
+    [
+     41,
+     "B1",
+     "paper"
+    ],
+    [
+     59,
+     "R1",
+     "bin"
+    ],
+    [
+     65,
+     "C1",
+     "bin"
+    ],
+    [
+     69,
+     "A1",
+     "leak"
+    ],
+    [
+     87,
+     "F1",
+     "bin"
+    ],
+    [
+     90,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    3,
+    2,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 84,
+   "minSat": 88,
+   "dayScore": 1260,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 2
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 22,
+   "busy3": 6,
+   "maxActive": 3,
+   "firstMission": 28,
+   "firstRush": 28,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     17,
+     "A1",
+     "paper"
+    ],
+    [
+     23,
+     "B2",
+     "dryer"
+    ],
+    [
+     42,
+     "F1",
+     "paper"
+    ],
+    [
+     57,
+     "H1",
+     "paper"
+    ],
+    [
+     66,
+     "C1",
+     "soap"
+    ],
+    [
+     76,
+     "F1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 88,
+   "minSat": 92,
+   "dayScore": 1530,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 7,
+   "noReal": 20,
+   "busy3": 51,
+   "maxActive": 6,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     18,
+     "H1",
+     "dirty"
+    ],
+    [
+     19,
+     "F1",
+     "dryer"
+    ],
+    [
+     25,
+     "A2",
+     "dirty"
+    ],
+    [
+     34,
+     "C1",
+     "leak"
+    ],
+    [
+     37,
+     "C1",
+     "bin"
+    ],
+    [
+     44,
+     "A1",
+     "dirty"
+    ],
+    [
+     56,
+     "B2",
+     "soap"
+    ],
+    [
+     60,
+     "B2",
+     "leak"
+    ],
+    [
+     78,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 79,
+   "minSat": 84,
+   "dayScore": 1285,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 2,
+   "seed": 4
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 7,
+   "noReal": 19,
+   "busy3": 15,
+   "maxActive": 4,
+   "firstMission": 30,
+   "firstRush": 30,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "A1",
+     "dirty"
+    ],
+    [
+     31,
+     "C1",
+     "dirty"
+    ],
+    [
+     36,
+     "C1",
+     "dryer"
+    ],
+    [
+     38,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "H1",
+     "dryer"
+    ],
+    [
+     54,
+     "F1",
+     "dirty"
+    ],
+    [
+     67,
+     "B1",
+     "bin"
+    ],
+    [
+     77,
+     "A1",
+     "bin"
+    ],
+    [
+     87,
+     "F1",
+     "paper"
+    ],
+    [
+     87,
+     "F1",
+     "bin"
+    ],
+    [
+     89,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 77,
+   "minSat": 84,
+   "dayScore": 1205,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 16,
+   "stars": 2,
+   "seed": 5
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 30,
+   "busy3": 21,
+   "maxActive": 5,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "A1",
+     "paper"
+    ],
+    [
+     34,
+     "A1",
+     "leak"
+    ],
+    [
+     47,
+     "B1",
+     "dirty"
+    ],
+    [
+     54,
+     "B1",
+     "dryer"
+    ],
+    [
+     63,
+     "R1",
+     "dirty"
+    ],
+    [
+     64,
+     "B1",
+     "soap"
+    ],
+    [
+     65,
+     "C1",
+     "soap"
+    ],
+    [
+     65,
+     "C1",
+     "bin"
+    ],
+    [
+     78,
+     "B2",
+     "paper"
+    ],
+    [
+     86,
+     "F1",
+     "soap"
+    ],
+    [
+     88,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 85,
+   "dayScore": 1710,
+   "done": 10,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 17,
+   "stars": 3,
+   "seed": 6
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 13,
+   "busy3": 22,
+   "maxActive": 4,
+   "firstMission": 12,
+   "firstRush": 12,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "R1",
+     "dirty"
+    ],
+    [
+     27,
+     "H1",
+     "dirty"
+    ],
+    [
+     40,
+     "F1",
+     "dirty"
+    ],
+    [
+     60,
+     "B1",
+     "leak"
+    ],
+    [
+     63,
+     "B1",
+     "soap"
+    ],
+    [
+     64,
+     "A2",
+     "dirty"
+    ],
+    [
+     65,
+     "C1",
+     "leak"
+    ],
+    [
+     77,
+     "B2",
+     "paper"
+    ],
+    [
+     84,
+     "A1",
+     "leak"
+    ],
+    [
+     87,
+     "F1",
+     "soap"
+    ],
+    [
+     89,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    1,
+    1,
+    3,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 80,
+   "minSat": 83,
+   "dayScore": 1490,
+   "done": 9,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 17,
+   "stars": 2,
+   "seed": 7
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 20,
+   "busy3": 27,
+   "maxActive": 4,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "R1",
+     "dirty"
+    ],
+    [
+     25,
+     "F1",
+     "bin"
+    ],
+    [
+     36,
+     "C1",
+     "soap"
+    ],
+    [
+     41,
+     "A1",
+     "dirty"
+    ],
+    [
+     60,
+     "B1",
+     "soap"
+    ],
+    [
+     66,
+     "C1",
+     "bin"
+    ],
+    [
+     69,
+     "F1",
+     "leak"
+    ],
+    [
+     90,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 88,
+   "dayScore": 1170,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 10,
+   "stars": 3,
+   "seed": 8
+  },
+  {
+   "day": 3,
+   "profile": "expert",
+   "idle": 6,
+   "noReal": 17,
+   "busy3": 16,
+   "maxActive": 5,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "R1",
+     "leak"
+    ],
+    [
+     22,
+     "H1",
+     "dirty"
+    ],
+    [
+     46,
+     "B1",
+     "dirty"
+    ],
+    [
+     58,
+     "A1",
+     "dirty"
+    ],
+    [
+     69,
+     "R1",
+     "dirty"
+    ],
+    [
+     70,
+     "C1",
+     "soap"
+    ],
+    [
+     70,
+     "C1",
+     "bin"
+    ],
+    [
+     86,
+     "F1",
+     "bin"
+    ],
+    [
+     90,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    1,
+    4,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 86,
+   "minSat": 88,
+   "dayScore": 1400,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 9
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 14,
+   "busy3": 45,
+   "maxActive": 7,
+   "firstMission": 27,
+   "firstRush": 27,
+   "delivered": 0,
+   "blocked": 13,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "C1",
+     "dirty"
+    ],
+    [
+     20,
+     "H1",
+     "dirty"
+    ],
+    [
+     35,
+     "B1",
+     "paper"
+    ],
+    [
+     36,
+     "B1",
+     "leak"
+    ],
+    [
+     47,
+     "R1",
+     "dirty"
+    ],
+    [
+     61,
+     "A1",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "soap"
+    ],
+    [
+     76,
+     "A2",
+     "dirty"
+    ],
+    [
+     85,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    3,
+    0,
+    3,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 73,
+   "minSat": 74,
+   "dayScore": 1155,
+   "done": 7,
+   "late": 1,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 2,
+   "seed": 0
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 19,
+   "busy3": 34,
+   "maxActive": 8,
+   "firstMission": 21,
+   "firstRush": 21,
+   "delivered": 0,
+   "blocked": 4,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "A1",
+     "dirty"
+    ],
+    [
+     26,
+     "C1",
+     "leak"
+    ],
+    [
+     28,
+     "B2",
+     "leak"
+    ],
+    [
+     33,
+     "H1",
+     "soap"
+    ],
+    [
+     54,
+     "F1",
+     "soap"
+    ],
+    [
+     68,
+     "C1",
+     "dirty"
+    ],
+    [
+     72,
+     "A1",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "bin"
+    ],
+    [
+     76,
+     "B1",
+     "soap"
+    ],
+    [
+     77,
+     "B1",
+     "dirty"
+    ],
+    [
+     83,
+     "A2",
+     "bin"
+    ],
+    [
+     87,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    0,
+    0,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 76,
+   "minSat": 79,
+   "dayScore": 1260,
+   "done": 8,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 15,
+   "stars": 2,
+   "seed": 1
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 6,
+   "noReal": 16,
+   "busy3": 46,
+   "maxActive": 7,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "F1",
+     "leak"
+    ],
+    [
+     21,
+     "F1",
+     "soap"
+    ],
+    [
+     27,
+     "R1",
+     "dirty"
+    ],
+    [
+     38,
+     "B1",
+     "dryer"
+    ],
+    [
+     38,
+     "C1",
+     "paper"
+    ],
+    [
+     46,
+     "A1",
+     "paper"
+    ],
+    [
+     61,
+     "B2",
+     "bin"
+    ],
+    [
+     67,
+     "B1",
+     "soap"
+    ],
+    [
+     74,
+     "B1",
+     "bin"
+    ],
+    [
+     74,
+     "B1",
+     "dirty"
+    ],
+    [
+     79,
+     "C1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    2,
+    0,
+    4,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 74,
+   "minSat": 77,
+   "dayScore": 1360,
+   "done": 9,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 16,
+   "stars": 2,
+   "seed": 2
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 20,
+   "busy3": 58,
+   "maxActive": 5,
+   "firstMission": 22,
+   "firstRush": 22,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     15,
+     "A1",
+     "soap"
+    ],
+    [
+     20,
+     "F1",
+     "dryer"
+    ],
+    [
+     21,
+     "F1",
+     "bin"
+    ],
+    [
+     22,
+     "B1",
+     "dirty"
+    ],
+    [
+     36,
+     "H1",
+     "dirty"
+    ],
+    [
+     53,
+     "C1",
+     "soap"
+    ],
+    [
+     58,
+     "A2",
+     "dirty"
+    ],
+    [
+     80,
+     "B1",
+     "paper"
+    ],
+    [
+     85,
+     "A2",
+     "soap"
+    ],
+    [
+     86,
+     "A2",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    3,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 82,
+   "dayScore": 1215,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 3
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 17,
+   "busy3": 27,
+   "maxActive": 4,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 10,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "B1",
+     "dirty"
+    ],
+    [
+     26,
+     "C1",
+     "dryer"
+    ],
+    [
+     35,
+     "H1",
+     "bin"
+    ],
+    [
+     49,
+     "A1",
+     "paper"
+    ],
+    [
+     50,
+     "F1",
+     "soap"
+    ],
+    [
+     60,
+     "A2",
+     "dirty"
+    ],
+    [
+     63,
+     "F1",
+     "bin"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     80,
+     "F1",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    0,
+    2,
+    4,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 82,
+   "minSat": 81,
+   "dayScore": 1220,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 13,
+   "stars": 3,
+   "seed": 4
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 18,
+   "busy3": 21,
+   "maxActive": 3,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "R1",
+     "dirty"
+    ],
+    [
+     25,
+     "B2",
+     "soap"
+    ],
+    [
+     32,
+     "B1",
+     "soap"
+    ],
+    [
+     38,
+     "B1",
+     "leak"
+    ],
+    [
+     51,
+     "H1",
+     "paper"
+    ],
+    [
+     64,
+     "R1",
+     "dirty"
+    ],
+    [
+     72,
+     "C1",
+     "leak"
+    ],
+    [
+     78,
+     "A2",
+     "bin"
+    ],
+    [
+     82,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 78,
+   "minSat": 82,
+   "dayScore": 1525,
+   "done": 9,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 13,
+   "stars": 2,
+   "seed": 5
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 7,
+   "noReal": 18,
+   "busy3": 25,
+   "maxActive": 3,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "B1",
+     "bin"
+    ],
+    [
+     28,
+     "C1",
+     "paper"
+    ],
+    [
+     36,
+     "F1",
+     "dryer"
+    ],
+    [
+     48,
+     "F1",
+     "soap"
+    ],
+    [
+     52,
+     "R1",
+     "bin"
+    ],
+    [
+     67,
+     "A2",
+     "dirty"
+    ],
+    [
+     71,
+     "B1",
+     "dryer"
+    ],
+    [
+     75,
+     "C1",
+     "paper"
+    ],
+    [
+     81,
+     "A2",
+     "bin"
+    ],
+    [
+     88,
+     "A2",
+     "dryer"
+    ],
+    [
+     89,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 81,
+   "minSat": 81,
+   "dayScore": 1365,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 15,
+   "stars": 2,
+   "seed": 6
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 13,
+   "busy3": 53,
+   "maxActive": 7,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "B2",
+     "dirty"
+    ],
+    [
+     21,
+     "H1",
+     "soap"
+    ],
+    [
+     27,
+     "F1",
+     "soap"
+    ],
+    [
+     30,
+     "A2",
+     "leak"
+    ],
+    [
+     36,
+     "R1",
+     "bin"
+    ],
+    [
+     46,
+     "B2",
+     "paper"
+    ],
+    [
+     59,
+     "B1",
+     "bin"
+    ],
+    [
+     70,
+     "B1",
+     "soap"
+    ],
+    [
+     77,
+     "C1",
+     "paper"
+    ],
+    [
+     77,
+     "B1",
+     "dirty"
+    ],
+    [
+     84,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    3,
+    0,
+    2,
+    4,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 83,
+   "minSat": 83,
+   "dayScore": 1225,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 14,
+   "stars": 3,
+   "seed": 7
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 19,
+   "busy3": 48,
+   "maxActive": 6,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "C1",
+     "dirty"
+    ],
+    [
+     20,
+     "F1",
+     "dirty"
+    ],
+    [
+     22,
+     "A2",
+     "leak"
+    ],
+    [
+     39,
+     "A1",
+     "paper"
+    ],
+    [
+     52,
+     "B1",
+     "soap"
+    ],
+    [
+     60,
+     "A2",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     78,
+     "H1",
+     "bin"
+    ],
+    [
+     79,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    3,
+    0,
+    2,
+    0,
+    4,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 70,
+   "minSat": 68,
+   "dayScore": 1025,
+   "done": 6,
+   "late": 1,
+   "pro": 0,
+   "missionsCreated": 12,
+   "stars": 2,
+   "seed": 8
+  },
+  {
+   "day": 4,
+   "profile": "expert",
+   "idle": 8,
+   "noReal": 19,
+   "busy3": 10,
+   "maxActive": 3,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 2,
+   "steps": 2701,
+   "issues": [
+    [
+     14,
+     "C1",
+     "paper"
+    ],
+    [
+     20,
+     "A2",
+     "soap"
+    ],
+    [
+     40,
+     "A1",
+     "bin"
+    ],
+    [
+     52,
+     "R1",
+     "dirty"
+    ],
+    [
+     68,
+     "A2",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "bin"
+    ],
+    [
+     73,
+     "B1",
+     "soap"
+    ],
+    [
+     75,
+     "F1",
+     "dirty"
+    ],
+    [
+     76,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 89,
+   "minSat": 90,
+   "dayScore": 1370,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 12,
+   "stars": 3,
+   "seed": 9
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 17,
+   "busy3": 37,
+   "maxActive": 14,
+   "firstMission": 23,
+   "firstRush": 23,
+   "delivered": 0,
+   "blocked": 3,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "R1",
+     "dirty"
+    ],
+    [
+     17,
+     "B2",
+     "soap"
+    ],
+    [
+     31,
+     "H1",
+     "dirty"
+    ],
+    [
+     40,
+     "B1",
+     "dryer"
+    ],
+    [
+     42,
+     "R1",
+     "paper"
+    ],
+    [
+     46,
+     "B1",
+     "soap"
+    ],
+    [
+     51,
+     "A1",
+     "dirty"
+    ],
+    [
+     57,
+     "B2",
+     "dirty"
+    ],
+    [
+     66,
+     "C1",
+     "leak"
+    ],
+    [
+     73,
+     "A2",
+     "soap"
+    ],
+    [
+     75,
+     "A2",
+     "bin"
+    ],
+    [
+     76,
+     "F1",
+     "dirty"
+    ],
+    [
+     77,
+     "A1",
+     "soap"
+    ],
+    [
+     79,
+     "F1",
+     "bin"
+    ],
+    [
+     79,
+     "B1",
+     "bin"
+    ],
+    [
+     80,
+     "F1",
+     "paper"
+    ],
+    [
+     82,
+     "F1",
+     "soap"
+    ],
+    [
+     83,
+     "B1",
+     "dirty"
+    ],
+    [
+     86,
+     "B1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    4,
+    0,
+    12,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 56,
+   "minSat": 45,
+   "dayScore": 575,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 21,
+   "stars": 1,
+   "seed": 0
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 12,
+   "busy3": 49,
+   "maxActive": 7,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "H1",
+     "leak"
+    ],
+    [
+     17,
+     "C1",
+     "dirty"
+    ],
+    [
+     25,
+     "F1",
+     "bin"
+    ],
+    [
+     33,
+     "A2",
+     "dryer"
+    ],
+    [
+     38,
+     "A1",
+     "dirty"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     49,
+     "R1",
+     "dirty"
+    ],
+    [
+     49,
+     "B2",
+     "dryer"
+    ],
+    [
+     61,
+     "H1",
+     "dirty"
+    ],
+    [
+     65,
+     "F1",
+     "dryer"
+    ],
+    [
+     72,
+     "A2",
+     "soap"
+    ],
+    [
+     73,
+     "A2",
+     "bin"
+    ],
+    [
+     76,
+     "F1",
+     "dryer"
+    ],
+    [
+     79,
+     "F1",
+     "soap"
+    ],
+    [
+     83,
+     "B1",
+     "soap"
+    ],
+    [
+     86,
+     "F1",
+     "bin"
+    ],
+    [
+     86,
+     "F1",
+     "dirty"
+    ],
+    [
+     89,
+     "B1",
+     "dirty"
+    ],
+    [
+     89,
+     "B2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    4,
+    3,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 63,
+   "minSat": 58,
+   "dayScore": 815,
+   "done": 7,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 21,
+   "stars": 1,
+   "seed": 1
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 5,
+   "noReal": 17,
+   "busy3": 25,
+   "maxActive": 10,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 20,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "F1",
+     "dirty"
+    ],
+    [
+     18,
+     "B2",
+     "soap"
+    ],
+    [
+     31,
+     "H1",
+     "dirty"
+    ],
+    [
+     42,
+     "F1",
+     "leak"
+    ],
+    [
+     46,
+     "H1",
+     "leak"
+    ],
+    [
+     59,
+     "A1",
+     "soap"
+    ],
+    [
+     64,
+     "F1",
+     "dryer"
+    ],
+    [
+     64,
+     "R1",
+     "dirty"
+    ],
+    [
+     72,
+     "A2",
+     "bin"
+    ],
+    [
+     77,
+     "B1",
+     "soap"
+    ],
+    [
+     79,
+     "A2",
+     "soap"
+    ],
+    [
+     80,
+     "F1",
+     "soap"
+    ],
+    [
+     80,
+     "B1",
+     "bin"
+    ],
+    [
+     82,
+     "F1",
+     "bin"
+    ],
+    [
+     86,
+     "B1",
+     "dirty"
+    ],
+    [
+     88,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 72,
+   "minSat": 75,
+   "dayScore": 940,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 18,
+   "stars": 2,
+   "seed": 2
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 12,
+   "busy3": 53,
+   "maxActive": 13,
+   "firstMission": 22,
+   "firstRush": 22,
+   "delivered": 0,
+   "blocked": 18,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "B1",
+     "dryer"
+    ],
+    [
+     20,
+     "H1",
+     "dirty"
+    ],
+    [
+     30,
+     "A2",
+     "paper"
+    ],
+    [
+     39,
+     "B2",
+     "dirty"
+    ],
+    [
+     46,
+     "F1",
+     "dryer"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     49,
+     "B1",
+     "dryer"
+    ],
+    [
+     57,
+     "B1",
+     "dryer"
+    ],
+    [
+     67,
+     "B1",
+     "leak"
+    ],
+    [
+     72,
+     "A2",
+     "soap"
+    ],
+    [
+     73,
+     "A2",
+     "bin"
+    ],
+    [
+     79,
+     "A2",
+     "dryer"
+    ],
+    [
+     79,
+     "F1",
+     "paper"
+    ],
+    [
+     79,
+     "R1",
+     "soap"
+    ],
+    [
+     80,
+     "F1",
+     "bin"
+    ],
+    [
+     82,
+     "B1",
+     "dryer"
+    ],
+    [
+     83,
+     "F1",
+     "soap"
+    ],
+    [
+     83,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    4,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 67,
+   "minSat": 64,
+   "dayScore": 1245,
+   "done": 8,
+   "late": 0,
+   "pro": 4,
+   "missionsCreated": 21,
+   "stars": 1,
+   "seed": 3
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 13,
+   "busy3": 33,
+   "maxActive": 10,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 12,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "R1",
+     "dirty"
+    ],
+    [
+     18,
+     "A1",
+     "dirty"
+    ],
+    [
+     28,
+     "R1",
+     "dryer"
+    ],
+    [
+     38,
+     "B1",
+     "soap"
+    ],
+    [
+     46,
+     "F1",
+     "leak"
+    ],
+    [
+     55,
+     "B2",
+     "paper"
+    ],
+    [
+     64,
+     "H1",
+     "soap"
+    ],
+    [
+     78,
+     "C1",
+     "paper"
+    ],
+    [
+     79,
+     "F1",
+     "soap"
+    ],
+    [
+     79,
+     "F1",
+     "bin"
+    ],
+    [
+     80,
+     "B1",
+     "bin"
+    ],
+    [
+     84,
+     "F1",
+     "dirty"
+    ],
+    [
+     85,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    1,
+    1,
+    0,
+    2,
+    3,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 59,
+   "minSat": 55,
+   "dayScore": 760,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 16,
+   "stars": 1,
+   "seed": 4
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 14,
+   "busy3": 26,
+   "maxActive": 6,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "A1",
+     "paper"
+    ],
+    [
+     21,
+     "A2",
+     "paper"
+    ],
+    [
+     29,
+     "F1",
+     "bin"
+    ],
+    [
+     38,
+     "H1",
+     "dryer"
+    ],
+    [
+     48,
+     "B1",
+     "soap"
+    ],
+    [
+     49,
+     "R1",
+     "paper"
+    ],
+    [
+     61,
+     "B1",
+     "bin"
+    ],
+    [
+     69,
+     "B1",
+     "dryer"
+    ],
+    [
+     77,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "A2",
+     "soap"
+    ],
+    [
+     81,
+     "F1",
+     "paper"
+    ],
+    [
+     85,
+     "F1",
+     "dirty"
+    ],
+    [
+     89,
+     "B1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    3,
+    1,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 70,
+   "minSat": 67,
+   "dayScore": 1365,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 14,
+   "stars": 2,
+   "seed": 5
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 15,
+   "busy3": 47,
+   "maxActive": 10,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     10,
+     "A2",
+     "dirty"
+    ],
+    [
+     23,
+     "B2",
+     "dirty"
+    ],
+    [
+     30,
+     "B1",
+     "dirty"
+    ],
+    [
+     36,
+     "F1",
+     "dirty"
+    ],
+    [
+     47,
+     "A2",
+     "dirty"
+    ],
+    [
+     49,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "H1",
+     "leak"
+    ],
+    [
+     71,
+     "R1",
+     "dirty"
+    ],
+    [
+     76,
+     "F1",
+     "dirty"
+    ],
+    [
+     77,
+     "F1",
+     "dryer"
+    ],
+    [
+     78,
+     "F1",
+     "bin"
+    ],
+    [
+     79,
+     "A1",
+     "leak"
+    ],
+    [
+     81,
+     "A2",
+     "bin"
+    ],
+    [
+     86,
+     "B1",
+     "soap"
+    ],
+    [
+     87,
+     "F1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    3,
+    0,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 66,
+   "minSat": 66,
+   "dayScore": 845,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 18,
+   "stars": 1,
+   "seed": 6
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 14,
+   "busy3": 45,
+   "maxActive": 15,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 20,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B2",
+     "bin"
+    ],
+    [
+     23,
+     "F1",
+     "dryer"
+    ],
+    [
+     29,
+     "A1",
+     "bin"
+    ],
+    [
+     36,
+     "R1",
+     "leak"
+    ],
+    [
+     45,
+     "B2",
+     "dryer"
+    ],
+    [
+     56,
+     "H1",
+     "soap"
+    ],
+    [
+     61,
+     "F1",
+     "leak"
+    ],
+    [
+     69,
+     "R1",
+     "soap"
+    ],
+    [
+     75,
+     "B1",
+     "leak"
+    ],
+    [
+     77,
+     "A2",
+     "soap"
+    ],
+    [
+     78,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "F1",
+     "paper"
+    ],
+    [
+     79,
+     "F1",
+     "bin"
+    ],
+    [
+     79,
+     "B1",
+     "bin"
+    ],
+    [
+     80,
+     "F1",
+     "dirty"
+    ],
+    [
+     84,
+     "B1",
+     "soap"
+    ],
+    [
+     85,
+     "A2",
+     "bin"
+    ],
+    [
+     85,
+     "B1",
+     "dirty"
+    ],
+    [
+     88,
+     "C1",
+     "dryer"
+    ],
+    [
+     89,
+     "F1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    0,
+    2,
+    11,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 61,
+   "minSat": 58,
+   "dayScore": 415,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 20,
+   "stars": 1,
+   "seed": 7
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 17,
+   "busy3": 31,
+   "maxActive": 11,
+   "firstMission": 25,
+   "firstRush": 25,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     12,
+     "C1",
+     "dryer"
+    ],
+    [
+     18,
+     "A1",
+     "paper"
+    ],
+    [
+     29,
+     "A2",
+     "leak"
+    ],
+    [
+     30,
+     "B1",
+     "paper"
+    ],
+    [
+     40,
+     "R1",
+     "bin"
+    ],
+    [
+     45,
+     "H1",
+     "bin"
+    ],
+    [
+     56,
+     "B2",
+     "soap"
+    ],
+    [
+     64,
+     "A1",
+     "paper"
+    ],
+    [
+     77,
+     "B1",
+     "dryer"
+    ],
+    [
+     77,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "F1",
+     "bin"
+    ],
+    [
+     79,
+     "H1",
+     "leak"
+    ],
+    [
+     80,
+     "F1",
+     "paper"
+    ],
+    [
+     81,
+     "A2",
+     "bin"
+    ],
+    [
+     85,
+     "C1",
+     "bin"
+    ],
+    [
+     87,
+     "F1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    2,
+    2,
+    0,
+    10,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 74,
+   "minSat": 71,
+   "dayScore": 1065,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 18,
+   "stars": 2,
+   "seed": 8
+  },
+  {
+   "day": 5,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 13,
+   "busy3": 38,
+   "maxActive": 11,
+   "firstMission": 16,
+   "firstRush": 16,
+   "delivered": 0,
+   "blocked": 1,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "A1",
+     "soap"
+    ],
+    [
+     17,
+     "C1",
+     "paper"
+    ],
+    [
+     33,
+     "H1",
+     "bin"
+    ],
+    [
+     35,
+     "A2",
+     "dryer"
+    ],
+    [
+     48,
+     "B2",
+     "dirty"
+    ],
+    [
+     59,
+     "F1",
+     "dirty"
+    ],
+    [
+     70,
+     "C1",
+     "dryer"
+    ],
+    [
+     71,
+     "A2",
+     "soap"
+    ],
+    [
+     73,
+     "A2",
+     "paper"
+    ],
+    [
+     78,
+     "A2",
+     "bin"
+    ],
+    [
+     78,
+     "F1",
+     "bin"
+    ],
+    [
+     78,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "A1",
+     "dirty"
+    ],
+    [
+     81,
+     "B1",
+     "soap"
+    ],
+    [
+     83,
+     "B1",
+     "bin"
+    ],
+    [
+     83,
+     "B1",
+     "paper"
+    ],
+    [
+     87,
+     "B1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    2,
+    2,
+    0,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 70,
+   "minSat": 72,
+   "dayScore": 665,
+   "done": 6,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 20,
+   "stars": 2,
+   "seed": 9
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 16,
+   "busy3": 59,
+   "maxActive": 19,
+   "firstMission": 17,
+   "firstRush": 17,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2701,
+   "issues": [
+    [
+     11,
+     "F1",
+     "paper"
+    ],
+    [
+     18,
+     "H1",
+     "paper"
+    ],
+    [
+     26,
+     "B2",
+     "bin"
+    ],
+    [
+     33,
+     "B1",
+     "bin"
+    ],
+    [
+     35,
+     "A1",
+     "paper"
+    ],
+    [
+     35,
+     "B1",
+     "soap"
+    ],
+    [
+     37,
+     "B1",
+     "dirty"
+    ],
+    [
+     44,
+     "C1",
+     "bin"
+    ],
+    [
+     46,
+     "F1",
+     "bin"
+    ],
+    [
+     47,
+     "C1",
+     "soap"
+    ],
+    [
+     49,
+     "R1",
+     "dirty"
+    ],
+    [
+     49,
+     "C1",
+     "dirty"
+    ],
+    [
+     51,
+     "F1",
+     "soap"
+    ],
+    [
+     53,
+     "C1",
+     "paper"
+    ],
+    [
+     56,
+     "B1",
+     "dryer"
+    ],
+    [
+     62,
+     "H1",
+     "dirty"
+    ],
+    [
+     67,
+     "A2",
+     "bin"
+    ],
+    [
+     70,
+     "F1",
+     "dryer"
+    ],
+    [
+     71,
+     "F1",
+     "dirty"
+    ],
+    [
+     73,
+     "F1",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "bin"
+    ],
+    [
+     77,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    3,
+    9,
+    3,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 49,
+   "minSat": 41,
+   "dayScore": 160,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 25,
+   "stars": 0,
+   "seed": 0
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 15,
+   "busy3": 23,
+   "maxActive": 16,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 25,
+   "steps": 1855,
+   "issues": [
+    [
+     10,
+     "C1",
+     "paper"
+    ],
+    [
+     20,
+     "R1",
+     "paper"
+    ],
+    [
+     28,
+     "H1",
+     "bin"
+    ],
+    [
+     31,
+     "B1",
+     "leak"
+    ],
+    [
+     33,
+     "B1",
+     "soap"
+    ],
+    [
+     33,
+     "B2",
+     "bin"
+    ],
+    [
+     38,
+     "B1",
+     "dirty"
+    ],
+    [
+     38,
+     "B1",
+     "bin"
+    ],
+    [
+     41,
+     "C1",
+     "dryer"
+    ],
+    [
+     41,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "C1",
+     "bin"
+    ],
+    [
+     42,
+     "F1",
+     "dryer"
+    ],
+    [
+     43,
+     "C1",
+     "dirty"
+    ],
+    [
+     45,
+     "A2",
+     "dirty"
+    ],
+    [
+     53,
+     "A1",
+     "bin"
+    ],
+    [
+     57,
+     "B1",
+     "paper"
+    ],
+    [
+     59,
+     "B2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    11,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 62,
+   "outcome": "over",
+   "overAt": "16:59",
+   "sat": 36,
+   "minSat": 34,
+   "dayScore": 250,
+   "done": 3,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 20,
+   "stars": 0,
+   "seed": 1
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 11,
+   "busy3": 46,
+   "maxActive": 19,
+   "firstMission": 12,
+   "firstRush": 12,
+   "delivered": 0,
+   "blocked": 11,
+   "steps": 2286,
+   "issues": [
+    [
+     6,
+     "A1",
+     "soap"
+    ],
+    [
+     20,
+     "B2",
+     "soap"
+    ],
+    [
+     20,
+     "F1",
+     "dryer"
+    ],
+    [
+     24,
+     "B1",
+     "dirty"
+    ],
+    [
+     33,
+     "B1",
+     "soap"
+    ],
+    [
+     34,
+     "B1",
+     "bin"
+    ],
+    [
+     34,
+     "H1",
+     "paper"
+    ],
+    [
+     41,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "C1",
+     "bin"
+    ],
+    [
+     44,
+     "A1",
+     "leak"
+    ],
+    [
+     45,
+     "F1",
+     "soap"
+    ],
+    [
+     51,
+     "C1",
+     "paper"
+    ],
+    [
+     51,
+     "C1",
+     "dirty"
+    ],
+    [
+     55,
+     "R1",
+     "bin"
+    ],
+    [
+     56,
+     "C1",
+     "leak"
+    ],
+    [
+     56,
+     "B1",
+     "paper"
+    ],
+    [
+     60,
+     "H1",
+     "paper"
+    ],
+    [
+     62,
+     "B2",
+     "bin"
+    ],
+    [
+     66,
+     "B2",
+     "paper"
+    ],
+    [
+     70,
+     "F1",
+     "bin"
+    ],
+    [
+     70,
+     "F1",
+     "paper"
+    ],
+    [
+     72,
+     "A2",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    1,
+    3,
+    3,
+    7,
+    7,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 76,
+   "outcome": "over",
+   "overAt": "19:32",
+   "sat": 41,
+   "minSat": 34,
+   "dayScore": 520,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 24,
+   "stars": 0,
+   "seed": 2
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 14,
+   "busy3": 55,
+   "maxActive": 21,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 19,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "A2",
+     "dirty"
+    ],
+    [
+     19,
+     "B2",
+     "paper"
+    ],
+    [
+     30,
+     "F1",
+     "dryer"
+    ],
+    [
+     33,
+     "B1",
+     "bin"
+    ],
+    [
+     34,
+     "B1",
+     "soap"
+    ],
+    [
+     34,
+     "B1",
+     "dirty"
+    ],
+    [
+     36,
+     "C1",
+     "soap"
+    ],
+    [
+     44,
+     "H1",
+     "bin"
+    ],
+    [
+     45,
+     "C1",
+     "bin"
+    ],
+    [
+     45,
+     "C1",
+     "dirty"
+    ],
+    [
+     46,
+     "C1",
+     "dryer"
+    ],
+    [
+     48,
+     "F1",
+     "paper"
+    ],
+    [
+     53,
+     "A1",
+     "soap"
+    ],
+    [
+     56,
+     "B1",
+     "paper"
+    ],
+    [
+     59,
+     "B2",
+     "leak"
+    ],
+    [
+     64,
+     "C1",
+     "paper"
+    ],
+    [
+     66,
+     "F1",
+     "bin"
+    ],
+    [
+     68,
+     "B2",
+     "bin"
+    ],
+    [
+     69,
+     "R1",
+     "dirty"
+    ],
+    [
+     70,
+     "F1",
+     "soap"
+    ],
+    [
+     72,
+     "F1",
+     "dirty"
+    ],
+    [
+     77,
+     "B1",
+     "bin"
+    ],
+    [
+     78,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    5,
+    5,
+    6,
+    4,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 51,
+   "minSat": 44,
+   "dayScore": 0,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 26,
+   "stars": 1,
+   "seed": 3
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 12,
+   "busy3": 35,
+   "maxActive": 17,
+   "firstMission": 26,
+   "firstRush": 26,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "A1",
+     "dryer"
+    ],
+    [
+     17,
+     "R1",
+     "dirty"
+    ],
+    [
+     28,
+     "B2",
+     "paper"
+    ],
+    [
+     31,
+     "B1",
+     "soap"
+    ],
+    [
+     32,
+     "B1",
+     "bin"
+    ],
+    [
+     33,
+     "B1",
+     "dirty"
+    ],
+    [
+     36,
+     "C1",
+     "dryer"
+    ],
+    [
+     36,
+     "B1",
+     "dryer"
+    ],
+    [
+     38,
+     "F1",
+     "soap"
+    ],
+    [
+     43,
+     "C1",
+     "soap"
+    ],
+    [
+     44,
+     "C1",
+     "bin"
+    ],
+    [
+     45,
+     "A2",
+     "dirty"
+    ],
+    [
+     50,
+     "C1",
+     "dirty"
+    ],
+    [
+     51,
+     "R1",
+     "paper"
+    ],
+    [
+     52,
+     "B1",
+     "paper"
+    ],
+    [
+     56,
+     "C1",
+     "paper"
+    ],
+    [
+     59,
+     "H1",
+     "dirty"
+    ],
+    [
+     62,
+     "B2",
+     "soap"
+    ],
+    [
+     63,
+     "B2",
+     "bin"
+    ],
+    [
+     69,
+     "A2",
+     "leak"
+    ],
+    [
+     81,
+     "R1",
+     "bin"
+    ],
+    [
+     90,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    0,
+    13,
+    0,
+    5,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 45,
+   "minSat": 37,
+   "dayScore": 685,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 23,
+   "stars": 0,
+   "seed": 4
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 15,
+   "busy3": 54,
+   "maxActive": 22,
+   "firstMission": 24,
+   "firstRush": 24,
+   "delivered": 0,
+   "blocked": 24,
+   "steps": 2701,
+   "issues": [
+    [
+     10,
+     "F1",
+     "dirty"
+    ],
+    [
+     15,
+     "B1",
+     "paper"
+    ],
+    [
+     23,
+     "F1",
+     "dryer"
+    ],
+    [
+     27,
+     "A1",
+     "bin"
+    ],
+    [
+     35,
+     "B1",
+     "bin"
+    ],
+    [
+     36,
+     "B1",
+     "soap"
+    ],
+    [
+     37,
+     "H1",
+     "dirty"
+    ],
+    [
+     38,
+     "B1",
+     "dirty"
+    ],
+    [
+     44,
+     "A2",
+     "dirty"
+    ],
+    [
+     45,
+     "C1",
+     "soap"
+    ],
+    [
+     45,
+     "C1",
+     "bin"
+    ],
+    [
+     48,
+     "C1",
+     "dirty"
+    ],
+    [
+     52,
+     "C1",
+     "paper"
+    ],
+    [
+     52,
+     "R1",
+     "paper"
+    ],
+    [
+     54,
+     "B2",
+     "soap"
+    ],
+    [
+     59,
+     "F1",
+     "dryer"
+    ],
+    [
+     62,
+     "B2",
+     "paper"
+    ],
+    [
+     64,
+     "B2",
+     "bin"
+    ],
+    [
+     67,
+     "R1",
+     "dryer"
+    ],
+    [
+     69,
+     "B2",
+     "dryer"
+    ],
+    [
+     70,
+     "F1",
+     "bin"
+    ],
+    [
+     72,
+     "F1",
+     "paper"
+    ],
+    [
+     72,
+     "F1",
+     "soap"
+    ],
+    [
+     78,
+     "B1",
+     "bin"
+    ],
+    [
+     79,
+     "A2",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    6,
+    4,
+    5,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 57,
+   "minSat": 46,
+   "dayScore": 125,
+   "done": 4,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 28,
+   "stars": 1,
+   "seed": 5
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 14,
+   "busy3": 41,
+   "maxActive": 18,
+   "firstMission": 28,
+   "firstRush": 28,
+   "delivered": 0,
+   "blocked": 12,
+   "steps": 2400,
+   "issues": [
+    [
+     9,
+     "A1",
+     "dirty"
+    ],
+    [
+     20,
+     "F1",
+     "soap"
+    ],
+    [
+     27,
+     "H1",
+     "dirty"
+    ],
+    [
+     32,
+     "B1",
+     "soap"
+    ],
+    [
+     33,
+     "B1",
+     "bin"
+    ],
+    [
+     37,
+     "C1",
+     "bin"
+    ],
+    [
+     40,
+     "C1",
+     "soap"
+    ],
+    [
+     41,
+     "R1",
+     "dryer"
+    ],
+    [
+     45,
+     "B1",
+     "dirty"
+    ],
+    [
+     47,
+     "C1",
+     "dirty"
+    ],
+    [
+     48,
+     "F1",
+     "paper"
+    ],
+    [
+     49,
+     "B1",
+     "paper"
+    ],
+    [
+     51,
+     "A1",
+     "dirty"
+    ],
+    [
+     58,
+     "H1",
+     "soap"
+    ],
+    [
+     60,
+     "B2",
+     "soap"
+    ],
+    [
+     62,
+     "C1",
+     "paper"
+    ],
+    [
+     67,
+     "A2",
+     "dirty"
+    ],
+    [
+     69,
+     "F1",
+     "bin"
+    ],
+    [
+     71,
+     "F1",
+     "dirty"
+    ],
+    [
+     71,
+     "F1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    5,
+    4,
+    5,
+    4,
+    0,
+    0
+   ],
+   "realSeconds": 80,
+   "outcome": "over",
+   "overAt": "20:13",
+   "sat": 41,
+   "minSat": 34,
+   "dayScore": 595,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 23,
+   "stars": 0,
+   "seed": 6
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 14,
+   "busy3": 62,
+   "maxActive": 25,
+   "firstMission": 17,
+   "firstRush": 28,
+   "delivered": 0,
+   "blocked": 42,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B1",
+     "dirty"
+    ],
+    [
+     18,
+     "C1",
+     "paper"
+    ],
+    [
+     30,
+     "A1",
+     "soap"
+    ],
+    [
+     32,
+     "B1",
+     "soap"
+    ],
+    [
+     33,
+     "B1",
+     "bin"
+    ],
+    [
+     33,
+     "H1",
+     "dirty"
+    ],
+    [
+     37,
+     "C1",
+     "leak"
+    ],
+    [
+     38,
+     "C1",
+     "dryer"
+    ],
+    [
+     40,
+     "B2",
+     "dirty"
+    ],
+    [
+     40,
+     "F1",
+     "dryer"
+    ],
+    [
+     40,
+     "C1",
+     "soap"
+    ],
+    [
+     41,
+     "C1",
+     "bin"
+    ],
+    [
+     46,
+     "C1",
+     "dirty"
+    ],
+    [
+     47,
+     "B1",
+     "paper"
+    ],
+    [
+     48,
+     "F1",
+     "paper"
+    ],
+    [
+     48,
+     "F1",
+     "bin"
+    ],
+    [
+     49,
+     "R1",
+     "paper"
+    ],
+    [
+     59,
+     "A2",
+     "dirty"
+    ],
+    [
+     60,
+     "B2",
+     "soap"
+    ],
+    [
+     66,
+     "A2",
+     "paper"
+    ],
+    [
+     67,
+     "F1",
+     "soap"
+    ],
+    [
+     68,
+     "B2",
+     "bin"
+    ],
+    [
+     70,
+     "F1",
+     "dirty"
+    ],
+    [
+     73,
+     "B1",
+     "leak"
+    ],
+    [
+     78,
+     "B1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    9,
+    5,
+    7,
+    1,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 44,
+   "minSat": 36,
+   "dayScore": 0,
+   "done": 2,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 28,
+   "stars": 0,
+   "seed": 7
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 12,
+   "busy3": 58,
+   "maxActive": 16,
+   "firstMission": 13,
+   "firstRush": 13,
+   "delivered": 0,
+   "blocked": 32,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "C1",
+     "dryer"
+    ],
+    [
+     19,
+     "H1",
+     "dirty"
+    ],
+    [
+     27,
+     "B2",
+     "leak"
+    ],
+    [
+     32,
+     "A2",
+     "dirty"
+    ],
+    [
+     34,
+     "B1",
+     "soap"
+    ],
+    [
+     36,
+     "B1",
+     "bin"
+    ],
+    [
+     37,
+     "B1",
+     "dirty"
+    ],
+    [
+     40,
+     "F1",
+     "leak"
+    ],
+    [
+     41,
+     "C1",
+     "soap"
+    ],
+    [
+     41,
+     "C1",
+     "leak"
+    ],
+    [
+     46,
+     "C1",
+     "bin"
+    ],
+    [
+     46,
+     "R1",
+     "bin"
+    ],
+    [
+     52,
+     "A1",
+     "dirty"
+    ],
+    [
+     57,
+     "R1",
+     "paper"
+    ],
+    [
+     58,
+     "C1",
+     "dirty"
+    ],
+    [
+     70,
+     "B2",
+     "paper"
+    ],
+    [
+     76,
+     "A2",
+     "bin"
+    ],
+    [
+     77,
+     "B1",
+     "paper"
+    ],
+    [
+     88,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    6,
+    6,
+    2,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 43,
+   "minSat": 38,
+   "dayScore": 505,
+   "done": 8,
+   "late": 2,
+   "pro": 0,
+   "missionsCreated": 21,
+   "stars": 0,
+   "seed": 8
+  },
+  {
+   "day": 6,
+   "profile": "expert",
+   "idle": 4,
+   "noReal": 18,
+   "busy3": 60,
+   "maxActive": 19,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 14,
+   "steps": 2701,
+   "issues": [
+    [
+     13,
+     "H1",
+     "paper"
+    ],
+    [
+     21,
+     "A2",
+     "leak"
+    ],
+    [
+     25,
+     "R1",
+     "dirty"
+    ],
+    [
+     28,
+     "B1",
+     "dryer"
+    ],
+    [
+     32,
+     "B1",
+     "soap"
+    ],
+    [
+     32,
+     "B1",
+     "bin"
+    ],
+    [
+     33,
+     "B1",
+     "leak"
+    ],
+    [
+     37,
+     "C1",
+     "soap"
+    ],
+    [
+     38,
+     "B1",
+     "dirty"
+    ],
+    [
+     42,
+     "C1",
+     "bin"
+    ],
+    [
+     44,
+     "B1",
+     "paper"
+    ],
+    [
+     45,
+     "A2",
+     "paper"
+    ],
+    [
+     51,
+     "C1",
+     "dirty"
+    ],
+    [
+     53,
+     "B2",
+     "bin"
+    ],
+    [
+     62,
+     "F1",
+     "dirty"
+    ],
+    [
+     62,
+     "B2",
+     "dryer"
+    ],
+    [
+     62,
+     "C1",
+     "paper"
+    ],
+    [
+     69,
+     "A1",
+     "dryer"
+    ],
+    [
+     69,
+     "F1",
+     "soap"
+    ],
+    [
+     71,
+     "F1",
+     "bin"
+    ],
+    [
+     77,
+     "B1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    0,
+    1,
+    8,
+    3,
+    8,
+    0,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 48,
+   "minSat": 41,
+   "dayScore": 100,
+   "done": 4,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 24,
+   "stars": 0,
+   "seed": 9
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 14,
+   "busy3": 51,
+   "maxActive": 15,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "A2",
+     "dirty"
+    ],
+    [
+     11,
+     "A1",
+     "dirty"
+    ],
+    [
+     17,
+     "H1",
+     "dirty"
+    ],
+    [
+     22,
+     "B1",
+     "soap"
+    ],
+    [
+     30,
+     "B2",
+     "dirty"
+    ],
+    [
+     32,
+     "A2",
+     "dirty"
+    ],
+    [
+     39,
+     "C1",
+     "dryer"
+    ],
+    [
+     42,
+     "F1",
+     "bin"
+    ],
+    [
+     48,
+     "C1",
+     "soap"
+    ],
+    [
+     48,
+     "A1",
+     "dirty"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "A2",
+     "dirty"
+    ],
+    [
+     56,
+     "B1",
+     "dirty"
+    ],
+    [
+     59,
+     "R1",
+     "bin"
+    ],
+    [
+     65,
+     "H1",
+     "dirty"
+    ],
+    [
+     75,
+     "R1",
+     "soap"
+    ],
+    [
+     76,
+     "B1",
+     "paper"
+    ],
+    [
+     78,
+     "B2",
+     "bin"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    4,
+    4,
+    3,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 42,
+   "minSat": 46,
+   "dayScore": 630,
+   "done": 7,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 22,
+   "stars": 0,
+   "seed": 0
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 11,
+   "busy3": 57,
+   "maxActive": 12,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 0,
+   "steps": 2701,
+   "issues": [
+    [
+     6,
+     "A2",
+     "paper"
+    ],
+    [
+     14,
+     "H1",
+     "leak"
+    ],
+    [
+     19,
+     "C1",
+     "dirty"
+    ],
+    [
+     24,
+     "A1",
+     "dirty"
+    ],
+    [
+     27,
+     "R1",
+     "dirty"
+    ],
+    [
+     35,
+     "F1",
+     "dirty"
+    ],
+    [
+     38,
+     "B2",
+     "paper"
+    ],
+    [
+     44,
+     "B1",
+     "soap"
+    ],
+    [
+     48,
+     "H1",
+     "paper"
+    ],
+    [
+     52,
+     "B1",
+     "bin"
+    ],
+    [
+     57,
+     "F1",
+     "soap"
+    ],
+    [
+     64,
+     "A2",
+     "leak"
+    ],
+    [
+     70,
+     "A2",
+     "soap"
+    ],
+    [
+     72,
+     "B1",
+     "dirty"
+    ],
+    [
+     79,
+     "B1",
+     "paper"
+    ],
+    [
+     82,
+     "C1",
+     "soap"
+    ],
+    [
+     82,
+     "C1",
+     "bin"
+    ],
+    [
+     84,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    4,
+    4,
+    1,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 40,
+   "minSat": 45,
+   "dayScore": 785,
+   "done": 8,
+   "late": 1,
+   "pro": 1,
+   "missionsCreated": 21,
+   "stars": 0,
+   "seed": 1
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 12,
+   "busy3": 60,
+   "maxActive": 15,
+   "firstMission": 12,
+   "firstRush": 12,
+   "delivered": 0,
+   "blocked": 4,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "F1",
+     "soap"
+    ],
+    [
+     15,
+     "A1",
+     "paper"
+    ],
+    [
+     18,
+     "C1",
+     "paper"
+    ],
+    [
+     22,
+     "A2",
+     "dirty"
+    ],
+    [
+     27,
+     "R1",
+     "dirty"
+    ],
+    [
+     28,
+     "F1",
+     "dryer"
+    ],
+    [
+     34,
+     "H1",
+     "paper"
+    ],
+    [
+     39,
+     "B1",
+     "dryer"
+    ],
+    [
+     45,
+     "C1",
+     "bin"
+    ],
+    [
+     46,
+     "B1",
+     "soap"
+    ],
+    [
+     50,
+     "B2",
+     "dryer"
+    ],
+    [
+     50,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "A2",
+     "leak"
+    ],
+    [
+     60,
+     "A2",
+     "paper"
+    ],
+    [
+     66,
+     "A2",
+     "dirty"
+    ],
+    [
+     68,
+     "H1",
+     "dirty"
+    ],
+    [
+     72,
+     "B1",
+     "dirty"
+    ],
+    [
+     72,
+     "B1",
+     "paper"
+    ],
+    [
+     74,
+     "A1",
+     "dirty"
+    ],
+    [
+     84,
+     "C1",
+     "soap"
+    ],
+    [
+     84,
+     "C1",
+     "dirty"
+    ],
+    [
+     89,
+     "F1",
+     "bin"
+    ]
+   ],
+   "timeline": [
+    1,
+    2,
+    5,
+    4,
+    1,
+    8,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 47,
+   "minSat": 50,
+   "dayScore": 855,
+   "done": 9,
+   "late": 1,
+   "pro": 1,
+   "missionsCreated": 25,
+   "stars": 0,
+   "seed": 2
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 12,
+   "busy3": 47,
+   "maxActive": 16,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 1,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "B1",
+     "paper"
+    ],
+    [
+     12,
+     "R1",
+     "dirty"
+    ],
+    [
+     19,
+     "A1",
+     "dirty"
+    ],
+    [
+     25,
+     "B1",
+     "dirty"
+    ],
+    [
+     27,
+     "C1",
+     "paper"
+    ],
+    [
+     35,
+     "B2",
+     "paper"
+    ],
+    [
+     38,
+     "F1",
+     "dirty"
+    ],
+    [
+     43,
+     "H1",
+     "paper"
+    ],
+    [
+     47,
+     "A2",
+     "paper"
+    ],
+    [
+     52,
+     "B1",
+     "soap"
+    ],
+    [
+     53,
+     "C1",
+     "bin"
+    ],
+    [
+     54,
+     "F1",
+     "leak"
+    ],
+    [
+     55,
+     "R1",
+     "bin"
+    ],
+    [
+     61,
+     "C1",
+     "soap"
+    ],
+    [
+     64,
+     "F1",
+     "dirty"
+    ],
+    [
+     69,
+     "F1",
+     "dryer"
+    ],
+    [
+     72,
+     "B1",
+     "paper"
+    ],
+    [
+     73,
+     "B1",
+     "bin"
+    ],
+    [
+     73,
+     "B1",
+     "dirty"
+    ],
+    [
+     75,
+     "B2",
+     "dirty"
+    ],
+    [
+     78,
+     "A2",
+     "leak"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ],
+    [
+     82,
+     "C1",
+     "dryer"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    5,
+    4,
+    3,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 37,
+   "minSat": 36,
+   "dayScore": 1090,
+   "done": 9,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 26,
+   "stars": 0,
+   "seed": 3
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 11,
+   "busy3": 55,
+   "maxActive": 20,
+   "firstMission": 11,
+   "firstRush": 11,
+   "delivered": 0,
+   "blocked": 8,
+   "steps": 2679,
+   "issues": [
+    [
+     6,
+     "A1",
+     "dryer"
+    ],
+    [
+     11,
+     "H1",
+     "dirty"
+    ],
+    [
+     19,
+     "C1",
+     "dryer"
+    ],
+    [
+     23,
+     "B2",
+     "dryer"
+    ],
+    [
+     27,
+     "A2",
+     "soap"
+    ],
+    [
+     35,
+     "R1",
+     "dirty"
+    ],
+    [
+     40,
+     "A1",
+     "leak"
+    ],
+    [
+     45,
+     "B1",
+     "dryer"
+    ],
+    [
+     48,
+     "C1",
+     "soap"
+    ],
+    [
+     48,
+     "B1",
+     "bin"
+    ],
+    [
+     50,
+     "F1",
+     "dryer"
+    ],
+    [
+     53,
+     "H1",
+     "paper"
+    ],
+    [
+     54,
+     "B1",
+     "leak"
+    ],
+    [
+     57,
+     "B1",
+     "soap"
+    ],
+    [
+     61,
+     "H1",
+     "bin"
+    ],
+    [
+     63,
+     "H1",
+     "dirty"
+    ],
+    [
+     68,
+     "A1",
+     "paper"
+    ],
+    [
+     71,
+     "B1",
+     "dirty"
+    ],
+    [
+     73,
+     "A1",
+     "bin"
+    ],
+    [
+     79,
+     "B1",
+     "paper"
+    ],
+    [
+     79,
+     "R1",
+     "bin"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ],
+    [
+     86,
+     "C1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    1,
+    0,
+    4,
+    4,
+    8,
+    6,
+    0,
+    0
+   ],
+   "realSeconds": 89,
+   "outcome": "over",
+   "overAt": "21:52",
+   "sat": 37,
+   "minSat": 34,
+   "dayScore": 645,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 26,
+   "stars": 0,
+   "seed": 4
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 1,
+   "noReal": 13,
+   "busy3": 49,
+   "maxActive": 15,
+   "firstMission": 14,
+   "firstRush": 14,
+   "delivered": 0,
+   "blocked": 21,
+   "steps": 2701,
+   "issues": [
+    [
+     8,
+     "C1",
+     "soap"
+    ],
+    [
+     14,
+     "H1",
+     "dryer"
+    ],
+    [
+     19,
+     "A1",
+     "bin"
+    ],
+    [
+     25,
+     "F1",
+     "dirty"
+    ],
+    [
+     29,
+     "B2",
+     "dirty"
+    ],
+    [
+     33,
+     "A2",
+     "paper"
+    ],
+    [
+     40,
+     "C1",
+     "soap"
+    ],
+    [
+     42,
+     "H1",
+     "dirty"
+    ],
+    [
+     46,
+     "B2",
+     "dryer"
+    ],
+    [
+     49,
+     "R1",
+     "dirty"
+    ],
+    [
+     50,
+     "B1",
+     "soap"
+    ],
+    [
+     54,
+     "B1",
+     "leak"
+    ],
+    [
+     64,
+     "B1",
+     "dirty"
+    ],
+    [
+     73,
+     "H1",
+     "soap"
+    ],
+    [
+     75,
+     "B1",
+     "leak"
+    ],
+    [
+     75,
+     "B1",
+     "bin"
+    ],
+    [
+     76,
+     "B1",
+     "soap"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ],
+    [
+     86,
+     "C1",
+     "paper"
+    ],
+    [
+     88,
+     "B1",
+     "paper"
+    ],
+    [
+     90,
+     "F1",
+     "leak"
+    ]
+   ],
+   "timeline": [
+    1,
+    2,
+    4,
+    4,
+    1,
+    7,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 51,
+   "minSat": 55,
+   "dayScore": 700,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 22,
+   "stars": 1,
+   "seed": 5
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 14,
+   "busy3": 54,
+   "maxActive": 17,
+   "firstMission": 19,
+   "firstRush": 19,
+   "delivered": 0,
+   "blocked": 22,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B1",
+     "dirty"
+    ],
+    [
+     11,
+     "B2",
+     "soap"
+    ],
+    [
+     19,
+     "A2",
+     "dirty"
+    ],
+    [
+     22,
+     "C1",
+     "dirty"
+    ],
+    [
+     26,
+     "A1",
+     "soap"
+    ],
+    [
+     35,
+     "B2",
+     "paper"
+    ],
+    [
+     39,
+     "B1",
+     "paper"
+    ],
+    [
+     42,
+     "R1",
+     "bin"
+    ],
+    [
+     47,
+     "H1",
+     "bin"
+    ],
+    [
+     53,
+     "C1",
+     "dirty"
+    ],
+    [
+     58,
+     "F1",
+     "dirty"
+    ],
+    [
+     66,
+     "B1",
+     "paper"
+    ],
+    [
+     70,
+     "R1",
+     "dryer"
+    ],
+    [
+     74,
+     "B1",
+     "soap"
+    ],
+    [
+     74,
+     "H1",
+     "dirty"
+    ],
+    [
+     75,
+     "B1",
+     "bin"
+    ],
+    [
+     76,
+     "B1",
+     "dirty"
+    ],
+    [
+     76,
+     "B1",
+     "dryer"
+    ],
+    [
+     83,
+     "C1",
+     "bin"
+    ],
+    [
+     83,
+     "C1",
+     "soap"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    3,
+    3,
+    3,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 47,
+   "minSat": 55,
+   "dayScore": 350,
+   "done": 5,
+   "late": 0,
+   "pro": 0,
+   "missionsCreated": 22,
+   "stars": 0,
+   "seed": 6
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 14,
+   "busy3": 46,
+   "maxActive": 15,
+   "firstMission": 18,
+   "firstRush": 18,
+   "delivered": 0,
+   "blocked": 5,
+   "steps": 2701,
+   "issues": [
+    [
+     9,
+     "B2",
+     "dirty"
+    ],
+    [
+     12,
+     "A2",
+     "dryer"
+    ],
+    [
+     17,
+     "B1",
+     "dirty"
+    ],
+    [
+     23,
+     "A1",
+     "dirty"
+    ],
+    [
+     29,
+     "H1",
+     "dryer"
+    ],
+    [
+     34,
+     "C1",
+     "soap"
+    ],
+    [
+     38,
+     "R1",
+     "dirty"
+    ],
+    [
+     43,
+     "F1",
+     "dryer"
+    ],
+    [
+     51,
+     "B2",
+     "dirty"
+    ],
+    [
+     54,
+     "B1",
+     "bin"
+    ],
+    [
+     55,
+     "A2",
+     "paper"
+    ],
+    [
+     57,
+     "A1",
+     "dryer"
+    ],
+    [
+     66,
+     "R1",
+     "bin"
+    ],
+    [
+     69,
+     "H1",
+     "dirty"
+    ],
+    [
+     71,
+     "B1",
+     "soap"
+    ],
+    [
+     74,
+     "A2",
+     "paper"
+    ],
+    [
+     76,
+     "B1",
+     "dryer"
+    ],
+    [
+     78,
+     "A2",
+     "bin"
+    ],
+    [
+     80,
+     "B1",
+     "paper"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     82,
+     "C1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    5,
+    0,
+    5,
+    9,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 45,
+   "minSat": 46,
+   "dayScore": 930,
+   "done": 8,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 23,
+   "stars": 0,
+   "seed": 7
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 3,
+   "noReal": 12,
+   "busy3": 61,
+   "maxActive": 20,
+   "firstMission": 20,
+   "firstRush": 20,
+   "delivered": 0,
+   "blocked": 21,
+   "steps": 2701,
+   "issues": [
+    [
+     7,
+     "B1",
+     "dirty"
+    ],
+    [
+     14,
+     "A1",
+     "dirty"
+    ],
+    [
+     19,
+     "B2",
+     "dryer"
+    ],
+    [
+     23,
+     "C1",
+     "paper"
+    ],
+    [
+     29,
+     "R1",
+     "soap"
+    ],
+    [
+     35,
+     "F1",
+     "paper"
+    ],
+    [
+     37,
+     "A1",
+     "dryer"
+    ],
+    [
+     44,
+     "B1",
+     "leak"
+    ],
+    [
+     45,
+     "H1",
+     "paper"
+    ],
+    [
+     47,
+     "B1",
+     "bin"
+    ],
+    [
+     49,
+     "A2",
+     "dirty"
+    ],
+    [
+     53,
+     "B1",
+     "soap"
+    ],
+    [
+     54,
+     "C1",
+     "dryer"
+    ],
+    [
+     60,
+     "C1",
+     "leak"
+    ],
+    [
+     62,
+     "R1",
+     "bin"
+    ],
+    [
+     65,
+     "A2",
+     "dryer"
+    ],
+    [
+     71,
+     "A2",
+     "paper"
+    ],
+    [
+     75,
+     "B1",
+     "dryer"
+    ],
+    [
+     76,
+     "B1",
+     "paper"
+    ],
+    [
+     78,
+     "R1",
+     "dryer"
+    ],
+    [
+     83,
+     "C1",
+     "bin"
+    ],
+    [
+     83,
+     "C1",
+     "soap"
+    ],
+    [
+     86,
+     "C1",
+     "dirty"
+    ]
+   ],
+   "timeline": [
+    0,
+    2,
+    3,
+    8,
+    2,
+    8,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 42,
+   "minSat": 43,
+   "dayScore": 370,
+   "done": 6,
+   "late": 0,
+   "pro": 1,
+   "missionsCreated": 26,
+   "stars": 0,
+   "seed": 8
+  },
+  {
+   "day": 7,
+   "profile": "expert",
+   "idle": 2,
+   "noReal": 11,
+   "busy3": 52,
+   "maxActive": 17,
+   "firstMission": 11,
+   "firstRush": 11,
+   "delivered": 0,
+   "blocked": 7,
+   "steps": 2701,
+   "issues": [
+    [
+     6,
+     "A1",
+     "paper"
+    ],
+    [
+     13,
+     "A2",
+     "dirty"
+    ],
+    [
+     17,
+     "F1",
+     "dirty"
+    ],
+    [
+     24,
+     "H1",
+     "soap"
+    ],
+    [
+     28,
+     "A1",
+     "dryer"
+    ],
+    [
+     35,
+     "B2",
+     "dirty"
+    ],
+    [
+     37,
+     "A2",
+     "leak"
+    ],
+    [
+     39,
+     "C1",
+     "soap"
+    ],
+    [
+     44,
+     "B1",
+     "bin"
+    ],
+    [
+     47,
+     "B1",
+     "soap"
+    ],
+    [
+     50,
+     "F1",
+     "dirty"
+    ],
+    [
+     55,
+     "A2",
+     "dirty"
+    ],
+    [
+     59,
+     "R1",
+     "paper"
+    ],
+    [
+     65,
+     "A2",
+     "dryer"
+    ],
+    [
+     71,
+     "F1",
+     "soap"
+    ],
+    [
+     73,
+     "B1",
+     "dirty"
+    ],
+    [
+     74,
+     "B1",
+     "leak"
+    ],
+    [
+     76,
+     "F1",
+     "paper"
+    ],
+    [
+     80,
+     "H1",
+     "dirty"
+    ],
+    [
+     81,
+     "C1",
+     "bin"
+    ],
+    [
+     81,
+     "C1",
+     "dirty"
+    ],
+    [
+     85,
+     "C1",
+     "leak"
+    ],
+    [
+     85,
+     "C1",
+     "paper"
+    ],
+    [
+     85,
+     "C1",
+     "dryer"
+    ],
+    [
+     85,
+     "B1",
+     "paper"
+    ]
+   ],
+   "timeline": [
+    1,
+    3,
+    5,
+    0,
+    5,
+    10,
+    0,
+    0
+   ],
+   "realSeconds": 90,
+   "outcome": "sum",
+   "overAt": null,
+   "sat": 45,
+   "minSat": 50,
+   "dayScore": 1110,
+   "done": 9,
+   "late": 0,
+   "pro": 2,
+   "missionsCreated": 27,
+   "stars": 0,
+   "seed": 9
+  }
+ ],
+ "errors": []
+}
