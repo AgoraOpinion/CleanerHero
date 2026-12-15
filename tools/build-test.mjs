@@ -30,7 +30,7 @@ function subRe(html, re, to, expected) {
 for (const [lang, dir] of Object.entries(LANGS)) {
   let h = readFileSync(join(ROOT, dir, 'index.html'), 'utf8');
   h = subRe(h, /<script defer src="https:\/\/cloud\.umami\.is\/script\.js"[^>]*><\/script>\n/g, '', 1);
-  h = sub(h, '<link rel="canonical"', '<meta name="robots" content="noindex, nofollow">\n<link rel="canonical"', 1);
+  h = sub(h, '<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, nofollow">', 1);
   h = sub(h, "LPATH={en:'/',fr:'/fr/',de:'/de/',es:'/es/'}", "LPATH={en:'/test/',fr:'/test/fr/',de:'/test/de/',es:'/test/es/'}", 1);
   h = subRe(h, /(['"])ch_(best|mute|seen|lang)\1/g, (m, q, k) => q + 'cht_' + k + q, 9);
   h = sub(h, '\n</body>', '\n<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#ffd23f;color:#1b1446;font:700 12px/1.4 sans-serif;padding:2px 8px;border-radius:6px;pointer-events:none">TEST</div>\n</body>', 1);
