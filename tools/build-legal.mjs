@@ -39,9 +39,9 @@ const T = {
     data: [
       'Airport Cleaner Hero se joue sans inscription et ne dépose aucun cookie. L’inscription au tableau des héros est facultative.',
       'Vos préférences (langue, son) et votre record sont enregistrés uniquement dans votre navigateur. Les scores de vos parties, eux, sont envoyés au tableau des héros, comme expliqué ci-dessous.',
-      `Tableau des héros : à la fin de chaque journée, le score de la partie est envoyé avec un identifiant aléatoire créé dans votre navigateur, sans donnée personnelle, pour situer votre score par rapport aux autres joueurs. Si vous vous inscrivez, votre prénom, le nom de votre entreprise et votre pays sont enregistrés avec votre score et affichés publiquement dans le tableau. Ces données sont conservées dans un tableur Google (Google Workspace) géré par Taqt, jusqu’à la fermeture du tableau des héros. Pour les faire modifier ou retirer, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>.`,
+      `Tableau des héros : à la fin de chaque journée, le score de la partie est envoyé avec un identifiant aléatoire créé dans votre navigateur, sans donnée personnelle, pour situer votre score par rapport aux autres joueurs. Si vous vous inscrivez, votre prénom, le nom de votre entreprise et votre pays sont enregistrés avec votre score et affichés publiquement dans le tableau. Ces données sont conservées dans un tableur Google (Google Workspace) géré par Taqt, jusqu’à la fermeture du tableau des héros. Pour les faire modifier ou retirer, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>.`,
       'La fréquentation est mesurée avec <a href="https://umami.is">Umami</a>, un outil sans cookie qui ne produit que des statistiques anonymes et agrégées.',
-      'Le site est servi par GitHub Pages : comme tout hébergeur, ce service reçoit votre adresse IP pour afficher la page.',
+      'Le site est servi par GitHub Pages : comme tout hébergeur, ce service reçoit votre adresse IP pour afficher la page.',
       `Pour toute question ou pour exercer vos droits, écrivez à <a href="mailto:${CO.email}">${CO.email}</a>. Voir aussi la <a href="${PRIVACY}">politique de confidentialité de Taqt</a>.`,
     ],
     ip: 'Le jeu Airport Cleaner Hero, ses textes, graphismes et musiques, ainsi que les marques Taqt et TaqtOne, sont la propriété de Taqt. Toute reproduction sans autorisation est interdite.',

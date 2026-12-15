@@ -128,7 +128,8 @@
     const startScore = G.score;
     const m = { day: day + 1, profile, idle: 0, noReal: 0, busy3: 0, maxActive: 0, firstMission: null, firstRush: null, delivered: 0, blocked: 0, steps: 0 };
     const uid0 = G.uid;
-    const seen = new Set();
+    const seen = new Set(), seenIs = new Set();
+    m.issues = []; // problèmes apparus : [seconde, sanitaire, type]
     m.timeline = new Array(8).fill(0); // missions réelles reçues par tranche de 15 s
     let t = 0;
     while (G.state === 'play' && t < 400) {
@@ -144,6 +145,7 @@
       if (m.firstMission === null && G.missions.some(x => !x.first && x.type !== 'round')) m.firstMission = t;
       if (m.firstRush === null && act >= 2) m.firstRush = t;
       if (G.wait) m.blocked += dt;
+      for (const w of WCS) for (const ty in w.is) { const is = w.is[ty]; if (!seenIs.has(is)) { seenIs.add(is); m.issues.push([Math.round(t), w.id, ty]); } }
       for (const x of G.missions) if (x.type !== 'round' && !x.first && !seen.has(x.id)) { seen.add(x.id); m.timeline[Math.min(7, Math.floor(t / 15))]++; }
     }
     m.realSeconds = Math.round(t);
