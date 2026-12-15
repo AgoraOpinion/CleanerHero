@@ -290,7 +290,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 #sum .stars{font-size:28px;letter-spacing:2px;margin:0;flex:none;white-space:nowrap}
 #sum .rows{margin-top:12px}
 #sum .rows div{padding:5px 0;font-size:14.5px}
-#sum .rows .tot{grid-column:1/-1;font-size:18px;padding-top:7px}
+#sum .rows .tot{font-size:18px;padding-top:7px}
 #sum .lb{margin-top:12px}
 #sum .tip{margin-top:12px;padding:9px 13px;font-size:13.5px;line-height:1.35}
 #sum .btnrow{margin-top:14px}
@@ -580,8 +580,8 @@ fr:{
  t_pending:'DEMANDES EN COURS',t_last:'DERNIERS PASSAGES',t_none:'aucune',s_supply:'Consomm.',s_clean:'Nettoy.',
  tq:'Êtes-vous satisfait de la propreté ?',taghere:'BADGEZ ICI',tovalidate:'{n} intervention(s) à valider',nothing:'Signalez votre passage',tagdone:'Passage enregistré à {h}',kbd:'Espace',
  lg_you:'Vous',lg_mission:'Mission',lg_svc:'Couloir de service',lg_wc:'Sanitaires',close:'Fermer',
- sumtitle:'{day} : fin de service',peak:'Pic d’affluence du jour : vers {h}, {zone}.',
- r_sat:'Satisfaction du jour',r_done:'Interventions validées',r_pts:'Points gagnés',r_bonus:'Bonus satisfaction',r_pen:'Missions non traitées ({n})',r_total:'Total de la semaine',
+ sumtitle:'{day} : fin de service',
+ r_pen:'Missions non traitées ({n})',r_total:'Total de la semaine',
  tiphead:'Sur le terrain, avec TaqtOne',next:'Passer à {day}',seefinal:'Voir mon résultat',
  tips:['La borne affiche l’heure des derniers passages : les usagers voient que l’entretien est suivi.','Les boutons sont sans contact : l’usager donne son avis en approchant le doigt, sans rien toucher.','Un badge en bas de la borne suffit à tracer un passage. Plus de feuille à signer derrière la porte.','Les demandes « Consommables » et « Nettoyage » remontent en temps réel : on intervient là où il faut, quand il faut.','Les smileys révèlent une insatisfaction avant la réclamation. On agit plus tôt.','Avec les retours du terrain, le nettoyage suit l’affluence réelle plutôt qu’un planning figé.','Les usagers peuvent aussi remercier l’équipe d’un geste. Un cœur, ça compte.'],
  weekdone:'Semaine terminée !',ptsunit:'points',finsat:'Satisfaction moyenne : {s} %',
@@ -629,8 +629,8 @@ en:{
  t_pending:'PENDING REQUESTS',t_last:'LAST CLEANINGS',t_none:'none',s_supply:'Supply',s_clean:'Clean.',
  tq:'Are you satisfied with the cleanliness?',taghere:'TAG HERE',tovalidate:'{n} job(s) to validate',nothing:'Record your visit',tagdone:'Visit recorded at {h}',kbd:'Space',
  lg_you:'You',lg_mission:'Task',lg_svc:'Service corridor',lg_wc:'Restrooms',close:'Close',
- sumtitle:'{day}: end of shift',peak:'Busiest moment today: around {h}, {zone}.',
- r_sat:'Satisfaction today',r_done:'Jobs validated',r_pts:'Points earned',r_bonus:'Satisfaction bonus',r_pen:'Unhandled tasks ({n})',r_total:'Week total',
+ sumtitle:'{day}: end of shift',
+ r_pen:'Unhandled tasks ({n})',r_total:'Week total',
  tiphead:'In the field, with TaqtOne',next:'Go to {day}',seefinal:'See my result',
  tips:['The device shows the time of the last cleanings: users can see the place is looked after.','Buttons are touch-free: users give feedback by bringing a finger close, without touching anything.','One tag at the bottom of the device records a visit. No more paper sheet behind the door.','“Supply” and “Cleaning” requests come in live: you act where it’s needed, when it’s needed.','Smileys reveal dissatisfaction before the complaint arrives. You act sooner.','With feedback from the field, cleaning follows real traffic instead of a fixed schedule.','Users can also thank the team with one gesture. A heart goes a long way.'],
  weekdone:'Week complete!',ptsunit:'points',finsat:'Average satisfaction: {s}%',
@@ -678,8 +678,8 @@ de:{
  t_pending:'OFFENE ANFRAGEN',t_last:'LETZTE EINSÄTZE',t_none:'keine',s_supply:'Material',s_clean:'Reinig.',
  tq:'Sind Sie mit der Sauberkeit zufrieden?',taghere:'HIER BADGEN',tovalidate:'{n} Einsatz/Einsätze zu bestätigen',nothing:'Rundgang erfassen',tagdone:'Einsatz erfasst um {h}',kbd:'Leertaste',
  lg_you:'Sie',lg_mission:'Auftrag',lg_svc:'Servicegang',lg_wc:'Toiletten',close:'Schließen',
- sumtitle:'{day}: Schichtende',peak:'Größter Andrang heute: gegen {h}, {zone}.',
- r_sat:'Zufriedenheit heute',r_done:'Bestätigte Einsätze',r_pts:'Erzielte Punkte',r_bonus:'Zufriedenheitsbonus',r_pen:'Unerledigte Aufträge ({n})',r_total:'Wochensumme',
+ sumtitle:'{day}: Schichtende',
+ r_pen:'Unerledigte Aufträge ({n})',r_total:'Wochensumme',
  tiphead:'Im Einsatz, mit TaqtOne',next:'Weiter zu {day}',seefinal:'Mein Ergebnis ansehen',
  tips:['Das Gerät zeigt die Uhrzeit der letzten Reinigungen: Nutzer sehen, dass sich jemand kümmert.','Die Tasten sind berührungslos: Feedback geben, ohne etwas anzufassen.','Ein Badge unten am Gerät genügt, um einen Einsatz zu erfassen. Keine Papierliste mehr hinter der Tür.','Anfragen „Verbrauchsmaterial“ und „Reinigung“ kommen in Echtzeit an: Man handelt dort, wo es nötig ist.','Smileys zeigen Unzufriedenheit, bevor die Beschwerde kommt. Man reagiert früher.','Mit Rückmeldungen vom Ort folgt die Reinigung dem tatsächlichen Andrang statt einem starren Plan.','Nutzer können dem Team auch mit einer Geste danken. Ein Herz zählt.'],
  weekdone:'Woche geschafft!',ptsunit:'Punkte',finsat:'Durchschnittliche Zufriedenheit: {s} %',
@@ -727,8 +727,8 @@ es:{
  t_pending:'SOLICITUDES ABIERTAS',t_last:'ÚLTIMOS PASOS',t_none:'ninguna',s_supply:'Consum.',s_clean:'Limp.',
  tq:'¿Está satisfecho con la limpieza?',taghere:'FICHE AQUÍ',tovalidate:'{n} intervención(es) por validar',nothing:'Registra tu paso',tagdone:'Paso registrado a las {h}',kbd:'Espacio',
  lg_you:'Tú',lg_mission:'Misión',lg_svc:'Pasillo de servicio',lg_wc:'Aseos',close:'Cerrar',
- sumtitle:'{day}: fin del turno',peak:'Mayor afluencia de hoy: hacia las {h}, {zone}.',
- r_sat:'Satisfacción del día',r_done:'Intervenciones validadas',r_pts:'Puntos ganados',r_bonus:'Bonus de satisfacción',r_pen:'Misiones sin atender ({n})',r_total:'Total de la semana',
+ sumtitle:'{day}: fin del turno',
+ r_pen:'Misiones sin atender ({n})',r_total:'Total de la semana',
  tiphead:'Sobre el terreno, con TaqtOne',next:'Pasar al {day}',seefinal:'Ver mi resultado',
  tips:['El dispositivo muestra la hora de los últimos pasos: los usuarios ven que el mantenimiento se sigue.','Los botones son sin contacto: el usuario opina acercando el dedo, sin tocar nada.','Basta con fichar en la parte inferior para registrar un paso. Se acabó la hoja de firmas tras la puerta.','Las solicitudes «Consumibles» y «Limpieza» llegan en tiempo real: se actúa donde hace falta, cuando hace falta.','Las caritas revelan la insatisfacción antes de la queja. Se actúa antes.','Con los datos del terreno, la limpieza sigue la afluencia real y no un horario fijo.','Los usuarios también pueden dar las gracias al equipo con un gesto. Un corazón cuenta.'],
  weekdone:'¡Semana terminada!',ptsunit:'puntos',finsat:'Satisfacción media: {s} %',
