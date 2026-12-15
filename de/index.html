@@ -265,12 +265,17 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 /* avec le podium, le logo et les marges se resserrent pour que tout tienne sur le premier écran */
 #title.withtop .logo{font-size:clamp(50px,min(13vw,15.5vh),130px)}#title.withtop .tagl{margin-top:clamp(12px,2.6vh,28px)}#title.withtop .playbtn{margin-top:clamp(12px,2.6vh,24px)}
 .tchal{margin:0;font-size:clamp(14px,2vw,16px);font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.6)}
-.ttop3{display:inline-block;margin-top:8px;padding:8px 16px 6px;border-radius:16px;background:rgba(20,16,50,.6);text-align:left}
-.ttop3 ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.ttop3 li{display:flex;gap:8px;align-items:baseline;font-size:14.5px;white-space:nowrap}
-.ttop3 li span{overflow:hidden;text-overflow:ellipsis;max-width:min(52vw,260px)}
-.ttop3 li b{margin-left:auto;padding-left:14px;font-variant-numeric:tabular-nums}
-.ttop3 button{background:none;border:0;color:#fff;font:inherit;font-size:13.5px;font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:4px 0 2px;cursor:pointer}
+.ttop.board{display:inline-block;width:min(400px,92vw);padding:12px 16px 8px;border-radius:20px;background:rgba(18,13,46,.78);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 30px rgba(0,0,0,.35);backdrop-filter:blur(6px)}
+.ttop.board .tchal{font-size:14px;text-shadow:none;opacity:.9}
+.ttop3 ol{list-style:none;margin:8px 0 0;padding:0;display:grid;text-align:left}
+.ttop3 li{display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:center;padding:6px 2px;border-top:1px solid rgba(255,255,255,.1);font-size:15px}
+.ttop3 li .md{font-size:18px;line-height:1}
+.ttop3 li .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800}
+.ttop3 li .nm small{font-weight:500;opacity:.7;margin-left:6px;font-size:13px}
+.ttop3 li b{font-variant-numeric:tabular-nums;font-weight:900;color:#ffd23f}
+.ttop3 button{background:none;border:0;color:#fff;font:inherit;font-size:13.5px;font-weight:700;padding:6px 0 2px;cursor:pointer;opacity:.9}
+.ttop3 button:hover{opacity:1;text-decoration:underline}
+.cc{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.04em;padding:1px 4px;border-radius:4px;border:1px solid currentColor;opacity:.75;vertical-align:1px;margin-left:5px;font-style:normal}
 /* bilan de la journée compact : l'inscription au tableau des héros doit se voir sans faire défiler */
 #sum .card{padding:20px 22px 18px}
 .sumhead{display:flex;align-items:center;justify-content:space-between;gap:12px}.sumhead h2{min-width:0}
@@ -301,6 +306,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .hsteps .mi svg{width:27px;height:27px}
 .hsteps b{display:block;font-size:16px;font-weight:800}
 .hsteps span{font-size:14.5px;color:var(--muted);line-height:1.35}
+/* Comment jouer : sur grand écran, étapes en 2 colonnes pour tout voir sans faire défiler */
+.hbonus{margin:12px 0 0;padding:8px 12px;border-radius:12px;background:color-mix(in srgb,#ffd23f 22%,transparent);font-size:14px;font-weight:600;line-height:1.35}
+.hctrl{display:grid;gap:8px;margin-top:10px}.hctrl .ctrl{margin:0}
+@media (min-width:720px){#how .card{width:min(800px,100%)}.hsteps{grid-template-columns:1fr 1fr;gap:12px 22px}.hsteps li{grid-template-columns:46px 1fr;align-items:start}.hsteps .mi{width:46px;height:46px}.hsteps .mi svg{width:24px;height:24px}.hctrl{grid-template-columns:1.6fr 1fr}}
+@media (max-width:719px){.hsteps{gap:9px}.hsteps li{grid-template-columns:42px 1fr;gap:10px}.hsteps .mi{width:42px;height:42px}.hsteps .mi svg{width:22px;height:22px}.hsteps b{font-size:15px}.hsteps span{font-size:13.5px}.hbonus{font-size:13.5px}.hctrl .ctrl{font-size:13.5px;padding:9px 12px}#how .card{padding:20px 20px 18px}}
+@media (max-height:640px){.hsteps{gap:8px}.hsteps span{font-size:13.5px}.hctrl .ctrl{font-size:13px}#how .card{padding:18px 22px 16px}}
 .ctrl{margin:14px 0 0;padding:11px 14px;border-radius:14px;background:color-mix(in srgb,var(--magenta) 10%,transparent);font-size:14.5px;line-height:1.4;font-weight:500}
 
 #mapov{background:rgba(14,10,40,.86);align-items:center;justify-content:center;padding:12px;flex-direction:column;gap:10px}
@@ -392,7 +403,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
       <button class="howbtn" id="howbtn" type="button" data-i="howto">So wird gespielt</button>
       <div class="ttop" id="ttop" hidden>
         <p class="tchal" data-i="lb_chal">Fordern Sie Ihre Kollegen und andere Länder auf der Heldentafel heraus!</p>
-        <div class="ttop3" id="ttop3" hidden><ol id="ttop3l"></ol><button type="button" id="ttopsee" data-i="lb_see">Tafel ansehen</button></div>
+        <div class="ttop3" id="ttop3" hidden><ol id="ttop3l"></ol><button type="button" id="ttopsee"><span data-i="lb_see">Tafel ansehen</span> →</button></div>
       </div>
     </div>
     <div class="tfoot"><span data-i="byline">Ein Serious Game von</span><img alt="Taqt" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FscXVlXzIiIGRhdGEtbmFtZT0iQ2FscXVlIDIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHZpZXdCb3g9IjAgMCAxMjIxIDU0Ny4zOSI+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbDogI2ZmZjsKICAgICAgfQoKICAgICAgLmNscy0xLCAuY2xzLTIsIC5jbHMtMyB7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAwcHg7CiAgICAgIH0KCiAgICAgIC5jbHMtMiB7CiAgICAgICAgZmlsbDogdXJsKCNEw6lncmFkw6lfc2Fuc19ub21fMi0yKTsKICAgICAgfQoKICAgICAgLmNscy0zIHsKICAgICAgICBmaWxsOiB1cmwoI0TDqWdyYWTDqV9zYW5zX25vbV8yKTsKICAgICAgfQogICAgPC9zdHlsZT4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iRMOpZ3JhZMOpX3NhbnNfbm9tXzIiIGRhdGEtbmFtZT0iRMOpZ3JhZMOpIHNhbnMgbm9tIDIiIHgxPSIxMDE0Ljc3IiB5MT0iNDQxLjY3IiB4Mj0iMTM2NS41NiIgeTI9IjQ0MS42NyIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDU0Ni45NCkgc2NhbGUoMSAtMSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjA2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjA2IiBzdG9wLWNvbG9yPSIjZWMwMDZlIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjQyIiBzdG9wLWNvbG9yPSIjODgwMDk2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiMzZjAwYjMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuOSIgc3RvcC1jb2xvcj0iIzExMDBjNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMGMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IkTDqWdyYWTDqV9zYW5zX25vbV8yLTIiIGRhdGEtbmFtZT0iRMOpZ3JhZMOpIHNhbnMgbm9tIDIiIHkxPSIzOTkuNTYiIHgyPSIxMzY1LjU2IiB5Mj0iMzk5LjU2IiB4bGluazpocmVmPSIjRMOpZ3JhZMOpX3NhbnNfbm9tXzIiLz4KICA8L2RlZnM+CiAgPGcgaWQ9IkNhbHF1ZV8xLTIiIGRhdGEtbmFtZT0iQ2FscXVlIDEiPgogICAgPGcgaWQ9IlRhcXQiPgogICAgICA8cG9seWdvbiBjbGFzcz0iY2xzLTEiIHBvaW50cz0iMzAzLjg2IDQyLjE3IDAgNDIuMTcgMCA4NC4yMiAxMjUuNDcgODQuMjIgMTI1LjQ3IDQyOC4zOCAxNzguMzkgNDI4LjM4IDE3OC4zOSA4NC4yMiAzMDMuODYgODQuMjIgMzAzLjg2IDQyLjE3Ii8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0ibTQ3OS4yLDM4MS4wM3YtMTMzLjI0Yy4wMy0xMS4yMy0yLjEzLTIyLjM1LTYuMzQtMzIuNzYtNC4zNC0xMC42Mi0xMS4wMy0yMC4xMy0xOS41Ni0yNy44MS04LjgyLTguMDctMjAuMTItMTQuNDktMzMuODktMTkuMjZzLTMwLjIxLTcuMTUtNDkuMzItNy4xNmMtMTguNzguMDctMzcuNDEsMy4zMi01NS4xLDkuNi0xNy45OCw2LjE2LTM0LjUsMTUuOTYtNDguNTIsMjguNzlsMjkuNzksMzAuNzFjNC40MS0zLjI2LDkuMDEtNi43MSwxMy44LTEwLjM1LDQuOTctMy43NSwxMC4zNC02Ljk0LDE2LTkuNTIsNi4zLTIuODcsMTIuODYtNS4xNSwxOS41OS02LjgxLDguMjItMS45MywxNi42NS0yLjg1LDI1LjEtMi43MywxMC42NywwLDE5Ljg2LDEuNTYsMjcuNTksNC42OSw3LjI2LDIuODIsMTMuODMsNy4xNCwxOS4zLDEyLjY4LDUuMDMsNS4xMyw4Ljk3LDExLjIzLDExLjU5LDE3LjkyLDIuNTIsNi4zMiwzLjgzLDEzLjA1LDMuODcsMTkuODV2MTFoLTM2LjM4Yy0xOC43Ny0uMDktMzcuNTEsMS40Ny01Niw0LjY3LTE3LjQ3LDMuMTEtMzIuNzMsOC4yNC00NS43OCwxNS4zOHMtMjMuMzMsMTYuNC0zMC44NiwyNy43OWMtNy41NCwxMS4zMy0xMS4zMSwyNS40My0xMS4zLDQyLjMsMCwxMi44MiwyLjM5LDI0LjA4LDcuMTYsMzMuNzgsNC42Miw5LjUxLDExLjMxLDE3Ljg2LDE5LjU4LDI0LjQ1LDguNjIsNi43NywxOC40NywxMS44MSwyOSwxNC44NCwxMS4yOCwzLjMyLDIyLjk5LDQuOTksMzQuNzUsNC45NCwxOS44NSwwLDM3LjMyLTMuNDgsNTIuMzktMTAuNDQsMTUuMDctNi45NiwyOC4xMy0xOC44NiwzOS4xNi0zNS43MWgxLjFjMCwxMy4yNi41NSwyNi41MiwxLjY1LDM5Ljc3aDQzLjg3Yy0uNzMtNi45Ni0xLjI4LTE0LjI5LTEuNjUtMjJzLS41Ny0xNi4xNi0uNTktMjUuMzdabS00Ni4wNy02MS42NWMtLjA0LDktMS4zNCwxNy45NS0zLjg3LDI2LjU5LTIuNTUsOC45MS02Ljg3LDE3LjIyLTEyLjcsMjQuNDItNi4yOCw3LjYyLTE0LjIxLDEzLjcxLTIzLjE5LDE3LjgyLTkuNTcsNC41Ny0yMS4xNiw2Ljg1LTM0Ljc4LDYuODUtMTcuMywwLTMxLjAxLTMuMjktNDEuMTMtOS44N3MtMTUuMTgtMTcuMzctMTUuMTktMzIuMzZjMC0xMC4yMywzLjIyLTE4LjY0LDkuNjctMjUuMjNzMTQuNzMtMTEuNywyNC44NC0xNS4zNWMxMC44OS0zLjgzLDIyLjItNi4zMiwzMy42OS03LjQxLDEyLjAxLTEuMjYsMjQuMDgtMS45LDM2LjE2LTEuOTJoMjYuNTF2MTYuNDZaIi8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0ibTc1Ny44MywyMDQuODFoLTEuNTZjLTkuNTYtMTMuOTQtMjIuNy0yNC43Ni0zOS40My0zMi40NS0xNi4xMy03LjU4LTMzLjczLTExLjUyLTUxLjU1LTExLjU2LTIwLjIxLDAtMzguNSwzLjQ4LTU0Ljg2LDEwLjQ1LTE1Ljg3LDYuNjQtMzAuMTYsMTYuNTgtNDEuOSwyOS4xNi0xMS43MSwxMi42OC0yMC43OSwyNy41NC0yNi43NCw0My43NC02LjMyLDE3LjE3LTkuNDcsMzUuMzQtOS4zMiw1My42My0uMTcsMTguNDgsMy4wMSwzNi44Myw5LjM3LDU0LjE4LDUuODgsMTYuMTUsMTQuOTYsMzAuOTUsMjYuNjksNDMuNTEsMTEuODIsMTIuNDMsMjYuMTEsMjIuMjUsNDEuOTQsMjguODQsMTYuMzYsNi45NiwzNC42NSwxMC40NCw1NC44NiwxMC40NSwxOC4zMS4wOSwzNi40LTMuOTUsNTIuOTMtMTEuODMsMTYuNTQtNy44OCwyOS4yMS0xOC42MSwzOC0zMi4xOGgxLjU2djE1Ni42NGg0OVYxNjguNDdoLTQ5djM2LjM0Wm0tNi41MywxMjkuNjZjLTMuNjksMTAuNjEtOS41LDIwLjM2LTE3LjA5LDI4LjY1LTcuNTksOC4wNy0xNi43OSwxNC40NS0yNywxOC43NC0xMC42Nyw0LjU5LTIyLjYxLDYuODgtMzUuODMsNi44OHMtMjUuMTctMi4yOS0zNS44NC02Ljg4Yy0xMC4yMS00LjI5LTE5LjQxLTEwLjY3LTI3LTE4Ljc0LTcuNi04LjI5LTEzLjQyLTE4LjA0LTE3LjEzLTI4LjY1LTguMDgtMjMuNzYtOC4wOC00OS41MiwwLTczLjI4LDMuNjgtMTAuNjMsOS40OC0yMC40MSwxNy4wNi0yOC43Miw3LjU5LTguMDYsMTYuNzktMTQuNDQsMjctMTguNzMsMTAuNjctNC41OSwyMi42MS02Ljg5LDM1Ljg0LTYuODlzMjUuMTcsMi4zLDM1LjgzLDYuODljMTAuMjEsNC4yOSwxOS40MSwxMC42NywyNywxOC43Myw3LjU5LDguMjksMTMuNCwxOC4wNCwxNy4wOSwyOC42NSw4LjA5LDIzLjc2LDguMDksNDkuNTIsMCw3My4yOGwuMDcuMDdaIi8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0ibTEwMTAuNDcsMzgxLjg0Yy00LjgyLDIuNTEtMTAsNC4yNy0xNS4zNiw1LjItNS45OCwxLjA4LTEyLjA0LDEuNjMtMTguMTIsMS42NS05LjUzLDAtMTYuNzctMS43NC0yMS43MS01LjIzLTQuOTItMy40My04Ljc0LTguMjEtMTEtMTMuNzYtLjY4LTEuNjMtMS4yNy0zLjMtMS43Ni01LTEuMzUtNC42My0yLjE0LTkuNDEtMi4zNS0xNC4yMy0uMzctNy4xNi0uNTYtMTQuNDEtLjU1LTIxLjc1di0xMTguNDJoNzAuODV2LTQxLjgzaC03MC44NXYtODQuMjVoLTQ5LjV2OC40OGgwdjc1Ljc3aC00OC4wOHY0MS44N2g0OC4wOHYxMzUuODRjMCwxMC42Ny40NiwyMS4yMSwxLjM3LDMxLjY0LjIxLDIuNC41NSw0Ljc5LDEsNy4xNiwxLjM1LDcuNDYsMy45OSwxNC42Myw3LjgsMjEuMTgsNC45NCw4LjQ0LDEyLjYzLDE1LjMyLDIzLjA4LDIwLjYzLDEwLjQ1LDUuMzEsMjUuMiw3Ljk4LDQ0LjI2LDgsNy4yNy0uMTgsMTQuNTEtLjgzLDIxLjctMS45Miw4LjUxLTEuMTcsMTUuNTEtMy4yMSwyMS4xNC02LC41NS0uMjcsMS4xNi0uNTEsMS42OC0uODF2LTQ1Yy0uNTUuMjMtMS4xMi40OS0xLjY4Ljc4WiIvPgogICAgPC9nPgogICAgPGcgaWQ9Ik9uZGUiPgogICAgICA8cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Im0xMDEwLjQ3LDB2NDIuMTFjOTAuMjksMCwxNjguNDMsNzEuNjYsMTY4LjQzLDE2OC40M2g0Mi4xYzAtMTE1LjcyLTkyLjg5LTIxMC4wMi0yMTAuNTMtMjEwLjU0WiIvPgogICAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Im0xMDEwLjQ3LDg0LjIydjQyLjFjNDYuNDYsMCw4NC40OCwzOCw4NC4yMSw4NC4yMmg0Mi4xMWMuMTQtNjkuNjMtNTYuMTktMTI2LjE4LTEyNS44Mi0xMjYuMzItLjE3LDAtLjMzLDAtLjUsMFoiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPg=="><span class="best" id="best"></span><a class="more" href="#about" data-i="more">Das Spiel im Überblick</a></div>
@@ -433,8 +444,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
     <div class="card">
       <h2 data-i="howto">So wird gespielt</h2>
       <ol class="hsteps" id="hsteps"></ol>
-      <p class="ctrl" id="ctrltxt"></p>
-      <p class="ctrl" id="ruletxt" style="margin-top:8px;background:color-mix(in srgb,var(--bad) 12%,transparent)"></p>
+      <p class="hbonus" data-i="hbonus">Bonus: Beheben Sie dabei gleich, was bald fehlt, bevor jemand danach fragt. Das bringt Punkte.</p>
+      <div class="hctrl"><p class="ctrl" id="ctrltxt"></p>
+      <p class="ctrl" id="ruletxt" style="background:color-mix(in srgb,var(--bad) 12%,transparent)"></p></div>
       <div class="btnrow"><button class="btn" id="howgo" type="button"></button></div>
     </div>
   </section>
@@ -524,6 +536,7 @@ const TOUCH=(window.matchMedia&&matchMedia('(pointer:coarse)').matches)||('ontou
    ===================================================================== */
 const I18N={
 fr:{
+ hbonus:'Bonus : réglez en passant ce qui commence à manquer, avant qu’on vous le demande. Ça rapporte des points.',
  lb_chal:'Défiez vos collègues et les autres pays au tableau des héros !',
  h_zone:'Consigne vague : faites le tour des sanitaires marqués d’un « ? » et regardez leurs bornes.',
  r_work:'Interventions',r_bonus2:'Bonus satisfaction ({s} %)',r_day:'Total de la journée',lb_loading:'Chargement du tableau…',
@@ -534,7 +547,7 @@ fr:{
  name:'Français',tagline:'Le bon sanitaire, au bon moment.',play:'JOUER',howto:'Comment jouer',byline:'Un serious game',best:'Record : {n}',
  h1t:'Recevez vos missions',h1d:'Votre manager vous les donne en salle de pause, ou vient à votre rencontre.',
  h2t:'Foncez au bon sanitaire',h2d:'Suivez la flèche. Les couloirs de service hachurés sont des raccourcis réservés au personnel.',
- h3t:'Réglez le problème',h3d:'Arrêtez-vous à côté du cercle rose : votre agent intervient tout seul. Trop de monde ? Il faut attendre. Astuce : en passant, réglez aussi ce qui commence à manquer, sans attendre qu’on vous le demande. Ça rapporte des points.',
+ h3t:'Réglez le problème',h3d:'Arrêtez-vous à côté du cercle rose : votre agent intervient tout seul. Trop de monde ? Il faut attendre.',
  h4t:'Badgez la borne TaqtOne',h4d:'Placez-vous devant la borne à l’entrée et badgez pour valider. Plus vous êtes rapide, plus ça rapporte.',
  c_touch:'Pour avancer : posez le pouce n’importe où sur l’écran et faites-le glisser dans la direction voulue.',
  c_kb:'Pour avancer : flèches du clavier ou ZQSD, ou maintenez le clic de la souris : l’agent va vers le curseur. Badger : Espace. Plan : M.',
@@ -572,6 +585,7 @@ fr:{
  h_mgr:'Approchez-vous de votre manager pour recevoir vos missions.',h_go:'Suivez la flèche jusqu’au sanitaire indiqué.',h_find:'Arrêtez-vous à côté du cercle rose pour intervenir.',h_badge:'Sortez et placez-vous devant la borne TaqtOne pour badger.',h_tag:'Badgez en bas de la borne pour valider votre passage.',h_idle:'Plus de mission : passez en salle de pause prendre vos instructions.'
 },
 en:{
+ hbonus:'Bonus: while you are there, fix whatever is running low before anyone asks. It earns you points.',
  lb_chal:'Take on your colleagues and other countries on the heroes board!',
  h_zone:'Vague request: check the restrooms marked with a “?” and look at their devices.',
  r_work:'Jobs done',r_bonus2:'Satisfaction bonus ({s}%)',r_day:'Day total',lb_loading:'Loading the board…',
@@ -582,7 +596,7 @@ en:{
  name:'English',tagline:'The right restroom, at the right time.',play:'PLAY',howto:'How to play',byline:'A serious game by',best:'Best: {n}',
  h1t:'Get your tasks',h1d:'Your manager hands them out in the break room, or comes to find you.',
  h2t:'Rush to the right restroom',h2d:'Follow the arrow. Hatched service corridors are staff-only shortcuts.',
- h3t:'Fix the problem',h3d:'Stop next to the pink circle: your cleaner gets to work. Too crowded? You have to wait. Tip: while you are there, also fix whatever is running low before anyone asks. It earns you points.',
+ h3t:'Fix the problem',h3d:'Stop next to the pink circle: your cleaner gets to work. Too crowded? You have to wait.',
  h4t:'Tag the TaqtOne device',h4d:'Stand in front of the device at the entrance and tag to validate. The faster you are, the more you score.',
  c_touch:'To move: put your thumb anywhere on the screen and drag it in the direction you want.',
  c_kb:'To move: arrow keys or WASD, or hold the mouse button: your cleaner walks towards the pointer. Tag: Space. Map: M.',
@@ -620,6 +634,7 @@ en:{
  h_mgr:'Walk up to your manager to get your tasks.',h_go:'Follow the arrow to the restroom.',h_find:'Stop next to the pink circle to fix it.',h_badge:'Go out and stand in front of the TaqtOne device to tag.',h_tag:'Tag the bottom of the device to validate your visit.',h_idle:'No task left: go to the break room for your instructions.'
 },
 de:{
+ hbonus:'Bonus: Beheben Sie dabei gleich, was bald fehlt, bevor jemand danach fragt. Das bringt Punkte.',
  lb_chal:'Fordern Sie Ihre Kollegen und andere Länder auf der Heldentafel heraus!',
  h_zone:'Vager Auftrag: Prüfen Sie die mit „?“ markierten Toiletten und schauen Sie auf deren Geräte.',
  r_work:'Einsätze',r_bonus2:'Zufriedenheitsbonus ({s} %)',r_day:'Tagessumme',lb_loading:'Tafel wird geladen…',
@@ -630,7 +645,7 @@ de:{
  name:'Deutsch',tagline:'Die richtige Toilette, zur richtigen Zeit.',play:'SPIELEN',howto:'So wird gespielt',byline:'Ein Serious Game von',best:'Rekord: {n}',
  h1t:'Aufträge abholen',h1d:'Ihr Vorgesetzter gibt sie Ihnen im Pausenraum oder kommt Ihnen entgegen.',
  h2t:'Zur richtigen Toilette',h2d:'Folgen Sie dem Pfeil. Schraffierte Servicegänge sind Abkürzungen nur für Personal.',
- h3t:'Problem beheben',h3d:'Bleiben Sie neben dem rosa Kreis stehen: Ihre Reinigungskraft legt los. Zu voll? Dann heißt es warten. Tipp: Beheben Sie dabei auch gleich, was bald fehlt, bevor jemand danach fragt. Das bringt Punkte.',
+ h3t:'Problem beheben',h3d:'Bleiben Sie neben dem rosa Kreis stehen: Ihre Reinigungskraft legt los. Zu voll? Dann heißt es warten.',
  h4t:'Am TaqtOne-Gerät badgen',h4d:'Stellen Sie sich vor das Gerät am Eingang und badgen Sie. Je schneller, desto mehr Punkte.',
  c_touch:'Bewegen: Daumen irgendwo auf den Bildschirm legen und in die gewünschte Richtung ziehen.',
  c_kb:'Bewegen: Pfeiltasten oder WASD, oder Maustaste gedrückt halten: Ihre Reinigungskraft läuft zum Mauszeiger. Badgen: Leertaste. Plan: M.',
@@ -668,6 +683,7 @@ de:{
  h_mgr:'Gehen Sie zu Ihrem Vorgesetzten, um Ihre Aufträge zu erhalten.',h_go:'Folgen Sie dem Pfeil zur Toilette.',h_find:'Bleiben Sie neben dem rosa Kreis stehen.',h_badge:'Gehen Sie hinaus und stellen Sie sich vor das TaqtOne-Gerät.',h_tag:'Badgen Sie unten am Gerät, um Ihren Einsatz zu bestätigen.',h_idle:'Kein Auftrag mehr: Holen Sie sich im Pausenraum Ihre Anweisungen.'
 },
 es:{
+ hbonus:'Bonus: de paso, resuelve lo que empieza a faltar, antes de que te lo pidan. Te da puntos.',
  lb_chal:'¡Reta a tus compañeros y a otros países en la clasificación de héroes!',
  h_zone:'Aviso impreciso: revisa los aseos marcados con «?» y mira sus dispositivos.',
  r_work:'Intervenciones',r_bonus2:'Bonus de satisfacción ({s} %)',r_day:'Total del día',lb_loading:'Cargando la clasificación…',
@@ -678,7 +694,7 @@ es:{
  name:'Español',tagline:'El aseo correcto, en el momento justo.',play:'JUGAR',howto:'Cómo se juega',byline:'Un serious game de',best:'Récord: {n}',
  h1t:'Recoge tus misiones',h1d:'Tu responsable te las da en la sala de descanso o sale a tu encuentro.',
  h2t:'Corre al aseo correcto',h2d:'Sigue la flecha. Los pasillos de servicio rayados son atajos solo para el personal.',
- h3t:'Resuelve el problema',h3d:'Detente junto al círculo rosa: tu agente se pone a trabajar. ¿Demasiada gente? Toca esperar. Truco: de paso, resuelve también lo que empieza a faltar, antes de que te lo pidan. Te da puntos.',
+ h3t:'Resuelve el problema',h3d:'Detente junto al círculo rosa: tu agente se pone a trabajar. ¿Demasiada gente? Toca esperar.',
  h4t:'Ficha en el TaqtOne',h4d:'Colócate delante del dispositivo de la entrada y ficha para validar. Cuanto más rápido, más puntos.',
  c_touch:'Para moverte: apoya el pulgar en cualquier punto de la pantalla y deslízalo hacia donde quieras ir.',
  c_kb:'Para moverte: flechas o WASD, o mantén pulsado el ratón: tu agente va hacia el cursor. Fichar: Espacio. Plano: M.',
@@ -1151,7 +1167,8 @@ function planIncidents(day){
   for(let i=0;i<n;i++)out.push(t0+(i+.1+Math.random()*.8)*span/n);
   return out;
 }
-const INC=[['spill',30],['paper',20],['soap',15],['bin',15],['dryer',12],['leak',8]];
+// part de chaque type d'incident isolé (en %) : les flaques, bien visibles, sont les plus fréquentes
+const INC=[['spill',40],['paper',18],['soap',12],['bin',12],['dryer',10],['leak',8]];
 function incident(){
   const calm=WCS.filter(w=>!Object.keys(w.is).length),pool=calm.length?calm:WCS,w=pool[(Math.random()*pool.length)|0];
   let r=Math.random()*100,k='spill';for(const x of INC){if(r<x[1]){k=x[0];break;}r-=x[1];}
@@ -1874,7 +1891,12 @@ function guessCountry(){
   for(const l of (navigator.languages||[navigator.language||''])){const m=/[-_]([A-Za-z]{2})$/.exec(l);if(m&&REGIONS.includes(m[1].toUpperCase()))return m[1].toUpperCase();}
   return '';
 }
-const flagOf=k=>k?String.fromCodePoint(...[...k].map(c=>0x1F1E6+c.charCodeAt(0)-65)):'';
+const flagEmoji=k=>k?String.fromCodePoint(...[...k].map(c=>0x1F1E6+c.charCodeAt(0)-65)):'';
+// Windows affiche les drapeaux sous forme de lettres : on le détecte en dessinant un drapeau et en cherchant de la couleur
+const FLAGS=(()=>{try{const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d',{willReadFrequently:true});x.font='20px sans-serif';x.textBaseline='top';x.fillStyle='#000';x.fillText('\u{1F1EB}\u{1F1F7}',0,0);const d=x.getImageData(0,0,24,24).data;for(let i=0;i<d.length;i+=4)if(d[i+3]>0&&(Math.abs(d[i]-d[i+1])>40||Math.abs(d[i+1]-d[i+2])>40))return true;}catch(e){}return false;})();
+const flagOf=k=>FLAGS?flagEmoji(k):'';
+// drapeau, ou à défaut code pays en pastille
+function flagEl(k){if(!k)return document.createTextNode('');if(FLAGS)return document.createTextNode(' '+flagEmoji(k));const s=el('i','cc',k);return s;}
 let regionNames=null;
 function countryName(k){if(!k)return '';try{regionNames=regionNames||new Intl.DisplayNames([lang],{type:'region'});return regionNames.of(k)||k;}catch(e){return k;}}
 function ordinal(n){if(lang==='fr')return n===1?'1er':n+'e';if(lang==='en'){const h=n%100,u=n%10;return n+((h>10&&h<14)?'th':u===1?'st':u===2?'nd':u===3?'rd':'th');}return String(n);}
@@ -1935,7 +1957,7 @@ function lbForm(ctx,onDone){
   const n=field(t('lb_name'),el('input'));n.maxLength=20;n.autocomplete='given-name';n.value=d.n;n.addEventListener('input',()=>{d.n=n.value;});
   const c=field(t('lb_company'),el('input'));c.maxLength=40;c.autocomplete='organization';c.value=d.c;c.addEventListener('input',()=>{d.c=c.value;});
   const k=field(t('lb_country'),el('select'));k.appendChild(el('option','','—')).value='';
-  REGIONS.map(x=>[x,countryName(x)]).sort((a,b)=>a[1].localeCompare(b[1],lang)).forEach(x=>{const o=el('option','',flagOf(x[0])+' '+x[1]);o.value=x[0];k.appendChild(o);});
+  REGIONS.map(x=>[x,countryName(x)]).sort((a,b)=>a[1].localeCompare(b[1],lang)).forEach(x=>{const o=el('option','',(FLAGS?flagEmoji(x[0])+' ':'')+x[1]);o.value=x[0];k.appendChild(o);});
   k.value=d.k;k.addEventListener('change',()=>{d.k=k.value;});
   const note=el('p','lbnote',t('lb_notice')+' ');const a=el('a','',t('lb_remove'));a.href=LEGAL[lang];a.target='_blank';a.rel='noopener';note.appendChild(a);f.appendChild(note);
   const err=el('p','lberr');f.appendChild(err);
@@ -1977,8 +1999,8 @@ function lbBoard(){
   const ol=$('lblist');ol.textContent='';$('lbbsub').textContent='';
   if(!j||!j.ok){$('lbbsub').textContent=t('lb_err');return;}
   const line=(i,main,sub,score,me)=>{const li=el('li',me?'me':'');li.appendChild(el('span','r',String(i+1)));const w=el('span','w',main);if(sub)w.appendChild(el('small','',sub));li.appendChild(w);li.appendChild(el('b','',Number(score).toLocaleString(lang)));ol.appendChild(li);};
-  if(LB.tab==='all')j.top.forEach((p,i)=>line(i,p.n||t('lb_anon'),[p.c,p.k?flagOf(p.k)+' '+countryName(p.k):''].filter(Boolean).join(' · '),p.s,j.me===i+1));
-  else (LB.tab==='co'?j.companies:j.countries).forEach((g,i)=>line(i,LB.tab==='ct'?flagOf(g.l)+' '+countryName(g.l):g.l,t('lb_team',{n:g.n}),g.s,false));
+  if(LB.tab==='all')j.top.forEach((p,i)=>line(i,p.n||t('lb_anon'),[p.c,p.k?(FLAGS?flagEmoji(p.k)+' ':'')+countryName(p.k):''].filter(Boolean).join(' · '),p.s,j.me===i+1));
+  else (LB.tab==='co'?j.companies:j.countries).forEach((g,i)=>line(i,LB.tab==='ct'?(FLAGS?flagEmoji(g.l)+' ':'')+countryName(g.l):g.l,t('lb_team',{n:g.n}),g.s,false));
   if(!ol.childNodes.length)$('lbbsub').textContent='—';
 }
 // Écran titre : phrase de défi, et podium dès que le tableau est ouvert au public
@@ -1988,9 +2010,9 @@ function lbTitle(){
   if(LB.titleT&&performance.now()-LB.titleT<30000)return;LB.titleT=performance.now();
   fetch(LB_URL+'?a=board&env='+LB_ENV+'&id='+LB.pid).then(r=>r.json()).then(j=>{
     LB.data=j;const ol=$('ttop3l');ol.textContent='';
-    if(!j.ok||!j.board||!j.top||!j.top.length){$('ttop3').hidden=true;$('title').classList.remove('withtop');return;}
-    j.top.slice(0,3).forEach((p,i)=>{const li=el('li');li.append(['🥇','🥈','🥉'][i]+' ',el('span','',(p.n||t('lb_anon'))+(p.c?' · '+p.c:'')+(p.k?' '+flagOf(p.k):'')),el('b','',Number(p.s).toLocaleString(lang)));ol.appendChild(li);});
-    $('ttop3').hidden=false;$('title').classList.add('withtop');
+    if(!j.ok||!j.board||!j.top||!j.top.length){$('ttop3').hidden=true;$('ttop').classList.remove('board');$('title').classList.remove('withtop');return;}
+    j.top.slice(0,3).forEach((p,i)=>{const li=el('li'),nm=el('span','nm',p.n||t('lb_anon'));if(p.c)nm.appendChild(el('small','',p.c));nm.appendChild(flagEl(p.k));li.append(el('span','md',['🥇','🥈','🥉'][i]),nm,el('b','',Number(p.s).toLocaleString(lang)));ol.appendChild(li);});
+    $('ttop3').hidden=false;$('ttop').classList.add('board');$('title').classList.add('withtop');
   }).catch(()=>{});
 }
 $('ttopsee').addEventListener('click',()=>{LB.tab='all';lbOpenBoard();});
