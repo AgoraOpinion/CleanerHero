@@ -260,6 +260,17 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .lbnote{font-size:12.5px;color:var(--muted);margin-top:9px!important}.lbnote a{color:inherit}
 .lberr{color:var(--bad);font-weight:700;font-size:13.5px}.lberr:empty{display:none}
 #board{z-index:7}
+/* bilan de la journée compact : l'inscription au tableau des héros doit se voir sans faire défiler */
+#sum .card{padding:20px 22px 18px}
+.sumhead{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+#sum .stars{font-size:30px;letter-spacing:3px;margin:0}
+#sum .rows{grid-template-columns:1fr 1fr;column-gap:22px;margin-top:10px}
+#sum .rows div{padding:5px 0;font-size:14.5px}
+#sum .rows .tot{grid-column:1/-1;font-size:18px;padding-top:7px}
+#sum .lb{margin-top:12px}
+#sum .tip{margin-top:12px;padding:9px 13px;font-size:13.5px;line-height:1.35}
+#sum .btnrow{margin-top:14px}
+@media (max-width:520px){#sum .rows{grid-template-columns:1fr}#sum .rows div{padding:4px 0}}
 .lb[hidden],#pausebtns[hidden]{display:none!important}
 .lbtabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
 .lbtabs button{border:0;border-radius:18px;padding:7px 14px;font:inherit;font-size:14.5px;font-weight:700;background:var(--line);color:var(--ink)}
@@ -412,8 +423,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 
   <section class="screen modal" id="sum">
     <div class="card">
-      <h2 id="sumtitle"></h2>
-      <div class="stars" id="sumstars"></div>
+      <div class="sumhead"><h2 id="sumtitle"></h2><div class="stars" id="sumstars"></div></div>
       <p class="sub" id="sumpeak"></p>
       <div class="rows" id="sumrows"></div>
       <div class="lb" id="sumlb" hidden></div>
@@ -504,7 +514,7 @@ fr:{
  name:'Français',tagline:'Le bon sanitaire, au bon moment.',play:'JOUER',howto:'Comment jouer',byline:'Un serious game',best:'Record : {n}',
  h1t:'Recevez vos missions',h1d:'Votre manager vous les donne en salle de pause, ou vient à votre rencontre.',
  h2t:'Foncez au bon sanitaire',h2d:'Suivez la flèche. Les couloirs de service hachurés sont des raccourcis réservés au personnel.',
- h3t:'Réglez le problème',h3d:'Arrêtez-vous à côté du cercle rose : votre agent intervient tout seul. Trop de monde ? Il faut attendre.',
+ h3t:'Réglez le problème',h3d:'Arrêtez-vous à côté du cercle rose : votre agent intervient tout seul. Trop de monde ? Il faut attendre. Astuce : en passant, réglez aussi ce qui commence à manquer, sans attendre qu’on vous le demande. Ça rapporte des points.',
  h4t:'Badgez la borne TaqtOne',h4d:'Placez-vous devant la borne à l’entrée et badgez pour valider. Plus vous êtes rapide, plus ça rapporte.',
  c_touch:'Pour avancer : posez le pouce n’importe où sur l’écran et faites-le glisser dans la direction voulue.',
  c_kb:'Pour avancer : flèches du clavier ou ZQSD, ou maintenez le clic de la souris : l’agent va vers le curseur. Badger : Espace. Plan : M.',
@@ -549,7 +559,7 @@ en:{
  name:'English',tagline:'The right restroom, at the right time.',play:'PLAY',howto:'How to play',byline:'A serious game by',best:'Best: {n}',
  h1t:'Get your tasks',h1d:'Your manager hands them out in the break room, or comes to find you.',
  h2t:'Rush to the right restroom',h2d:'Follow the arrow. Hatched service corridors are staff-only shortcuts.',
- h3t:'Fix the problem',h3d:'Stop next to the pink circle: your cleaner gets to work. Too crowded? You have to wait.',
+ h3t:'Fix the problem',h3d:'Stop next to the pink circle: your cleaner gets to work. Too crowded? You have to wait. Tip: while you are there, also fix whatever is running low before anyone asks. It earns you points.',
  h4t:'Tag the TaqtOne device',h4d:'Stand in front of the device at the entrance and tag to validate. The faster you are, the more you score.',
  c_touch:'To move: put your thumb anywhere on the screen and drag it in the direction you want.',
  c_kb:'To move: arrow keys or WASD, or hold the mouse button: your cleaner walks towards the pointer. Tag: Space. Map: M.',
@@ -594,7 +604,7 @@ de:{
  name:'Deutsch',tagline:'Die richtige Toilette, zur richtigen Zeit.',play:'SPIELEN',howto:'So wird gespielt',byline:'Ein Serious Game von',best:'Rekord: {n}',
  h1t:'Aufträge abholen',h1d:'Ihr Vorgesetzter gibt sie Ihnen im Pausenraum oder kommt Ihnen entgegen.',
  h2t:'Zur richtigen Toilette',h2d:'Folgen Sie dem Pfeil. Schraffierte Servicegänge sind Abkürzungen nur für Personal.',
- h3t:'Problem beheben',h3d:'Bleiben Sie neben dem rosa Kreis stehen: Ihre Reinigungskraft legt los. Zu voll? Dann heißt es warten.',
+ h3t:'Problem beheben',h3d:'Bleiben Sie neben dem rosa Kreis stehen: Ihre Reinigungskraft legt los. Zu voll? Dann heißt es warten. Tipp: Beheben Sie dabei auch gleich, was bald fehlt, bevor jemand danach fragt. Das bringt Punkte.',
  h4t:'Am TaqtOne-Gerät badgen',h4d:'Stellen Sie sich vor das Gerät am Eingang und badgen Sie. Je schneller, desto mehr Punkte.',
  c_touch:'Bewegen: Daumen irgendwo auf den Bildschirm legen und in die gewünschte Richtung ziehen.',
  c_kb:'Bewegen: Pfeiltasten oder WASD, oder Maustaste gedrückt halten: Ihre Reinigungskraft läuft zum Mauszeiger. Badgen: Leertaste. Plan: M.',
@@ -639,7 +649,7 @@ es:{
  name:'Español',tagline:'El aseo correcto, en el momento justo.',play:'JUGAR',howto:'Cómo se juega',byline:'Un serious game de',best:'Récord: {n}',
  h1t:'Recoge tus misiones',h1d:'Tu responsable te las da en la sala de descanso o sale a tu encuentro.',
  h2t:'Corre al aseo correcto',h2d:'Sigue la flecha. Los pasillos de servicio rayados son atajos solo para el personal.',
- h3t:'Resuelve el problema',h3d:'Detente junto al círculo rosa: tu agente se pone a trabajar. ¿Demasiada gente? Toca esperar.',
+ h3t:'Resuelve el problema',h3d:'Detente junto al círculo rosa: tu agente se pone a trabajar. ¿Demasiada gente? Toca esperar. Truco: de paso, resuelve también lo que empieza a faltar, antes de que te lo pidan. Te da puntos.',
  h4t:'Ficha en el TaqtOne',h4d:'Colócate delante del dispositivo de la entrada y ficha para validar. Cuanto más rápido, más puntos.',
  c_touch:'Para moverte: apoya el pulgar en cualquier punto de la pantalla y deslízalo hacia donde quieras ir.',
  c_kb:'Para moverte: flechas o WASD, o mantén pulsado el ratón: tu agente va hacia el cursor. Fichar: Espacio. Plano: M.',
@@ -1843,7 +1853,7 @@ function lbRender(box,ctx){
   const row=el('div','btnrow');
   if(!LB.reg){
     if(LB.form)box.appendChild(lbForm(ctx));
-    else{const b=el('button','btn',t('lb_join'));b.type='button';b.addEventListener('click',()=>{LB.form=true;lbRenderAll();const i=box.querySelector('input');if(i)i.focus();});row.appendChild(b);}
+    else{const b=el('button','btn',t('lb_join'));b.type='button';b.addEventListener('click',()=>{LB.form=true;lbRenderAll();const i=box.querySelector('input');if(i){i.focus({preventScroll:true});box.scrollIntoView({block:'nearest',behavior:'smooth'});}});row.appendChild(b);}
   }
   if(r&&r.board&&!LB.form){const b=el('button','btn ghost',t('lb_see'));b.type='button';b.addEventListener('click',lbOpenBoard);row.appendChild(b);}
   if(row.childNodes.length)box.appendChild(row);
