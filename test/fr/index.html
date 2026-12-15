@@ -266,6 +266,14 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
 .tchal{margin:0;font-size:clamp(14px,2vw,16px);font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.6)}
 .ttop.board{display:inline-block;width:min(400px,92vw);padding:12px 16px 8px;border-radius:20px;background:rgba(18,13,46,.78);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 30px rgba(0,0,0,.35);backdrop-filter:blur(6px)}
 .ttop.board .tchal{font-size:14px;text-shadow:none;opacity:.9}
+.tchal .sht{display:none}
+.ttop{margin-bottom:14px}
+/* écran titre trop court pour tout afficher : on resserre par étapes (voir fitTitle) */
+#title.fit1 .logo{font-size:clamp(42px,min(11vw,12.5vh),110px)}#title.fit1 .tagl{margin-top:10px}#title.fit1 .playbtn{margin-top:12px}#title.fit1 .howbtn{margin-top:4px;padding:4px 14px}#title.fit1 .ttop{margin-top:6px}
+#title.fit1 .ttop.board .lng{display:none}#title.fit1 .ttop.board .sht{display:inline}
+#title.fit2 .tagl{display:none}#title.fit2 .logo{font-size:clamp(38px,min(10vw,10vh),92px)}#title.fit2 .ttop3 li{padding:3px 2px;font-size:14px}#title.fit2 .ttop.board{padding:8px 14px 4px}
+#title.fit3 .ttop3 li:nth-child(n+2){display:none}
+#title.fit4 .ttop3 ol{display:none}
 .ttop3 ol{list-style:none;margin:8px 0 0;padding:0;display:grid;text-align:left}
 .ttop3 li{display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:center;padding:6px 2px;border-top:1px solid rgba(255,255,255,.1);font-size:15px}
 .ttop3 li .md{font-size:18px;line-height:1}
@@ -401,7 +409,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offse
       <button class="playbtn" id="playbtn" type="button" data-i="play">JOUER</button>
       <button class="howbtn" id="howbtn" type="button" data-i="howto">Comment jouer</button>
       <div class="ttop" id="ttop" hidden>
-        <p class="tchal" data-i="lb_chal">Défiez vos collègues et les autres pays au tableau des héros !</p>
+        <p class="tchal"><span class="lng" data-i="lb_chal">Défiez vos collègues et les autres pays au tableau des héros !</span><span class="sht">🏆 <span data-i="lb_title">Tableau des héros</span></span></p>
         <div class="ttop3" id="ttop3" hidden><ol id="ttop3l"></ol><button type="button" id="ttopsee"><span data-i="lb_see">Voir le tableau</span> →</button></div>
       </div>
     </div>
@@ -2005,16 +2013,24 @@ function lbBoard(){
 // Écran titre : phrase de défi, et podium dès que le tableau est ouvert au public
 function lbTitle(){
   if(!LB.on)return;
-  $('ttop').hidden=false;
+  $('ttop').hidden=false;fitTitle();
   if(LB.titleT&&performance.now()-LB.titleT<30000)return;LB.titleT=performance.now();
   fetch(LB_URL+'?a=board&env='+LB_ENV+'&id='+LB.pid).then(r=>r.json()).then(j=>{
     LB.data=j;const ol=$('ttop3l');ol.textContent='';
-    if(!j.ok||!j.board||!j.top||!j.top.length){$('ttop3').hidden=true;$('ttop').classList.remove('board');$('title').classList.remove('withtop');return;}
+    if(!j.ok||!j.board||!j.top||!j.top.length){$('ttop3').hidden=true;$('ttop').classList.remove('board');$('title').classList.remove('withtop');fitTitle();return;}
     j.top.slice(0,3).forEach((p,i)=>{const li=el('li'),nm=el('span','nm',p.n||t('lb_anon'));if(p.c)nm.appendChild(el('small','',p.c));nm.appendChild(flagEl(p.k));li.append(el('span','md',['🥇','🥈','🥉'][i]),nm,el('b','',Number(p.s).toLocaleString(lang)));ol.appendChild(li);});
-    $('ttop3').hidden=false;$('ttop').classList.add('board');$('title').classList.add('withtop');
+    $('ttop3').hidden=false;$('ttop').classList.add('board');$('title').classList.add('withtop');fitTitle();
   }).catch(()=>{});
 }
 $('ttopsee').addEventListener('click',()=>{LB.tab='all';lbOpenBoard();});
+// Resserre l'écran titre par étapes tant que le premier écran déborde (podium compris)
+function fitTitle(){
+  const T=$('title'),f=T.querySelector('.tfold'),L=['fit1','fit2','fit3','fit4'];T.classList.remove(...L);
+  if(!T.classList.contains('withtop')&&$('ttop').hidden)return;
+  for(const c of L){if(f.scrollHeight<=T.clientHeight+1)return;T.classList.add(c);}
+}
+let fitT=0;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fitTitle,150);});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTitle);
 lbTitle();
 $('lbclose').addEventListener('click',()=>$('board').classList.remove('on'));
 $('board').addEventListener('click',e=>{if(e.target===$('board'))$('board').classList.remove('on');});
