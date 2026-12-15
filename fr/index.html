@@ -1693,7 +1693,11 @@ function draw(tm){
   }
   // signalétique suspendue
   for(const g of GATES)if(vis(g.px,g.py,3))plate(g.px*u,g.py*u,t('gate')+' '+g.n,'#ffd23f','#1a1a1a',u*.4);
-  for(const w of WCS)if(vis(w.dc[0],w.dc[1],3)){const sx=(w.dc[0]-w.out[0]*.05)*u,sy=(w.dc[1]-w.out[1]*.05)*u;{const fs=u*.46,pw=plate(sx,sy,'       WC '+w.id,'#3f00b3','#fff',fs),bx=sx-pw/2+fs*.72;ctx.fillStyle='#fff';
+  // nom du sanitaire : sur le mur à côté de l'entrée (posé dans l'ouverture, il donnait l'impression d'une porte fermée),
+  // du côté opposé à la borne pour ne pas la masquer
+  for(const w of WCS)if(vis(w.dc[0],w.dc[1],4)){const fs=u*.46,lbl='       WC '+w.id,ns=w.out[0]===0,ax=ns?0:1;ctx.font='700 '+fs+'px '+FONT;
+    const half=ns?(ctx.measureText(lbl).width+fs*1.1)/2/u:fs*.85/u,dir=Math.sign(w.dc[ax]-w.dev[ax])||-1,off=dir*(1+half+.15);
+    const sx=(w.dc[0]-w.out[0]*.05+(ns?off:0))*u,sy=(w.dc[1]-w.out[1]*.05+(ns?0:off))*u;{const pw=plate(sx,sy,lbl,'#3f00b3','#fff',fs),bx=sx-pw/2+fs*.72;ctx.fillStyle='#fff';
       ctx.beginPath();ctx.arc(bx,sy-fs*.4,fs*.15,0,7);ctx.fill();ctx.fillRect(bx-fs*.17,sy-fs*.2,fs*.34,fs*.62);
       ctx.beginPath();ctx.arc(bx+fs*.72,sy-fs*.4,fs*.15,0,7);ctx.fill();ctx.beginPath();ctx.moveTo(bx+fs*.72,sy-fs*.26);ctx.lineTo(bx+fs*1.0,sy+fs*.42);ctx.lineTo(bx+fs*.44,sy+fs*.42);ctx.closePath();ctx.fill();}
     if(G.state==='play'){const col=termCol(w);ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(w.dev[0]*u,w.dev[1]*u-u*.78,u*.25,0,7);ctx.fill();ctx.fillStyle=col;ctx.beginPath();ctx.arc(w.dev[0]*u,w.dev[1]*u-u*.78,u*.19,0,7);ctx.fill();
